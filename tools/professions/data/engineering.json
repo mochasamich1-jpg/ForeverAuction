@@ -1,0 +1,4698 @@
+{
+  "profession": "Engineering",
+  "updated": "2026-11-21",
+  "sources": [
+    "https://timesaver.gg/tools/wow-forever/professions/engineering",
+    "https://wowtbc.gg/warcraftforever/professions/engineering/",
+    "https://metabot.gg/en/wow-forever/professions/engineering",
+    "https://www.wow-professions.com/forever/engineering-leveling-guide",
+    "https://www.wowhead.com/forever/profession-leveling-guides/engineering",
+    "https://rankedboost.com/world-of-warcraft/forever/professions/engineering-leveling/",
+    "https://www.gfinityesports.com/article/world-of-warcraft-forever-engineering-guide-1-300-leveling-trainers",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-engineering/",
+    "https://wow.gg/professions/forever/engineering",
+    "https://www.wow-professions.com/forever/npc/fizzlefuse",
+    "https://www.wow-professions.com/forever/npc/fritz-fizzle",
+    "https://www.wow-professions.com/forever/npc/sovik",
+    "https://www.wow-professions.com/forever/npc/gearcutter-cogspinner",
+    "https://www.wow-professions.com/forever/npc/jinky-twizzlefixxit",
+    "https://www.wow-professions.com/forever/npc/fradd-swiftgear",
+    "https://www.wow-professions.com/forever/npc/namdo-bizzfizzle",
+    "https://www.wow-professions.com/forever/npc/korgar",
+    "https://www.wow-professions.com/forever/npc/gorhak",
+    "https://www.wow-professions.com/forever/npc/thund",
+    "https://www.wow-professions.com/forever/npc/nogg",
+    "https://nether.wowhead.com/forever/tooltip/spell/<spellId>",
+    "https://nether.wowhead.com/forever/tooltip/item/<itemId>",
+    "https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/",
+    "https://www.warcrafttavern.com/forever/guides/engineering/",
+    "https://foreverchanges.pro/professions/engineering",
+    "https://foreverchanges.pro/item/<itemId>/<slug>",
+    "https://warcraft.wiki.gg/wiki/Forever_engineering_schematics",
+    "https://worldofwarcraft.blizzard.com/news/24315281",
+    "https://nether.wowhead.com/classic/tooltip/spell/<spellId>",
+    "https://wotlkdb.com/?spell=<spellId>",
+    "https://lfcarry.com/guides/wow-forever-engineering",
+    "https://www.ssegold.com/wow-forever-engineering-leveling",
+    "https://expcarry.com/wow-forever-engineering-guide",
+    "https://www.wow-professions.com/forever/merchants-favor-durotar-supply-azeroth-commerce",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-merchants-favor/",
+    "https://warcraft.wiki.gg/wiki/Merchant's_Favor",
+    "https://www.warcrafttavern.com/forever/news/new-engineering-schematics-for-world-of-warcraft-forever/",
+    "https://www.wow-professions.com/forever/npc/roxxik",
+    "local: ForeverRoute/research/json/baked_items.json, baked_quests.json, baked_npcs.json (Questie data from the installed Forever client)"
+  ],
+  "ranks": {
+    "apprentice": {
+      "charLevel": null,
+      "cost": 10,
+      "note": "No character-level requirement in Forever per wow-professions (guide + Thund NPC page) and conquestcapped; gfinity says level 5 (the Classic value). Cost 10c per timesaver; wow-professions lists '10'. Skill cap 75.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://www.wow-professions.com/forever/npc/thund",
+        "note": "cost 10c: timesaver.gg (10 copper) and wow-professions (10). No character level: wow-professions and conquestcapped; foreverchanges.pro warns that trainer level requirements are not in the client, and gfinity repeats the Classic level 5, so charLevel stays null"
+      }
+    },
+    "journeyman": {
+      "skillRequired": 50,
+      "charLevel": 10,
+      "cost": 500,
+      "note": "timesaver and conquestcapped: 5 silver; wow-professions Nogg page: skill 50, level 10, cost '5'. Skill cap 150.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-engineering/",
+        "note": "skill 50, level 10, 5 silver: timesaver.gg (5 silver), conquestcapped (50 / 10 / 5 silver), wow-professions Nogg page (50 / 10 / 5) and foreverchanges.pro (from skill 50 and level 10) agree; identical to Classic"
+      }
+    },
+    "expert": {
+      "skillRequired": 125,
+      "charLevel": 20,
+      "cost": 5000,
+      "note": "wow-professions, timesaver, conquestcapped: 50 silver. Needed to go past 150.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://conquestcapped.com/guides/wow-forever/wow-forever-engineering/",
+        "note": "skill 125, level 20, 50 silver: wow-professions guide, timesaver.gg and conquestcapped agree"
+      }
+    }
+  },
+  "forever_notes": [
+    "Skill colour thresholds of every Classic-era recipe up to 150 are unchanged from Classic: three Forever databases built from the 1.60.1 client agree on yellow/green/grey (https://timesaver.gg/tools/wow-forever/professions/engineering , https://wowtbc.gg/warcraftforever/professions/engineering/ , https://metabot.gg/en/wow-forever/professions/engineering), and conquestcapped says Engineering colours 'did not change much' (https://conquestcapped.com/guides/wow-forever/wow-forever-engineering/).",
+    "Apprentice Engineering has no character-level requirement in Forever (Classic: level 5); Journeyman is trained at skill 50 / level 10, Expert at skill 125 / level 20 (https://www.wow-professions.com/forever/engineering-leveling-guide).",
+    "New trainer recipes at or below 150: Reagent Bot (skill 20, 1s5c, camp object) and Sandpaper (skill 130, 5s) (https://timesaver.gg/tools/wow-forever/professions/engineering).",
+    "New schematics at or below 150 are bought with Merchant's Favor, not gold: SAF-T Tabs 25, SAF-T Dynamite 25, SAF-T Copper Bomb 55, Satchel of Copper Bombs 85 (BoP), EZ-Thro Wrap 100, EZ-Thro Copper Bomb XL 130, No Slip SAF-T Padding 145 - 45 Favor each from Fritz Fizzle (Redridge, Alliance) or Fizzlefuse (The Barrens, Horde) (https://www.wow-professions.com/forever/npc/fizzlefuse , https://www.wow-professions.com/forever/npc/fritz-fizzle).",
+    "Several new recipes go grey within 5-10 points of being learned (SAF-T Tabs 25-30, SAF-T Dynamite 25-35, SAF-T Copper Bomb 55-65, Satchel of Copper Bombs 85-95, EZ-Thro Wrap 100-105, No Slip SAF-T Padding 145-150, Repair Bot 140-145), so each covers only a few skill points (https://timesaver.gg/tools/wow-forever/professions/engineering).",
+    "The new SAF-T / EZ-Thro recipes need alchemy-made reagents (Cerulean Dye, Sulfuric Acid, Magenta Dye) or a tailored Linen Cloak; none of these is vendor-sold in the local item database (https://nether.wowhead.com/forever/tooltip/item/249409).",
+    "EZ-Thro Dynamite (Classic drop schematic) was changed: it now uses 3 Coarse Blasting Powder + 1 Linen Cloth + 1 EZ-Thro Wrap and makes 2 (https://nether.wowhead.com/forever/tooltip/spell/8339).",
+    "Three new Small Rocket colours (Purple, White, Yellow) join Blue/Green/Red at skill 125 (1 Coarse Blasting Powder + 1 Medium Leather for 5 rockets, yellow until 137); no site lists where any of the six schematics come from in Forever (https://timesaver.gg/tools/wow-forever/professions/engineering).",
+    "Gnome racial changed: Engineering Specialization no longer gives +15 skill, it reduces device failures/backfires by 20%, so no race gets extra Engineering skill (https://www.wow-professions.com/forever/engineering-leveling-guide).",
+    "Thunder Bluff and Darnassus have no Engineering trainer; new Apprentice trainers include Strange Hermit (Zephras Isle) and Tinkerwiz (The Barrens) (https://www.wow-professions.com/forever/engineering-leveling-guide , https://wow.gg/professions/forever/engineering).",
+    "Legacy talent 'Working Overtime' gives a flat +10% chance at a skill point and 'Dedicated Study' grants one profession point every 23 hours (https://www.warcrafttavern.com/forever/guides/engineering/).",
+    "Hotfixes of 2026-11-10: the only Engineering entries are Iron Grenade vendor sell price 5s -> 1s25c (a skill-175 recipe) and Swiftstrike Shot / Swiftfeather Arrow no longer BoP; no Engineering skill thresholds or trainer costs were changed (https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/).",
+    "metabot.gg lists different 'learn' skills (e.g. Handful of Copper Bolts 40, Rough Copper Bomb 55, Copper Tube 75); the page states those are estimates because the client does not say when the trainer offers a recipe. This file uses the timesaver / wowtbc.gg values, which equal Classic (https://metabot.gg/en/wow-forever/professions/engineering).",
+    "Rough Dynamite needs only 1 Rough Blasting Powder + 1 Linen Cloth in Forever (Classic: 2 powder) and still makes 2 (https://foreverchanges.pro/professions/engineering , https://nether.wowhead.com/forever/tooltip/spell/3919).",
+    "Several yields per craft differ from Classic databases, so Classic yields must not be used: Coarse Dynamite 2, EZ-Thro Dynamite 2, Large Copper Bomb 3, Small Bronze Bomb 2, Heavy Dynamite 3, Big Bronze Bomb 3, Small Rockets 5 (https://foreverchanges.pro/professions/engineering).",
+    "The skill at which a TRAINER teaches a recipe is not in the Forever client; every Forever database (timesaver, wowtbc.gg, foreverchanges.pro) reuses the Classic value, and metabot.gg estimates instead. The hand-written Forever guides (Wowhead, wow-professions) start each recipe at or after these values, which supports them for the recipes on the usual path (https://foreverchanges.pro/professions/engineering).",
+    "Blizzard hotfix notes from 2026-11-05 through 2026-11-20 contain no change to any Engineering recipe at or below 150, to trainer fees or to parts vendor prices; the only Engineering lines are Iron Grenade and Swiftstrike Shot / Swiftfeather Arrow on 2026-11-10 (https://worldofwarcraft.blizzard.com/news/24315281).",
+    "Vendor prices of parts were re-read from foreverchanges.pro item pages (Forever client vendor price): Weak Flux 1s, Wooden Stock 2s, Heavy Stock 20s, Blacksmith Hammer 18c, Rough Blasting Powder 16c, Coarse Blasting Powder 48c, Copper Tube 4s80c, Copper Modulator 2s, Silver Contact 1s, Bronze Tube 8s, Bronze Framework 24s, Gyrochronatom 30s - all equal to Classic (https://foreverchanges.pro/item/4399/wooden-stock).",
+    "Merchant's Favor (pays for the SAF-T / EZ-Thro / Satchel schematics) is a per-character currency that cannot be traded or mailed: fill a Waylaid Crate with one bundle of materials and hand the sealed crate to the faction supply camp. Payout per crate: Apprentice 5 (white) / 10 (green), Journeyman 10 / 20, Expert 15 / 30 Favor plus a few silver; the first crate also gives a one-time 50 Favor. So one 45-Favor schematic is roughly one first crate or 2-9 crates. Empty crates are tradeable and were selling for a few silver on the AH on 2026-11-13. The 45-Favor schematics need no reputation (https://conquestcapped.com/guides/wow-forever/wow-forever-merchants-favor/ , https://www.wow-professions.com/forever/merchants-favor-durotar-supply-azeroth-commerce).",
+    "Completeness check of the trainer list: four independent Forever recipe lists (timesaver.gg, wowtbc.gg, metabot.gg, warcraft.wiki.gg) contain the same set of trainer-taught recipes at or below 150 - 3 starting + 33 trainer recipes including the new Reagent Bot (20) and Sandpaper (130) - and all of them are in this file (https://warcraft.wiki.gg/wiki/Forever_engineering_schematics , https://timesaver.gg/tools/wow-forever/professions/engineering).",
+    "Engineering camp objects: Reagent Bot (tier 1, skill 20) is trainer-taught, but Repair Bot (tier 2, skill 140) is NOT trainer-taught for Engineering - it needs Blueprint: Repair Bot, which the Wowhead Forever tooltip, foreverchanges.pro and the local client item DB all list as a drop from Sneed (The Deadmines, about 6%). Tier 3 is Anarchist's Workbench (Blueprint, Engineering 300) (https://nether.wowhead.com/forever/tooltip/item/273092 , https://foreverchanges.pro/item/273092/blueprint-repair-bot).",
+    "Tool requirements in Forever are those of the Wowhead Forever spell tooltips; the completeness pass re-read all 61 pre-existing rows against them and found no tool difference (e.g. Bronze Framework, Silver-plated Shotgun and Ornate Spyglass really list no tools in Forever) (https://nether.wowhead.com/forever/tooltip/spell/3953).",
+    "Other non-trainer recipes at or below 150 added for completeness, none of them a cheap leveling step: Harvester Override Signalcaster (65, Westfall quest/drop), 9-60 Battery Pack (125, Gnomeregan drop, needs the skill-175 Gyromatic Micro-Adjustor), Flame Deflector (125, Thermaplugg drop), SAF-T Bronze Bomb (145, Scarlet Scout drop), Moonsight Rifle (145, world drop), SAF-T Jumbo Dynamite (150, source unknown) (https://timesaver.gg/tools/wow-forever/professions/engineering)."
+  ],
+  "recipes": [
+    {
+      "name": "Rough Blasting Powder",
+      "spellId": 3918,
+      "creates": {
+        "itemId": 4357,
+        "name": "Rough Blasting Powder",
+        "qty": 1
+      },
+      "learnSkill": 1,
+      "source": "starting",
+      "sourceDetail": "Known automatically when Apprentice Engineering is learned (Wowhead: 'Known'; metabot: 'Auto'; timesaver lists it under Trainer with no fee)",
+      "trainCost": 0,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 1,
+        "yellow": 20,
+        "green": 30,
+        "grey": 40
+      },
+      "reagents": [
+        {
+          "itemId": 2835,
+          "name": "Rough Stone",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 4,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3918",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield."
+      }
+    },
+    {
+      "name": "Crafted Light Shot",
+      "spellId": 3920,
+      "creates": {
+        "itemId": 8067,
+        "name": "Crafted Light Shot",
+        "qty": 200
+      },
+      "learnSkill": 1,
+      "source": "starting",
+      "sourceDetail": "Known automatically with Apprentice Engineering (rankedboost: 'Taught with Apprentice'); makes 200 bullets per craft",
+      "trainCost": 0,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 1,
+        "yellow": 30,
+        "green": 45,
+        "grey": 60
+      },
+      "reagents": [
+        {
+          "itemId": 4357,
+          "name": "Rough Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3920",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. The wiki table lists skill 30 for this row (its yellow point); foreverchanges.pro and legacy data say learned at 1."
+      }
+    },
+    {
+      "name": "Rough Dynamite",
+      "spellId": 3919,
+      "creates": {
+        "itemId": 4358,
+        "name": "Rough Dynamite",
+        "qty": 2
+      },
+      "learnSkill": 1,
+      "source": "starting",
+      "sourceDetail": "Known automatically with Apprentice Engineering; makes 2 per craft",
+      "trainCost": 0,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 1,
+        "yellow": 30,
+        "green": 45,
+        "grey": 60
+      },
+      "reagents": [
+        {
+          "itemId": 4357,
+          "name": "Rough Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2589,
+          "name": "Linen Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 30,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3919",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Forever change confirmed: 1 Rough Blasting Powder per craft (Classic: 2; foreverchanges.pro records the old recipe, Wowhead Classic tooltip shows 2). The wiki table lists skill 30 for this row, which is its yellow point; foreverchanges.pro and legacy data say learned at 1."
+      }
+    },
+    {
+      "name": "Reagent Bot",
+      "spellId": 1230656,
+      "creates": {
+        "itemId": 279950,
+        "name": "Reagent Bot",
+        "qty": 1
+      },
+      "learnSkill": 20,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers (camp object, tier 1; rankedboost says quest or trainer). Needs a Copper Tube, which cannot be crafted until skill 50 - buy it limited-stock from engineering suppliers or on the AH",
+      "trainCost": 105,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 20,
+        "yellow": 20,
+        "green": 22,
+        "grey": 25
+      },
+      "reagents": [
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 1
+        },
+        {
+          "itemId": 4361,
+          "name": "Copper Tube",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1230656",
+      "colorsAlt": {
+        "orange": 20,
+        "yellow": 20,
+        "green": 20,
+        "grey": 20,
+        "source": "https://foreverchanges.pro/professions/engineering"
+      },
+      "audit": {
+        "status": "unconfirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price; thresholds DISAGREE between sources. Colours are disputed 2 against 2: timesaver.gg 20/20/22/25 (kept) and metabot.gg (grey at 25) versus foreverchanges.pro and wowtbc.gg 20/20/20/20, i.e. grey as soon as it is learned and worth no skill points. Treat this camp-object recipe as giving NO reliable skill-ups; it is never the cheapest step anyway. trainCost 105 is from timesaver.gg only; the wiki lists the source as Quest and rankedboost as quest or trainer."
+      }
+    },
+    {
+      "name": "SAF-T Tabs",
+      "spellId": 1266893,
+      "creates": {
+        "itemId": 260784,
+        "name": "SAF-T Tabs",
+        "qty": 1
+      },
+      "learnSkill": 25,
+      "source": "vendor",
+      "sourceDetail": "Schematic sold for 45 Merchant's Favor (NOT gold) by Fritz Fizzle (Three Corners, Redridge Mountains, Alliance) / Fizzlefuse (outside the west gate of the Crossroads, The Barrens, Horde); no reputation requirement, no stock limit listed. Needs Linen Cloak (tailoring) and Cerulean Dye (alchemy)",
+      "trainCost": null,
+      "recipeItemId": 264201,
+      "recipeItemName": "Schematic: SAF-T Tabs",
+      "altCost": {
+        "currency": "Merchant's Favor",
+        "amount": 45
+      },
+      "colors": {
+        "orange": 25,
+        "yellow": 25,
+        "green": 27,
+        "grey": 30
+      },
+      "reagents": [
+        {
+          "itemId": 2570,
+          "name": "Linen Cloak",
+          "qty": 1
+        },
+        {
+          "itemId": 249409,
+          "name": "Cerulean Dye",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 4,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1266893",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 1: foreverchanges.pro, wowtbc.gg and metabot.gg all say 1 per craft, but the Wowhead Forever tooltip prints (0), so the yield is not verified in game. 45 Merchant's Favor from Fritz Fizzle / Fizzlefuse confirmed by foreverchanges.pro; the schematic tooltip there requires Engineering 25."
+      }
+    },
+    {
+      "name": "SAF-T Dynamite",
+      "spellId": 1266905,
+      "creates": {
+        "itemId": 260792,
+        "name": "SAF-T Dynamite",
+        "qty": 1
+      },
+      "learnSkill": 25,
+      "source": "vendor",
+      "sourceDetail": "Schematic sold for 45 Merchant's Favor (NOT gold) by Fritz Fizzle (Three Corners, Redridge Mountains, Alliance) / Fizzlefuse (outside the west gate of the Crossroads, The Barrens, Horde); no reputation requirement, no stock limit listed (wow.gg lists it as Trainer; wow-professions, timesaver and the local item DB all list the vendor schematic)",
+      "trainCost": null,
+      "recipeItemId": 264202,
+      "recipeItemName": "Schematic: SAF-T Dynamite",
+      "altCost": {
+        "currency": "Merchant's Favor",
+        "amount": 45
+      },
+      "colors": {
+        "orange": 25,
+        "yellow": 25,
+        "green": 30,
+        "grey": 35
+      },
+      "reagents": [
+        {
+          "itemId": 4357,
+          "name": "Rough Blasting Powder",
+          "qty": 2
+        },
+        {
+          "itemId": 2589,
+          "name": "Linen Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1266905",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 1: foreverchanges.pro, wowtbc.gg and metabot.gg all say 1 per craft, but the Wowhead Forever tooltip prints (0), so the yield is not verified in game. 45 Merchant's Favor from Fritz Fizzle / Fizzlefuse confirmed by foreverchanges.pro; the schematic tooltip there requires Engineering 25."
+      }
+    },
+    {
+      "name": "Handful of Copper Bolts",
+      "spellId": 3922,
+      "creates": {
+        "itemId": 4359,
+        "name": "Handful of Copper Bolts",
+        "qty": 1
+      },
+      "learnSkill": 30,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 115,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 30,
+        "yellow": 45,
+        "green": 52,
+        "grey": 60
+      },
+      "reagents": [
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 12,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3922",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 115 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 30: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Rough Copper Bomb",
+      "spellId": 3923,
+      "creates": {
+        "itemId": 4360,
+        "name": "Rough Copper Bomb",
+        "qty": 2
+      },
+      "learnSkill": 30,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers; makes 2 per craft",
+      "trainCost": 130,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 30,
+        "yellow": 60,
+        "green": 75,
+        "grey": 90
+      },
+      "reagents": [
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 1
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 1
+        },
+        {
+          "itemId": 4357,
+          "name": "Rough Blasting Powder",
+          "qty": 2
+        },
+        {
+          "itemId": 2589,
+          "name": "Linen Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 60,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3923",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 130 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 30: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Arclight Spanner",
+      "spellId": 7430,
+      "creates": {
+        "itemId": 6219,
+        "name": "Arclight Spanner",
+        "qty": 1
+      },
+      "learnSkill": 50,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers. Tool for many later recipes - make one and keep it",
+      "trainCost": 150,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 50,
+        "yellow": 70,
+        "green": 80,
+        "grey": 90
+      },
+      "reagents": [
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 6
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 144,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/7430",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 150 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 50: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Copper Tube",
+      "spellId": 3924,
+      "creates": {
+        "itemId": 4361,
+        "name": "Copper Tube",
+        "qty": 1
+      },
+      "learnSkill": 50,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 150,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 50,
+        "yellow": 80,
+        "green": 95,
+        "grey": 110
+      },
+      "reagents": [
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 2
+        },
+        {
+          "itemId": 2880,
+          "name": "Weak Flux",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 120,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3924",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 150 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 50: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Rough Boomstick",
+      "spellId": 3925,
+      "creates": {
+        "itemId": 4362,
+        "name": "Rough Boomstick",
+        "qty": 1
+      },
+      "learnSkill": 50,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 150,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 50,
+        "yellow": 80,
+        "green": 95,
+        "grey": 110
+      },
+      "reagents": [
+        {
+          "itemId": 4361,
+          "name": "Copper Tube",
+          "qty": 1
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 1
+        },
+        {
+          "itemId": 4399,
+          "name": "Wooden Stock",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 187,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3925",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 150 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 50: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "SAF-T Copper Bomb",
+      "spellId": 1266906,
+      "creates": {
+        "itemId": 260793,
+        "name": "SAF-T Copper Bomb",
+        "qty": 1
+      },
+      "learnSkill": 55,
+      "source": "vendor",
+      "sourceDetail": "Schematic sold for 45 Merchant's Favor (NOT gold) by Fritz Fizzle (Three Corners, Redridge Mountains, Alliance) / Fizzlefuse (outside the west gate of the Crossroads, The Barrens, Horde); no reputation requirement, no stock limit listed. Needs 2 SAF-T Tabs and a Linen Cloak",
+      "trainCost": null,
+      "recipeItemId": 264203,
+      "recipeItemName": "Schematic: SAF-T Copper Bomb",
+      "altCost": {
+        "currency": "Merchant's Favor",
+        "amount": 45
+      },
+      "colors": {
+        "orange": 55,
+        "yellow": 55,
+        "green": 60,
+        "grey": 65
+      },
+      "reagents": [
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 1
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 1
+        },
+        {
+          "itemId": 4357,
+          "name": "Rough Blasting Powder",
+          "qty": 2
+        },
+        {
+          "itemId": 2570,
+          "name": "Linen Cloak",
+          "qty": 1
+        },
+        {
+          "itemId": 260784,
+          "name": "SAF-T Tabs",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 60,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1266906",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 1: foreverchanges.pro, wowtbc.gg and metabot.gg all say 1 per craft, but the Wowhead Forever tooltip prints (0), so the yield is not verified in game. 45 Merchant's Favor from Fritz Fizzle / Fizzlefuse confirmed by foreverchanges.pro; the schematic tooltip there requires Engineering 55."
+      }
+    },
+    {
+      "name": "Crude Scope",
+      "spellId": 3977,
+      "creates": {
+        "itemId": 4405,
+        "name": "Crude Scope",
+        "qty": 1
+      },
+      "learnSkill": 60,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 200,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 60,
+        "yellow": 90,
+        "green": 105,
+        "grey": 120
+      },
+      "reagents": [
+        {
+          "itemId": 4361,
+          "name": "Copper Tube",
+          "qty": 1
+        },
+        {
+          "itemId": 774,
+          "name": "Malachite",
+          "qty": 1
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Arclight Spanner"
+      ],
+      "sellPrice": 125,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3977",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 200 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 60: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Copper Modulator",
+      "spellId": 3926,
+      "creates": {
+        "itemId": 4363,
+        "name": "Copper Modulator",
+        "qty": 1
+      },
+      "learnSkill": 65,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 225,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 65,
+        "yellow": 95,
+        "green": 110,
+        "grey": 125
+      },
+      "reagents": [
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 2
+        },
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 1
+        },
+        {
+          "itemId": 2589,
+          "name": "Linen Cloth",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 50,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3926",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 225 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 65: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Harvester Override Signalcaster",
+      "spellId": 1302161,
+      "creates": {
+        "itemId": 277132,
+        "name": "Harvester Override Signalcaster",
+        "qty": 1
+      },
+      "learnSkill": 65,
+      "source": "quest",
+      "sourceDetail": "Schematic: Harvester Override Signalcaster (BoP). Local client item DB: reward of the quest 'Harvesting the Harvesters' (quest 92911, Ozwin Ironsprocket, Saldean's Farm, Westfall; needs Engineering; turn in 8 Golem Isospring, 4 Copper Modulator, 1 Crude Scope) and dropped by Decrepit Harvester (Westfall); Wowhead Forever tooltip: Decrepit Harvester 82.29%. Product is BoP, needs Engineering 65 to use, only works on mechanical creatures up to level 18. Golem Isospring drops from Westfall harvest golems",
+      "trainCost": null,
+      "recipeItemId": 277470,
+      "recipeItemName": "Schematic: Harvester Override Signalcaster",
+      "colors": {
+        "orange": 65,
+        "yellow": 65,
+        "green": 72,
+        "grey": 80
+      },
+      "reagents": [
+        {
+          "itemId": 255007,
+          "name": "Golem Isospring",
+          "qty": 4
+        },
+        {
+          "itemId": 4363,
+          "name": "Copper Modulator",
+          "qty": 2
+        },
+        {
+          "itemId": 4405,
+          "name": "Crude Scope",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 200,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1302161",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://wowtbc.gg/warcraftforever/professions/engineering/",
+        "note": "added by completeness pass. timesaver.gg and wowtbc.gg agree on reagents and thresholds 65/65/72/80; tools, sell price 2s and the schematic source from Wowhead Forever tooltips (spell 1302161, item 277470). timesaver says quest, the wiki says drop; the local item DB lists both. Never orange: yellow from 65, green at 72. Expensive per point (2 Copper Modulator + 1 Crude Scope + 4 quest-area drops) so not a cheap leveling step."
+      }
+    },
+    {
+      "name": "Coarse Blasting Powder",
+      "spellId": 3929,
+      "creates": {
+        "itemId": 4364,
+        "name": "Coarse Blasting Powder",
+        "qty": 1
+      },
+      "learnSkill": 75,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 250,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 75,
+        "yellow": 85,
+        "green": 90,
+        "grey": 95
+      },
+      "reagents": [
+        {
+          "itemId": 2836,
+          "name": "Coarse Stone",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 12,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3929",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 250 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 75: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Crafted Heavy Shot",
+      "spellId": 3930,
+      "creates": {
+        "itemId": 8068,
+        "name": "Crafted Heavy Shot",
+        "qty": 200
+      },
+      "learnSkill": 75,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers; makes 200 bullets per craft",
+      "trainCost": 250,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 75,
+        "yellow": 85,
+        "green": 90,
+        "grey": 95
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3930",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 250 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 75: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Coarse Dynamite",
+      "spellId": 3931,
+      "creates": {
+        "itemId": 4365,
+        "name": "Coarse Dynamite",
+        "qty": 2
+      },
+      "learnSkill": 75,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers; makes 2 per craft",
+      "trainCost": 250,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 75,
+        "yellow": 90,
+        "green": 97,
+        "grey": 105
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 3
+        },
+        {
+          "itemId": 2589,
+          "name": "Linen Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3931",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 250 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 75: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree. Yield 2 per craft is the Forever value (Wowhead Forever tooltip, foreverchanges.pro, wowtbc.gg, metabot.gg); the Wowhead Classic tooltip shows 1, so Classic yields must not be used."
+      }
+    },
+    {
+      "name": "Mechanical Squirrel Box",
+      "spellId": 3928,
+      "creates": {
+        "itemId": 4401,
+        "name": "Mechanical Squirrel Box",
+        "qty": 1
+      },
+      "learnSkill": 75,
+      "source": "drop",
+      "sourceDetail": "Schematic: Mechanical Squirrel, world drop (timesaver: mobs level 5-25); tradeable, check the AH",
+      "trainCost": null,
+      "recipeItemId": 4408,
+      "recipeItemName": "Schematic: Mechanical Squirrel",
+      "colors": {
+        "orange": 75,
+        "yellow": 105,
+        "green": 120,
+        "grey": 135
+      },
+      "reagents": [
+        {
+          "itemId": 4363,
+          "name": "Copper Modulator",
+          "qty": 1
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 1
+        },
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 1
+        },
+        {
+          "itemId": 774,
+          "name": "Malachite",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 100,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3928",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. foreverchanges.pro: world drop, mobs level 5-25, best rates about 2% (Juvenile Snow Leopard, Ukorsbane, Timberling Bark Ripper)."
+      }
+    },
+    {
+      "name": "Satchel of Copper Bombs",
+      "spellId": 1317958,
+      "creates": {
+        "itemId": 285275,
+        "name": "Satchel of Copper Bombs",
+        "qty": 1
+      },
+      "learnSkill": 85,
+      "source": "vendor",
+      "sourceDetail": "Schematic sold for 45 Merchant's Favor (NOT gold) by Fritz Fizzle (Three Corners, Redridge Mountains, Alliance) / Fizzlefuse (outside the west gate of the Crossroads, The Barrens, Horde); no reputation requirement, no stock limit listed; schematic is BoP. Consumes 20 Rough Copper Bombs per craft",
+      "trainCost": null,
+      "recipeItemId": 285285,
+      "recipeItemName": "Schematic: Satchel of Copper Bombs",
+      "altCost": {
+        "currency": "Merchant's Favor",
+        "amount": 45
+      },
+      "colors": {
+        "orange": 85,
+        "yellow": 90,
+        "green": 92,
+        "grey": 95
+      },
+      "reagents": [
+        {
+          "itemId": 4360,
+          "name": "Rough Copper Bomb",
+          "qty": 20
+        },
+        {
+          "itemId": 2318,
+          "name": "Light Leather",
+          "qty": 6
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 4
+        }
+      ],
+      "tools": [],
+      "sellPrice": 821,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1317958",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. 45 Merchant's Favor from Fritz Fizzle / Fizzlefuse confirmed by foreverchanges.pro; the schematic tooltip there requires Engineering 85. rankedboost lists skill 90; the schematic tooltip (Requires Engineering 85), foreverchanges.pro, wowtbc.gg and the wiki say 85."
+      }
+    },
+    {
+      "name": "Target Dummy",
+      "spellId": 3932,
+      "creates": {
+        "itemId": 4366,
+        "name": "Target Dummy",
+        "qty": 1
+      },
+      "learnSkill": 85,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 300,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 85,
+        "yellow": 115,
+        "green": 130,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 4363,
+          "name": "Copper Modulator",
+          "qty": 1
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 2
+        },
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 1
+        },
+        {
+          "itemId": 2592,
+          "name": "Wool Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 75,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3932",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 300 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 85: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Silver Contact",
+      "spellId": 3973,
+      "creates": {
+        "itemId": 4404,
+        "name": "Silver Contact",
+        "qty": 5
+      },
+      "learnSkill": 90,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers; makes 5 per craft",
+      "trainCost": 300,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 90,
+        "yellow": 110,
+        "green": 125,
+        "grey": 140
+      },
+      "reagents": [
+        {
+          "itemId": 2842,
+          "name": "Silver Bar",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3973",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 300 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 90: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "EZ-Thro Wrap",
+      "spellId": 1266907,
+      "creates": {
+        "itemId": 260794,
+        "name": "EZ-Thro Wrap",
+        "qty": 1
+      },
+      "learnSkill": 100,
+      "source": "vendor",
+      "sourceDetail": "Schematic sold for 45 Merchant's Favor (NOT gold) by Fritz Fizzle (Three Corners, Redridge Mountains, Alliance) / Fizzlefuse (outside the west gate of the Crossroads, The Barrens, Horde); no reputation requirement, no stock limit listed. Needs Sulfuric Acid (alchemy)",
+      "trainCost": null,
+      "recipeItemId": 264204,
+      "recipeItemName": "Schematic: EZ-Thro Wrap",
+      "altCost": {
+        "currency": "Merchant's Favor",
+        "amount": 45
+      },
+      "colors": {
+        "orange": 100,
+        "yellow": 100,
+        "green": 102,
+        "grey": 105
+      },
+      "reagents": [
+        {
+          "itemId": 2592,
+          "name": "Wool Cloth",
+          "qty": 1
+        },
+        {
+          "itemId": 249410,
+          "name": "Sulfuric Acid",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 150,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1266907",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 1: foreverchanges.pro, wowtbc.gg and metabot.gg all say 1 per craft, but the Wowhead Forever tooltip prints (0), so the yield is not verified in game. 45 Merchant's Favor from Fritz Fizzle / Fizzlefuse confirmed by foreverchanges.pro; the schematic tooltip there requires Engineering 100."
+      }
+    },
+    {
+      "name": "EZ-Thro Dynamite",
+      "spellId": 8339,
+      "creates": {
+        "itemId": 6714,
+        "name": "Ez-Thro Dynamite",
+        "qty": 2
+      },
+      "learnSkill": 100,
+      "source": "drop",
+      "sourceDetail": "Schematic: EZ-Thro Dynamite, world drop (timesaver: Mystlash Flayer, Ashenvale 0.66%; Swinegart Spearhide, The Barrens 0.54%; +1 more). Recipe CHANGED in Forever: now needs an EZ-Thro Wrap and makes 2",
+      "trainCost": null,
+      "recipeItemId": 6716,
+      "recipeItemName": "Schematic: EZ-Thro Dynamite",
+      "colors": {
+        "orange": 100,
+        "yellow": 115,
+        "green": 122,
+        "grey": 130
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 3
+        },
+        {
+          "itemId": 2589,
+          "name": "Linen Cloth",
+          "qty": 1
+        },
+        {
+          "itemId": 260794,
+          "name": "EZ-Thro Wrap",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/8339",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 2 per craft is the Forever value (Wowhead Forever tooltip, foreverchanges.pro, wowtbc.gg, metabot.gg); the Wowhead Classic tooltip shows 1, so Classic yields must not be used. Recipe change confirmed by foreverchanges.pro (old recipe: 4 Coarse Blasting Powder + 1 Wool Cloth)."
+      }
+    },
+    {
+      "name": "Practice Lock",
+      "spellId": 8334,
+      "creates": {
+        "itemId": 6712,
+        "name": "Practice Lock",
+        "qty": 1
+      },
+      "learnSkill": 100,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 300,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 100,
+        "yellow": 115,
+        "green": 122,
+        "grey": 130
+      },
+      "reagents": [
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 1
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 2
+        },
+        {
+          "itemId": 2880,
+          "name": "Weak Flux",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 12,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/8334",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 300 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 100: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Flying Tiger Goggles",
+      "spellId": 3934,
+      "creates": {
+        "itemId": 4368,
+        "name": "Flying Tiger Goggles",
+        "qty": 1
+      },
+      "learnSkill": 100,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 400,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 100,
+        "yellow": 130,
+        "green": 145,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 2318,
+          "name": "Light Leather",
+          "qty": 6
+        },
+        {
+          "itemId": 818,
+          "name": "Tigerseye",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Arclight Spanner"
+      ],
+      "sellPrice": 408,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3934",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 400 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 100: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Small Seaforium Charge",
+      "spellId": 3933,
+      "creates": {
+        "itemId": 4367,
+        "name": "Small Seaforium Charge",
+        "qty": 1
+      },
+      "learnSkill": 100,
+      "source": "drop",
+      "sourceDetail": "Schematic: Small Seaforium Charge, world drop (timesaver: Mystlash Flayer, Ashenvale 1.3%; Wild Buck, Ashenvale 0.99%; +1 more)",
+      "trainCost": null,
+      "recipeItemId": 4409,
+      "recipeItemName": "Schematic: Small Seaforium Charge",
+      "colors": {
+        "orange": 100,
+        "yellow": 130,
+        "green": 145,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 2
+        },
+        {
+          "itemId": 4363,
+          "name": "Copper Modulator",
+          "qty": 1
+        },
+        {
+          "itemId": 2318,
+          "name": "Light Leather",
+          "qty": 1
+        },
+        {
+          "itemId": 159,
+          "name": "Refreshing Spring Water",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 150,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3933",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield."
+      }
+    },
+    {
+      "name": "Bronze Tube",
+      "spellId": 3938,
+      "creates": {
+        "itemId": 4371,
+        "name": "Bronze Tube",
+        "qty": 1
+      },
+      "learnSkill": 105,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 450,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 105,
+        "yellow": 105,
+        "green": 130,
+        "grey": 155
+      },
+      "reagents": [
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 2
+        },
+        {
+          "itemId": 2880,
+          "name": "Weak Flux",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 200,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3938",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 450 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 105: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Large Copper Bomb",
+      "spellId": 3937,
+      "creates": {
+        "itemId": 4370,
+        "name": "Large Copper Bomb",
+        "qty": 3
+      },
+      "learnSkill": 105,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers; makes 3 per craft",
+      "trainCost": 450,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 105,
+        "yellow": 105,
+        "green": 130,
+        "grey": 155
+      },
+      "reagents": [
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 3
+        },
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 4
+        },
+        {
+          "itemId": 4404,
+          "name": "Silver Contact",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 175,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3937",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 450 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 105: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree. Yield 3 per craft is the Forever value (Wowhead Forever tooltip, foreverchanges.pro, wowtbc.gg, metabot.gg); the Wowhead Classic tooltip shows 2, so Classic yields must not be used."
+      }
+    },
+    {
+      "name": "Deadly Blunderbuss",
+      "spellId": 3936,
+      "creates": {
+        "itemId": 4369,
+        "name": "Deadly Blunderbuss",
+        "qty": 1
+      },
+      "learnSkill": 105,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 420,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 105,
+        "yellow": 130,
+        "green": 142,
+        "grey": 155
+      },
+      "reagents": [
+        {
+          "itemId": 4361,
+          "name": "Copper Tube",
+          "qty": 2
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 4
+        },
+        {
+          "itemId": 4399,
+          "name": "Wooden Stock",
+          "qty": 1
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 790,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3936",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 420 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 105: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree. Sell price 7s90c is the Forever value (foreverchanges.pro and Wowhead Forever agree); Wowhead Classic shows 11s79c, so do not use Classic sell prices for this item."
+      }
+    },
+    {
+      "name": "Standard Scope",
+      "spellId": 3978,
+      "creates": {
+        "itemId": 4406,
+        "name": "Standard Scope",
+        "qty": 1
+      },
+      "learnSkill": 110,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 475,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 110,
+        "yellow": 135,
+        "green": 147,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 4371,
+          "name": "Bronze Tube",
+          "qty": 1
+        },
+        {
+          "itemId": 1206,
+          "name": "Moss Agate",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Arclight Spanner"
+      ],
+      "sellPrice": 600,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3978",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 475 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 110: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Small Bronze Bomb",
+      "spellId": 3941,
+      "creates": {
+        "itemId": 4374,
+        "name": "Small Bronze Bomb",
+        "qty": 2
+      },
+      "learnSkill": 120,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers; makes 2 per craft",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 120,
+        "yellow": 120,
+        "green": 145,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 4
+        },
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 2
+        },
+        {
+          "itemId": 4404,
+          "name": "Silver Contact",
+          "qty": 1
+        },
+        {
+          "itemId": 2592,
+          "name": "Wool Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 200,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3941",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 500 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 120: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree. Yield 2 per craft is the Forever value (Wowhead Forever tooltip, foreverchanges.pro, wowtbc.gg, metabot.gg); the Wowhead Classic tooltip shows 1, so Classic yields must not be used."
+      }
+    },
+    {
+      "name": "Lovingly Crafted Boomstick",
+      "spellId": 3939,
+      "creates": {
+        "itemId": 4372,
+        "name": "Lovingly Crafted Boomstick",
+        "qty": 1
+      },
+      "learnSkill": 120,
+      "source": "vendor",
+      "sourceDetail": "Schematic (BoP) 10s, limited stock: Fradd Swiftgear (Sundown Marsh, Wetlands, Alliance); Jinky Twizzlefixxit (Mirage Raceway, Thousand Needles, neutral)",
+      "trainCost": 1000,
+      "recipeItemId": 13309,
+      "recipeItemName": "Schematic: Lovingly Crafted Boomstick",
+      "colors": {
+        "orange": 120,
+        "yellow": 145,
+        "green": 157,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 4371,
+          "name": "Bronze Tube",
+          "qty": 2
+        },
+        {
+          "itemId": 4359,
+          "name": "Handful of Copper Bolts",
+          "qty": 2
+        },
+        {
+          "itemId": 4400,
+          "name": "Heavy Stock",
+          "qty": 1
+        },
+        {
+          "itemId": 1206,
+          "name": "Moss Agate",
+          "qty": 3
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 1800,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3939",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Schematic price 10s at both vendors, limited stock, schematic BoP in Forever: foreverchanges.pro item page agrees."
+      }
+    },
+    {
+      "name": "Shadow Goggles",
+      "spellId": 3940,
+      "creates": {
+        "itemId": 4373,
+        "name": "Shadow Goggles",
+        "qty": 1
+      },
+      "learnSkill": 120,
+      "source": "drop",
+      "sourceDetail": "Schematic: Shadow Goggles, world drop (timesaver: Mystlash Flayer 0.15%, Darkslayer Mordenthal 0.13%, Ashenvale; +1 more)",
+      "trainCost": null,
+      "recipeItemId": 4410,
+      "recipeItemName": "Schematic: Shadow Goggles",
+      "colors": {
+        "orange": 120,
+        "yellow": 145,
+        "green": 157,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 4
+        },
+        {
+          "itemId": 1210,
+          "name": "Shadowgem",
+          "qty": 2
+        }
+      ],
+      "tools": [],
+      "sellPrice": 722,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3940",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield."
+      }
+    },
+    {
+      "name": "Crafted Solid Shot",
+      "spellId": 3947,
+      "creates": {
+        "itemId": 8069,
+        "name": "Crafted Solid Shot",
+        "qty": 200
+      },
+      "learnSkill": 125,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers; makes 200 bullets per craft",
+      "trainCost": 300,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 135,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 4377,
+          "name": "Heavy Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3947",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 300 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 125: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Heavy Blasting Powder",
+      "spellId": 3945,
+      "creates": {
+        "itemId": 4377,
+        "name": "Heavy Blasting Powder",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 135,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 2838,
+          "name": "Heavy Stone",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 150,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3945",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 500 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 125: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Heavy Dynamite",
+      "spellId": 3946,
+      "creates": {
+        "itemId": 4378,
+        "name": "Heavy Dynamite",
+        "qty": 3
+      },
+      "learnSkill": 125,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers; makes 3 per craft",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 135,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 4377,
+          "name": "Heavy Blasting Powder",
+          "qty": 2
+        },
+        {
+          "itemId": 2592,
+          "name": "Wool Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 350,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3946",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 500 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 125: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree. Yield 3 per craft is the Forever value (Wowhead Forever tooltip, foreverchanges.pro, wowtbc.gg, metabot.gg); the Wowhead Classic tooltip shows 1, so Classic yields must not be used."
+      }
+    },
+    {
+      "name": "Whirring Bronze Gizmo",
+      "spellId": 3942,
+      "creates": {
+        "itemId": 4375,
+        "name": "Whirring Bronze Gizmo",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 150,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 2
+        },
+        {
+          "itemId": 2592,
+          "name": "Wool Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 115,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3942",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 500 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 125: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Small Blue Rocket",
+      "spellId": 26416,
+      "creates": {
+        "itemId": 21558,
+        "name": "Small Blue Rocket",
+        "qty": 5
+      },
+      "learnSkill": 125,
+      "source": "other",
+      "sourceDetail": "Schematic: Small Blue Rocket. Forever source not listed by any site (timesaver: 'source not listed yet'); Classic source was the Lunar Festival. Makes 5 per craft",
+      "trainCost": null,
+      "recipeItemId": 21724,
+      "recipeItemName": "Schematic: Small Blue Rocket",
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 137,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 6,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/26416",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 5 per craft is the Forever value (Wowhead Forever tooltip, foreverchanges.pro, wowtbc.gg, metabot.gg); the Wowhead Classic tooltip shows 3, so Classic yields must not be used. Schematic is BoP; foreverchanges.pro records only the Classic source (Small Rocket Recipes container, Lunar Festival) and no Forever source, so the recipe may not be obtainable."
+      }
+    },
+    {
+      "name": "Small Green Rocket",
+      "spellId": 26417,
+      "creates": {
+        "itemId": 21559,
+        "name": "Small Green Rocket",
+        "qty": 5
+      },
+      "learnSkill": 125,
+      "source": "other",
+      "sourceDetail": "Schematic: Small Green Rocket. Forever source not listed; Classic source was the Lunar Festival. Makes 5 per craft",
+      "trainCost": null,
+      "recipeItemId": 21725,
+      "recipeItemName": "Schematic: Small Green Rocket",
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 137,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 6,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/26417",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 5 per craft is the Forever value (Wowhead Forever tooltip, foreverchanges.pro, wowtbc.gg, metabot.gg); the Wowhead Classic tooltip shows 3, so Classic yields must not be used. Schematic is BoP; foreverchanges.pro records only the Classic source (Small Rocket Recipes container, Lunar Festival) and no Forever source, so the recipe may not be obtainable."
+      }
+    },
+    {
+      "name": "Small Red Rocket",
+      "spellId": 26418,
+      "creates": {
+        "itemId": 21557,
+        "name": "Small Red Rocket",
+        "qty": 5
+      },
+      "learnSkill": 125,
+      "source": "other",
+      "sourceDetail": "Schematic: Small Red Rocket. Forever source not listed; Classic source was the Lunar Festival. Makes 5 per craft",
+      "trainCost": null,
+      "recipeItemId": 21726,
+      "recipeItemName": "Schematic: Small Red Rocket",
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 137,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 6,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/26418",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 5 per craft is the Forever value (Wowhead Forever tooltip, foreverchanges.pro, wowtbc.gg, metabot.gg); the Wowhead Classic tooltip shows 3, so Classic yields must not be used. Schematic is BoP; foreverchanges.pro records only the Classic source (Small Rocket Recipes container, Lunar Festival) and no Forever source, so the recipe may not be obtainable."
+      }
+    },
+    {
+      "name": "Small Purple Rocket",
+      "spellId": 1319154,
+      "creates": {
+        "itemId": 21560,
+        "name": "Small Purple Rocket",
+        "qty": 5
+      },
+      "learnSkill": 125,
+      "source": "other",
+      "sourceDetail": "Schematic: Small Purple Rocket (new). Source not listed by any site. Makes 5 per craft",
+      "trainCost": null,
+      "recipeItemId": 286076,
+      "recipeItemName": "Schematic: Small Purple Rocket",
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 137,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 2,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1319154",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Schematic is BoP; foreverchanges.pro has no acquisition source recorded, so the recipe may not be obtainable. Sell price 2c (the other small rockets are 6c) is what foreverchanges.pro and Wowhead Forever both show."
+      }
+    },
+    {
+      "name": "Small White Rocket",
+      "spellId": 1319155,
+      "creates": {
+        "itemId": 21561,
+        "name": "Small White Rocket",
+        "qty": 5
+      },
+      "learnSkill": 125,
+      "source": "other",
+      "sourceDetail": "Schematic: Small White Rocket (new). Source not listed by any site. Makes 5 per craft",
+      "trainCost": null,
+      "recipeItemId": 286077,
+      "recipeItemName": "Schematic: Small White Rocket",
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 137,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 6,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1319155",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Schematic is BoP; foreverchanges.pro has no acquisition source recorded, so the recipe may not be obtainable."
+      }
+    },
+    {
+      "name": "Small Yellow Rocket",
+      "spellId": 1319156,
+      "creates": {
+        "itemId": 21562,
+        "name": "Small Yellow Rocket",
+        "qty": 5
+      },
+      "learnSkill": 125,
+      "source": "other",
+      "sourceDetail": "Schematic: Small Yellow Rocket (new). Source not listed by any site. Makes 5 per craft",
+      "trainCost": null,
+      "recipeItemId": 286078,
+      "recipeItemName": "Schematic: Small Yellow Rocket",
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 137,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 6,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1319156",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Schematic is BoP; foreverchanges.pro has no acquisition source recorded, so the recipe may not be obtainable."
+      }
+    },
+    {
+      "name": "Gnomish Universal Remote",
+      "spellId": 9269,
+      "creates": {
+        "itemId": 7506,
+        "name": "Gnomish Universal Remote",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "source": "vendor",
+      "sourceDetail": "Schematic (BoP) 12s, limited stock: Gearcutter Cogspinner (Tinker Town, Ironforge, Alliance); Jinky Twizzlefixxit (Mirage Raceway, Thousand Needles, neutral)",
+      "trainCost": 1200,
+      "recipeItemId": 7560,
+      "recipeItemName": "Schematic: Gnomish Universal Remote",
+      "colors": {
+        "orange": 125,
+        "yellow": 150,
+        "green": 162,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 6
+        },
+        {
+          "itemId": 4375,
+          "name": "Whirring Bronze Gizmo",
+          "qty": 1
+        },
+        {
+          "itemId": 814,
+          "name": "Flask of Oil",
+          "qty": 2
+        },
+        {
+          "itemId": 818,
+          "name": "Tigerseye",
+          "qty": 1
+        },
+        {
+          "itemId": 774,
+          "name": "Malachite",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 500,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/9269",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Schematic price 12s at both vendors, limited stock, schematic BoP in Forever: foreverchanges.pro item page agrees. The wiki table says Drop (minority)."
+      }
+    },
+    {
+      "name": "9-60 Battery Pack",
+      "spellId": 1293088,
+      "creates": {
+        "itemId": 274048,
+        "name": "9-60 Battery Pack",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "source": "drop",
+      "sourceDetail": "Schematic: 9-60 Battery Pack (BoP). Wowhead Forever tooltip: dropped by Crowd Pummeler 9-60 (Gnomeregan) 24.57%. Needs the Gyromatic Micro-Adjustor tool (skill 175 recipe), Cerulean Dye (alchemy), Pyrite (mining) and an Iron Bar",
+      "trainCost": null,
+      "recipeItemId": 274049,
+      "recipeItemName": "Schematic: 9-60 Battery Pack",
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 135,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 249409,
+          "name": "Cerulean Dye",
+          "qty": 1
+        },
+        {
+          "itemId": 249391,
+          "name": "Pyrite",
+          "qty": 1
+        },
+        {
+          "itemId": 3575,
+          "name": "Iron Bar",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Arclight Spanner",
+        "Gyromatic Micro-Adjustor"
+      ],
+      "sellPrice": 1000,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1293088",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://wowtbc.gg/warcraftforever/professions/engineering/",
+        "note": "added by completeness pass. timesaver.gg and wowtbc.gg agree on reagents and thresholds 125/125/135/145; tools and sell price 10s from the Wowhead Forever spell tooltip. Yield 1 per wowtbc.gg; the Wowhead tooltip prints (0), so the yield is not verified in game. metabot.gg estimates learn skill 120."
+      }
+    },
+    {
+      "name": "Flame Deflector",
+      "spellId": 3944,
+      "creates": {
+        "itemId": 4376,
+        "name": "Flame Deflector",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "source": "drop",
+      "sourceDetail": "Schematic: Flame Deflector. Wowhead Forever tooltip: dropped by Mekgineer Thermaplugg (Gnomeregan) 0.54%; timesaver.gg says 2%",
+      "trainCost": null,
+      "recipeItemId": 4411,
+      "recipeItemName": "Schematic: Flame Deflector",
+      "colors": {
+        "orange": 125,
+        "yellow": 125,
+        "green": 150,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 4375,
+          "name": "Whirring Bronze Gizmo",
+          "qty": 1
+        },
+        {
+          "itemId": 4402,
+          "name": "Small Flame Sac",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 200,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3944",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://wowtbc.gg/warcraftforever/professions/engineering/",
+        "note": "added by completeness pass. timesaver.gg and wowtbc.gg agree on reagents and thresholds 125/125/150/175; tools and sell price 2s from the Wowhead Forever spell tooltip. Yellow 125-150 for 1 Whirring Bronze Gizmo + 1 Small Flame Sac, but the schematic is a rare dungeon-boss drop."
+      }
+    },
+    {
+      "name": "Sandpaper",
+      "spellId": 1249634,
+      "creates": {
+        "itemId": 249432,
+        "name": "Sandpaper",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers. Needs Bauxite (mined/drop) and Bolt of Linen Cloth (tailoring)",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 130,
+        "yellow": 130,
+        "green": 142,
+        "grey": 155
+      },
+      "reagents": [
+        {
+          "itemId": 249425,
+          "name": "Bauxite",
+          "qty": 2
+        },
+        {
+          "itemId": 2996,
+          "name": "Bolt of Linen Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 250,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1249634",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Learn skill 130: foreverchanges.pro, wowtbc.gg and timesaver.gg agree; the warcraft.wiki.gg table lists 120 (minority). trainCost 500 comes from timesaver.gg only (new recipe, no legacy value)."
+      }
+    },
+    {
+      "name": "EZ-Thro Copper Bomb XL",
+      "spellId": 1266908,
+      "creates": {
+        "itemId": 260795,
+        "name": "EZ-Thro Copper Bomb XL",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "vendor",
+      "sourceDetail": "Schematic sold for 45 Merchant's Favor (NOT gold) by Fritz Fizzle (Three Corners, Redridge Mountains, Alliance) / Fizzlefuse (outside the west gate of the Crossroads, The Barrens, Horde); no reputation requirement, no stock limit listed. Needs an EZ-Thro Wrap",
+      "trainCost": null,
+      "recipeItemId": 264205,
+      "recipeItemName": "Schematic: EZ-Thro Copper Bomb XL",
+      "altCost": {
+        "currency": "Merchant's Favor",
+        "amount": 45
+      },
+      "colors": {
+        "orange": 130,
+        "yellow": 130,
+        "green": 155,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 3
+        },
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 4
+        },
+        {
+          "itemId": 4404,
+          "name": "Silver Contact",
+          "qty": 1
+        },
+        {
+          "itemId": 260794,
+          "name": "EZ-Thro Wrap",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 175,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1266908",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 1: foreverchanges.pro, wowtbc.gg and metabot.gg all say 1 per craft, but the Wowhead Forever tooltip prints (0), so the yield is not verified in game. 45 Merchant's Favor from Fritz Fizzle / Fizzlefuse confirmed by foreverchanges.pro; the schematic tooltip there requires Engineering 130."
+      }
+    },
+    {
+      "name": "Silver-plated Shotgun",
+      "spellId": 3949,
+      "creates": {
+        "itemId": 4379,
+        "name": "Silver-plated Shotgun",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 550,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 130,
+        "yellow": 155,
+        "green": 167,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 4371,
+          "name": "Bronze Tube",
+          "qty": 2
+        },
+        {
+          "itemId": 4375,
+          "name": "Whirring Bronze Gizmo",
+          "qty": 2
+        },
+        {
+          "itemId": 4400,
+          "name": "Heavy Stock",
+          "qty": 1
+        },
+        {
+          "itemId": 2842,
+          "name": "Silver Bar",
+          "qty": 3
+        }
+      ],
+      "tools": [],
+      "sellPrice": 2357,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3949",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 550 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 130: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Ornate Spyglass",
+      "spellId": 6458,
+      "creates": {
+        "itemId": 5507,
+        "name": "Ornate Spyglass",
+        "qty": 1
+      },
+      "learnSkill": 135,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 400,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 135,
+        "yellow": 160,
+        "green": 172,
+        "grey": 185
+      },
+      "reagents": [
+        {
+          "itemId": 4371,
+          "name": "Bronze Tube",
+          "qty": 2
+        },
+        {
+          "itemId": 4375,
+          "name": "Whirring Bronze Gizmo",
+          "qty": 2
+        },
+        {
+          "itemId": 4363,
+          "name": "Copper Modulator",
+          "qty": 1
+        },
+        {
+          "itemId": 1206,
+          "name": "Moss Agate",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 600,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/6458",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg lists the same reagents and yield (metabot.gg row not re-read). trainCost 400 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 135: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Shredder Autosalvage Unit",
+      "spellId": null,
+      "creates": {
+        "itemId": 210147,
+        "name": "Shredder Autosalvage Unit",
+        "qty": 1
+      },
+      "learnSkill": 135,
+      "source": "other",
+      "sourceDetail": "Season of Discovery leftover. Listed by wowtbc.gg, metabot.gg and warcraft.wiki.gg (source 'Drop') but NOT by timesaver.gg; the Wowhead Forever item tooltip says 'Added in Season of Discovery. May not be in WoW: Forever.' No schematic item or source found. Do not use for a leveling plan",
+      "trainCost": null,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 135,
+        "yellow": 135,
+        "green": 140,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 4382,
+          "name": "Bronze Framework",
+          "qty": 1
+        },
+        {
+          "itemId": 4375,
+          "name": "Whirring Bronze Gizmo",
+          "qty": 2
+        },
+        {
+          "itemId": 4234,
+          "name": "Heavy Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": null,
+      "newInForever": null,
+      "basis": "forever-source",
+      "evidence": "https://wowtbc.gg/warcraftforever/professions/engineering/",
+      "evidenceItem": "https://nether.wowhead.com/forever/tooltip/item/210147",
+      "audit": {
+        "status": "unconfirmed",
+        "second_source": "https://warcraft.wiki.gg/wiki/Forever_engineering_schematics",
+        "note": "added by completeness pass. reagents and thresholds 135/135/140/145 from wowtbc.gg only; the wiki and metabot.gg list the name at skill 135. Spell id, tools, sell price and schematic source unknown; tools left empty because unknown, not because none are needed. Existence in the live game is doubtful."
+      }
+    },
+    {
+      "name": "Repair Bot",
+      "spellId": 1263034,
+      "creates": {
+        "itemId": 279949,
+        "name": "Repair Bot",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "drop",
+      "sourceDetail": "Blueprint: Repair Bot (camp object, tier 2). Wowhead Forever tooltip: dropped by Sneed (The Deadmines) 6.64%; the local item DB lists NPC 643 (Sneed); rankedboost agrees. timesaver / wow.gg instead say vendor 'Happy Camper' (Dun Morogh) for 15s - unconfirmed",
+      "trainCost": null,
+      "recipeItemId": 273092,
+      "recipeItemName": "Blueprint: Repair Bot",
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 142,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 4375,
+          "name": "Whirring Bronze Gizmo",
+          "qty": 2
+        },
+        {
+          "itemId": 4371,
+          "name": "Bronze Tube",
+          "qty": 1
+        },
+        {
+          "itemId": 4234,
+          "name": "Heavy Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Arclight Spanner"
+      ],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1263034",
+      "colorsAlt": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 140,
+        "grey": 140,
+        "source": "https://foreverchanges.pro/professions/engineering"
+      },
+      "audit": {
+        "status": "unconfirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price; thresholds DISAGREE between sources. Colours are disputed 2 against 2: timesaver.gg 140/140/142/145 (kept) and metabot.gg (grey at 145) versus foreverchanges.pro and wowtbc.gg 140/140/140/140, i.e. grey as soon as it is learned and worth no skill points. Treat this camp-object recipe as giving NO reliable skill-ups; it is never the cheapest step anyway. Blueprint source: foreverchanges.pro item page says dropped by Sneed, The Deadmines (5.6%) and the wiki says Drop; the timesaver vendor claim (Happy Camper, 15s) is not supported by a second source."
+      }
+    },
+    {
+      "name": "Hoof-Shaped Foot Pedal",
+      "spellId": 1286796,
+      "creates": {
+        "itemId": 269902,
+        "name": "Hoof-Shaped Foot Pedal",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "vendor",
+      "sourceDetail": "Schematic from Gorhak, Magram Clan Quartermaster (Magram Village, Desolace). wow-professions: 15 Carved Centaur Totems at Magram Clan Honored; timesaver: 30 silver. Needs the Gyromatic Micro-Adjustor tool and parts learned at 150-175, so it is not a practical recipe below 150. foreverchanges.pro adds: also a reward choice of the quest 'Gizmo for Warug' (level 35)",
+      "trainCost": null,
+      "recipeItemId": 269903,
+      "recipeItemName": "Schematic: Hoof-Shaped Foot Pedal",
+      "altCost": {
+        "currency": "Carved Centaur Totem",
+        "amount": 15
+      },
+      "colors": {
+        "orange": 140,
+        "yellow": 150,
+        "green": 155,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 4387,
+          "name": "Iron Strut",
+          "qty": 3
+        },
+        {
+          "itemId": 4382,
+          "name": "Bronze Framework",
+          "qty": 2
+        },
+        {
+          "itemId": 4389,
+          "name": "Gyrochronatom",
+          "qty": 1
+        },
+        {
+          "itemId": 10558,
+          "name": "Gold Power Core",
+          "qty": 1
+        },
+        {
+          "itemId": 4234,
+          "name": "Heavy Leather",
+          "qty": 4
+        }
+      ],
+      "tools": [
+        "Arclight Spanner",
+        "Gyromatic Micro-Adjustor"
+      ],
+      "sellPrice": 100,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1286796",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 1: foreverchanges.pro, wowtbc.gg and metabot.gg all say 1 per craft, but the Wowhead Forever tooltip prints (0), so the yield is not verified in game. Schematic source still unsettled: foreverchanges.pro says it is a reward choice of the quest 'Gizmo for Warug' (level 35) and is sold by Gorhak, Desolace (no price); the wiki says Quest; timesaver says 30s; wow-professions says 15 Carved Centaur Totems at Magram Honored. rankedboost lists skill 150, the schematic tooltip requires 140."
+      }
+    },
+    {
+      "name": "Big Bronze Bomb",
+      "spellId": 3950,
+      "creates": {
+        "itemId": 4380,
+        "name": "Big Bronze Bomb",
+        "qty": 3
+      },
+      "learnSkill": 140,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers; makes 3 per craft",
+      "trainCost": 600,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 165,
+        "grey": 190
+      },
+      "reagents": [
+        {
+          "itemId": 4377,
+          "name": "Heavy Blasting Powder",
+          "qty": 2
+        },
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 3
+        },
+        {
+          "itemId": 4404,
+          "name": "Silver Contact",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 500,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3950",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 600 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 140: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree. Yield 3 per craft is the Forever value (Wowhead Forever tooltip, foreverchanges.pro, wowtbc.gg, metabot.gg); the Wowhead Classic tooltip shows 2, so Classic yields must not be used."
+      }
+    },
+    {
+      "name": "Minor Recombobulator",
+      "spellId": 3952,
+      "creates": {
+        "itemId": 4381,
+        "name": "Minor Recombobulator",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "vendor",
+      "sourceDetail": "Schematic 15s: Namdo Bizzfizzle (Gnomeregan entrance hall, Dun Morogh, Alliance); Fradd Swiftgear (Wetlands, Alliance; limited); Gagsprocket (Ratchet, The Barrens; from the local item DB). wow-professions marks stock 'limited in Classic', not re-checked in Forever",
+      "trainCost": 1500,
+      "recipeItemId": 14639,
+      "recipeItemName": "Schematic: Minor Recombobulator",
+      "colors": {
+        "orange": 140,
+        "yellow": 165,
+        "green": 177,
+        "grey": 190
+      },
+      "reagents": [
+        {
+          "itemId": 4371,
+          "name": "Bronze Tube",
+          "qty": 1
+        },
+        {
+          "itemId": 4375,
+          "name": "Whirring Bronze Gizmo",
+          "qty": 2
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 2
+        },
+        {
+          "itemId": 1206,
+          "name": "Moss Agate",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 600,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3952",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. foreverchanges.pro lists the same three vendors (Namdo Bizzfizzle not limited; Fradd Swiftgear and Gagsprocket limited) plus a drop from Black Ooze (Wetlands, 0.9%) but prints no price; 15s rests on timesaver.gg and equals 4x the schematic sell price (3s75c)."
+      }
+    },
+    {
+      "name": "No Slip SAF-T Padding",
+      "spellId": 1266909,
+      "creates": {
+        "itemId": 260796,
+        "name": "No Slip SAF-T Padding",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "vendor",
+      "sourceDetail": "Schematic sold for 45 Merchant's Favor (NOT gold) by Fritz Fizzle (Three Corners, Redridge Mountains, Alliance) / Fizzlefuse (outside the west gate of the Crossroads, The Barrens, Horde); no reputation requirement, no stock limit listed. Needs Magenta Dye (alchemy)",
+      "trainCost": null,
+      "recipeItemId": 264206,
+      "recipeItemName": "Schematic: No Slip SAF-T Padding",
+      "altCost": {
+        "currency": "Merchant's Favor",
+        "amount": 45
+      },
+      "colors": {
+        "orange": 145,
+        "yellow": 145,
+        "green": 147,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 4234,
+          "name": "Heavy Leather",
+          "qty": 1
+        },
+        {
+          "itemId": 249430,
+          "name": "Magenta Dye",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 200,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1266909",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. Yield 1: foreverchanges.pro, wowtbc.gg and metabot.gg all say 1 per craft, but the Wowhead Forever tooltip prints (0), so the yield is not verified in game. 45 Merchant's Favor from Fritz Fizzle / Fizzlefuse confirmed by foreverchanges.pro; the schematic tooltip there requires Engineering 145."
+      }
+    },
+    {
+      "name": "Bronze Framework",
+      "spellId": 3953,
+      "creates": {
+        "itemId": 4382,
+        "name": "Bronze Framework",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers",
+      "trainCost": 600,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 145,
+        "yellow": 145,
+        "green": 170,
+        "grey": 195
+      },
+      "reagents": [
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 2
+        },
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 1
+        },
+        {
+          "itemId": 2592,
+          "name": "Wool Cloth",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 600,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3953",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 600 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 145: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "SAF-T Bronze Bomb",
+      "spellId": 1266910,
+      "creates": {
+        "itemId": 260797,
+        "name": "SAF-T Bronze Bomb",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "drop",
+      "sourceDetail": "Schematic: SAF-T Bronze Bomb. Wowhead Forever tooltip: dropped by Scarlet Scout (Tirisfal Glades) 0.65%; timesaver.gg and foreverchanges.pro also say Scarlet Scout. Needs No Slip SAF-T Padding (its own Merchant's Favor schematic, Heavy Leather + Magenta Dye)",
+      "trainCost": null,
+      "recipeItemId": 264207,
+      "recipeItemName": "Schematic: SAF-T Bronze Bomb",
+      "colors": {
+        "orange": 145,
+        "yellow": 145,
+        "green": 170,
+        "grey": 195
+      },
+      "reagents": [
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 4
+        },
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 2
+        },
+        {
+          "itemId": 4404,
+          "name": "Silver Contact",
+          "qty": 1
+        },
+        {
+          "itemId": 2592,
+          "name": "Wool Cloth",
+          "qty": 1
+        },
+        {
+          "itemId": 260796,
+          "name": "No Slip SAF-T Padding",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 200,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1266910",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "added by completeness pass. timesaver.gg, wowtbc.gg and foreverchanges.pro agree on reagents; timesaver.gg and wowtbc.gg agree on thresholds 145/145/170/195; tool and sell price 2s from the Wowhead Forever spell tooltip. Yield 1 per wowtbc.gg; the Wowhead tooltip prints (0), so the yield is not verified in game. The schematic item is not BoP on the tooltip, so it may appear on the AH."
+      }
+    },
+    {
+      "name": "Moonsight Rifle",
+      "spellId": 3954,
+      "creates": {
+        "itemId": 4383,
+        "name": "Moonsight Rifle",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "drop",
+      "sourceDetail": "Schematic: Moonsight Rifle, world drop. timesaver.gg: Wandering Protector (Ashenvale) 0.3%, Lake Thresher (Redridge) 0.1%, +1 more; the local item DB also lists two container items. Not BoP, may appear on the AH",
+      "trainCost": null,
+      "recipeItemId": 4412,
+      "recipeItemName": "Schematic: Moonsight Rifle",
+      "colors": {
+        "orange": 145,
+        "yellow": 170,
+        "green": 182,
+        "grey": 195
+      },
+      "reagents": [
+        {
+          "itemId": 4371,
+          "name": "Bronze Tube",
+          "qty": 3
+        },
+        {
+          "itemId": 4375,
+          "name": "Whirring Bronze Gizmo",
+          "qty": 3
+        },
+        {
+          "itemId": 4400,
+          "name": "Heavy Stock",
+          "qty": 1
+        },
+        {
+          "itemId": 1705,
+          "name": "Lesser Moonstone",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 3183,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3954",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://wowtbc.gg/warcraftforever/professions/engineering/",
+        "note": "added by completeness pass. timesaver.gg and wowtbc.gg agree on reagents and thresholds 145/170/182/195; tools and sell price 31s83c from the Wowhead Forever spell tooltip. Orange 145-170 but costs 3 Bronze Tube + 3 Whirring Bronze Gizmo + Heavy Stock + 2 Lesser Moonstone per point; vendor value 31s83c offsets part of it."
+      }
+    },
+    {
+      "name": "Aquadynamic Fish Attractor",
+      "spellId": 9271,
+      "creates": {
+        "itemId": 6533,
+        "name": "Aquadynamic Fish Attractor",
+        "qty": 3
+      },
+      "learnSkill": 150,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers (Expert); makes 3 per craft. Learnable at 150 = Journeyman cap, so it only gives points past 150",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 150,
+        "yellow": 150,
+        "green": 160,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 2841,
+          "name": "Bronze Bar",
+          "qty": 2
+        },
+        {
+          "itemId": 6530,
+          "name": "Nightcrawlers",
+          "qty": 1
+        },
+        {
+          "itemId": 4364,
+          "name": "Coarse Blasting Powder",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 62,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/9271",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 500 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 150: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Blue Firework",
+      "spellId": 23067,
+      "creates": {
+        "itemId": 9312,
+        "name": "Blue Firework",
+        "qty": 3
+      },
+      "learnSkill": 150,
+      "source": "vendor",
+      "sourceDetail": "Schematic 18s, limited stock: Darian Singh (Stormwind City, Alliance); Gearcutter Cogspinner (Ironforge, Alliance). Makes 3 per craft",
+      "trainCost": 1800,
+      "recipeItemId": 18649,
+      "recipeItemName": "Schematic: Blue Firework",
+      "colors": {
+        "orange": 150,
+        "yellow": 150,
+        "green": 162,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 4377,
+          "name": "Heavy Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 4234,
+          "name": "Heavy Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 5,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/23067",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. foreverchanges.pro: Gearcutter Cogspinner 18s, Darian Singh 16s20c (looks like a discounted read); 18s kept."
+      }
+    },
+    {
+      "name": "Green Firework",
+      "spellId": 23068,
+      "creates": {
+        "itemId": 9313,
+        "name": "Green Firework",
+        "qty": 3
+      },
+      "learnSkill": 150,
+      "source": "vendor",
+      "sourceDetail": "Schematic 18s, limited stock: Crazk Sparks (Booty Bay, Stranglethorn Vale); Gagsprocket (Ratchet, The Barrens). Makes 3 per craft",
+      "trainCost": 1800,
+      "recipeItemId": 18648,
+      "recipeItemName": "Schematic: Green Firework",
+      "colors": {
+        "orange": 150,
+        "yellow": 150,
+        "green": 162,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 4377,
+          "name": "Heavy Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 4234,
+          "name": "Heavy Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 5,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/23068",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield."
+      }
+    },
+    {
+      "name": "Red Firework",
+      "spellId": 23066,
+      "creates": {
+        "itemId": 9318,
+        "name": "Red Firework",
+        "qty": 3
+      },
+      "learnSkill": 150,
+      "source": "vendor",
+      "sourceDetail": "Schematic 18s, limited stock: Sovik (Valley of Honor, Orgrimmar, Horde). Makes 3 per craft",
+      "trainCost": 1800,
+      "recipeItemId": 18647,
+      "recipeItemName": "Schematic: Red Firework",
+      "colors": {
+        "orange": 150,
+        "yellow": 150,
+        "green": 162,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 4377,
+          "name": "Heavy Blasting Powder",
+          "qty": 1
+        },
+        {
+          "itemId": 4234,
+          "name": "Heavy Leather",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 5,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/23066",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield."
+      }
+    },
+    {
+      "name": "Gold Power Core",
+      "spellId": 12584,
+      "creates": {
+        "itemId": 10558,
+        "name": "Gold Power Core",
+        "qty": 3
+      },
+      "learnSkill": 150,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers (Expert); makes 3 per craft",
+      "trainCost": 1000,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 150,
+        "yellow": 150,
+        "green": 170,
+        "grey": 190
+      },
+      "reagents": [
+        {
+          "itemId": 3577,
+          "name": "Gold Bar",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 250,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/12584",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg and metabot.gg list the same reagents and yield. trainCost 1000 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 150: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Explosive Sheep",
+      "spellId": 3955,
+      "creates": {
+        "itemId": 4384,
+        "name": "Explosive Sheep",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers (Expert)",
+      "trainCost": 750,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 150,
+        "yellow": 175,
+        "green": 187,
+        "grey": 200
+      },
+      "reagents": [
+        {
+          "itemId": 4382,
+          "name": "Bronze Framework",
+          "qty": 1
+        },
+        {
+          "itemId": 4375,
+          "name": "Whirring Bronze Gizmo",
+          "qty": 1
+        },
+        {
+          "itemId": 4377,
+          "name": "Heavy Blasting Powder",
+          "qty": 2
+        },
+        {
+          "itemId": 2592,
+          "name": "Wool Cloth",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 1000,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3955",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg lists the same reagents and yield (metabot.gg row not re-read). trainCost 750 equals legacy trainer data (wotlkdb.com); no second Forever-specific page lists trainer fees. Learn skill 150: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree."
+      }
+    },
+    {
+      "name": "Green Tinted Goggles",
+      "spellId": 3956,
+      "creates": {
+        "itemId": 4385,
+        "name": "Green Tinted Goggles",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers (Expert)",
+      "trainCost": 750,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 150,
+        "yellow": 175,
+        "green": 187,
+        "grey": 200
+      },
+      "reagents": [
+        {
+          "itemId": 2319,
+          "name": "Medium Leather",
+          "qty": 4
+        },
+        {
+          "itemId": 1206,
+          "name": "Moss Agate",
+          "qty": 2
+        },
+        {
+          "itemId": 4368,
+          "name": "Flying Tiger Goggles",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Arclight Spanner"
+      ],
+      "sellPrice": 1410,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3956",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/engineering",
+        "note": "foreverchanges.pro (Forever client 1.60.1.71037) matches reagents, yield, sell price and all four thresholds; wowtbc.gg lists the same reagents and yield (metabot.gg row not re-read). Learn skill 150: all Forever databases reuse the Classic trainer value (the client does not hold trainer requirements, per foreverchanges.pro); the wiki table and legacy data agree. trainCost: timesaver.gg (Forever) says 7s50c = 750, legacy trainer data (wotlkdb.com) says 450; the Forever figure is kept. Learned at 150 so it cannot give points before the Journeyman cap anyway."
+      }
+    },
+    {
+      "name": "SAF-T Jumbo Dynamite",
+      "spellId": 1266911,
+      "creates": {
+        "itemId": 260798,
+        "name": "SAF-T Jumbo Dynamite",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "other",
+      "sourceDetail": "Schematic: SAF-T Jumbo Dynamite. Acquisition source unknown: timesaver.gg and foreverchanges.pro have no source recorded, the wiki shows none, the local item DB has no vendor/drop for item 264208. Needs No Slip SAF-T Padding",
+      "trainCost": null,
+      "recipeItemId": 264208,
+      "recipeItemName": "Schematic: SAF-T Jumbo Dynamite",
+      "colors": {
+        "orange": 150,
+        "yellow": 150,
+        "green": 160,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 4377,
+          "name": "Heavy Blasting Powder",
+          "qty": 2
+        },
+        {
+          "itemId": 2592,
+          "name": "Wool Cloth",
+          "qty": 1
+        },
+        {
+          "itemId": 260796,
+          "name": "No Slip SAF-T Padding",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 350,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/1266911",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/264208/schematic-saf-t-jumbo-dynamite",
+        "note": "added by completeness pass. timesaver.gg, wowtbc.gg and the foreverchanges.pro item page agree on reagents and thresholds 150/150/160/170; no tools and sell price 3s50c from the Wowhead Forever spell tooltip. Yield 1 per wowtbc.gg; the Wowhead tooltip prints (0). Learned at 150, so it only matters above 150; the schematic may not be obtainable."
+      }
+    },
+    {
+      "name": "Iron Strut",
+      "spellId": 3958,
+      "creates": {
+        "itemId": 4387,
+        "name": "Iron Strut",
+        "qty": 1
+      },
+      "learnSkill": 160,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers (Expert rank needed, skill 160). Included only because it is a reagent of Hoof-Shaped Foot Pedal; cannot be crafted below 160",
+      "trainCost": 800,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 160,
+        "yellow": 160,
+        "green": 170,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 3575,
+          "name": "Iron Bar",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 400,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3958",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://wowtbc.gg/warcraftforever/professions/engineering/",
+        "note": "added by completeness pass. intermediate for Hoof-Shaped Foot Pedal (3 per craft). timesaver.gg and wowtbc.gg agree on reagents and thresholds 160/160/170/180; tool and sell price 4s from the Wowhead Forever spell tooltip. trainCost 8s is from timesaver.gg only; learn skill is the Classic trainer value like every other trainer row."
+      }
+    },
+    {
+      "name": "Gyrochronatom",
+      "spellId": 3961,
+      "creates": {
+        "itemId": 4389,
+        "name": "Gyrochronatom",
+        "qty": 1
+      },
+      "learnSkill": 170,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers (Expert rank needed, skill 170). Included only because it is a reagent of Hoof-Shaped Foot Pedal; also vendor-sold (30s, limited stock), see vendorItems",
+      "trainCost": 900,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 170,
+        "yellow": 170,
+        "green": 190,
+        "grey": 210
+      },
+      "reagents": [
+        {
+          "itemId": 3575,
+          "name": "Iron Bar",
+          "qty": 1
+        },
+        {
+          "itemId": 10558,
+          "name": "Gold Power Core",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Arclight Spanner"
+      ],
+      "sellPrice": 750,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/3961",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://wowtbc.gg/warcraftforever/professions/engineering/",
+        "note": "added by completeness pass. intermediate for Hoof-Shaped Foot Pedal. timesaver.gg and wowtbc.gg agree on reagents and thresholds 170/170/190/210; tools and sell price 7s50c from the Wowhead Forever spell tooltip. trainCost 9s is from timesaver.gg only."
+      }
+    },
+    {
+      "name": "Gyromatic Micro-Adjustor",
+      "spellId": 12590,
+      "creates": {
+        "itemId": 10498,
+        "name": "Gyromatic Micro-Adjustor",
+        "qty": 1
+      },
+      "learnSkill": 175,
+      "source": "trainer",
+      "sourceDetail": "Engineering trainers (Expert rank needed, skill 175). TOOL, made once. Required by Hoof-Shaped Foot Pedal and 9-60 Battery Pack; cannot be crafted below 175 and is not vendor-sold in the local item DB",
+      "trainCost": 1000,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 175,
+        "yellow": 175,
+        "green": 195,
+        "grey": 215
+      },
+      "reagents": [
+        {
+          "itemId": 3859,
+          "name": "Steel Bar",
+          "qty": 4
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer"
+      ],
+      "sellPrice": 16,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "evidenceReagents": "https://nether.wowhead.com/forever/tooltip/spell/12590",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://wowtbc.gg/warcraftforever/professions/engineering/",
+        "note": "added by completeness pass. tool row added because two rows in this file list it under tools. timesaver.gg and wowtbc.gg agree on reagents and thresholds 175/175/195/215; tool and sell price 16c from the Wowhead Forever spell tooltip. trainCost 10s is from timesaver.gg only."
+      }
+    }
+  ],
+  "vendorItems": [
+    {
+      "itemId": 2880,
+      "name": "Weak Flux",
+      "price": 100,
+      "soldBy": "Engineering supply vendors and trade supply vendors everywhere (unlimited)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "note": "timesaver: '1s each'; wow-professions NPC pages (Sovik, Gearcutter Cogspinner, Jinky Twizzlefixxit, Kor'gar) list it at 1",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/2880/weak-flux",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 4399,
+      "name": "Wooden Stock",
+      "price": 200,
+      "soldBy": "Engineering supply vendors and trade supply vendors (unlimited), e.g. Sovik (Orgrimmar), Gearcutter Cogspinner (Ironforge), Jinky Twizzlefixxit, Kor'gar",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/sovik",
+      "note": "Listed as '2'. wow-professions NPC pages print prices without a unit; the unit was resolved as the value equal to 4x the Forever sell price from the Wowhead Forever tooltip (sell 50c)",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4399/wooden-stock",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 4400,
+      "name": "Heavy Stock",
+      "price": 2000,
+      "soldBy": "Engineering supply vendors and trade supply vendors (unlimited), e.g. Sovik, Gearcutter Cogspinner, Jinky Twizzlefixxit, Kor'gar",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/sovik",
+      "note": "Listed as '20'. wow-professions NPC pages print prices without a unit; the unit was resolved as the value equal to 4x the Forever sell price from the Wowhead Forever tooltip (sell 5s)",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4400/heavy-stock",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 5956,
+      "name": "Blacksmith Hammer",
+      "price": 18,
+      "soldBy": "Engineering supply vendors, trade supply and general goods vendors (unlimited). Tool, buy once",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/sovik",
+      "note": "Listed as '18' (copper; Forever sell price 3c)",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/5956/blacksmith-hammer",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 6530,
+      "name": "Nightcrawlers",
+      "price": 100,
+      "soldBy": "Fishing and trade supply vendors (unlimited)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://foreverchanges.pro/item/6530/nightcrawlers",
+      "note": "foreverchanges.pro item page lists it at 1s on Forever vendors; same as Classic",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://foreverchanges.pro/item/6530/nightcrawlers",
+        "note": "price unchanged; basis classic-data -> forever-source because a Forever page now states the price"
+      }
+    },
+    {
+      "itemId": 159,
+      "name": "Refreshing Spring Water",
+      "price": 25,
+      "soldBy": "Innkeepers, food & drink and general goods vendors (unlimited)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://foreverchanges.pro/item/159/refreshing-spring-water",
+      "note": "foreverchanges.pro item page lists it at 25c (23c at a few vendors) on Forever vendors; same as Classic",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://foreverchanges.pro/item/159/refreshing-spring-water",
+        "note": "price unchanged; basis classic-data -> forever-source because a Forever page now states the price"
+      }
+    },
+    {
+      "itemId": 4357,
+      "name": "Rough Blasting Powder",
+      "price": 16,
+      "soldBy": "Engineering supply vendors, LIMITED stock (2-4): Sovik, Gearcutter Cogspinner, Jinky Twizzlefixxit, Kor'gar; the local item DB also lists Wizzle Brassbolts, Field Repair Bot 74A and the Reagent Bot / Repair Bot camp objects",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/sovik",
+      "note": "Listed as '16', limited supply",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4357/rough-blasting-powder",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 4364,
+      "name": "Coarse Blasting Powder",
+      "price": 48,
+      "soldBy": "Engineering supply vendors, LIMITED stock (2-4): Sovik, Gearcutter Cogspinner, Jinky Twizzlefixxit, Kor'gar; the local item DB also lists Wizzle Brassbolts, Field Repair Bot 74A and the Reagent Bot / Repair Bot camp objects",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/sovik",
+      "note": "Listed as '48', limited supply",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4364/coarse-blasting-powder",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 4361,
+      "name": "Copper Tube",
+      "price": 480,
+      "soldBy": "LIMITED stock (1): Sovik (Orgrimmar), Gearcutter Cogspinner (Ironforge); the local item DB lists Wizzle Brassbolts and Kor'gar",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/sovik",
+      "note": "Listed as '480', limited supply (1)",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4361/copper-tube",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price) (4s80c at 18 vendors, 4s32c at Namdo Bizzfizzle)"
+      }
+    },
+    {
+      "itemId": 4371,
+      "name": "Bronze Tube",
+      "price": 800,
+      "soldBy": "Engineering supply vendors, LIMITED stock (2): Sovik, Jinky Twizzlefixxit, Kor'gar and most engineering suppliers per the local item DB",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/sovik",
+      "note": "Listed as '8'. wow-professions NPC pages print prices without a unit; the unit was resolved as the value equal to 4x the Forever sell price from the Wowhead Forever tooltip (sell 2s)",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4371/bronze-tube",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 4382,
+      "name": "Bronze Framework",
+      "price": 2400,
+      "soldBy": "LIMITED stock: Sovik (Orgrimmar); the local item DB lists Wizzle Brassbolts and Kor'gar",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/sovik",
+      "note": "Listed as '24'. wow-professions NPC pages print prices without a unit; the unit was resolved as the value equal to 4x the Forever sell price from the Wowhead Forever tooltip (sell 6s)",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4382/bronze-framework",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 4404,
+      "name": "Silver Contact",
+      "price": 100,
+      "soldBy": "LIMITED stock (3): Jinky Twizzlefixxit (Thousand Needles); the local item DB lists Wizzle Brassbolts and Kor'gar",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/jinky-twizzlefixxit",
+      "note": "Listed as '1'. wow-professions NPC pages print prices without a unit; the unit was resolved as the value equal to 4x the Forever sell price from the Wowhead Forever tooltip (sell 25c). One craft of Silver Contact makes 5",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4404/silver-contact",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 4389,
+      "name": "Gyrochronatom",
+      "price": 3000,
+      "soldBy": "LIMITED stock (1): Jinky Twizzlefixxit (Thousand Needles) and most engineering suppliers per the local item DB",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/npc/jinky-twizzlefixxit",
+      "note": "Listed as '30'. wow-professions NPC pages print prices without a unit; the unit was resolved as the value equal to 4x the Forever sell price from the Wowhead Forever tooltip (sell 7s50c). Only used by Hoof-Shaped Foot Pedal in this file",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4389/gyrochronatom",
+        "note": "price matches the foreverchanges.pro item page (Forever client vendor price)"
+      }
+    },
+    {
+      "itemId": 4363,
+      "name": "Copper Modulator",
+      "price": 200,
+      "soldBy": "Engineering supply vendors (22 listed on foreverchanges.pro, e.g. Neal Allen, Loslor Rudge, Fradd Swiftgear, Namdo Bizzfizzle, Rizz Loosebolt, Mazk Snipeshot, Kor'gar); limited stock in Classic, stock size not confirmed for Forever",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://foreverchanges.pro/item/4363/copper-modulator",
+      "note": "foreverchanges.pro item page: 2s at 22 engineering suppliers (4x the 50c sell price). Limited-stock flag carried over from Classic, not confirmed for Forever",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://foreverchanges.pro/item/4363/copper-modulator",
+        "note": "price null -> 200 from the foreverchanges.pro item page (single Forever source)"
+      }
+    },
+    {
+      "itemId": 2319,
+      "name": "Medium Leather",
+      "price": 200,
+      "soldBy": "Local item DB only: Lhara (Darkmoon Faire Exotic Goods), only while the faire is up",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://foreverchanges.pro/item/2319/medium-leather",
+      "note": "foreverchanges.pro item page: sold only by Lhara (Darkmoon Faire Exotic Goods, Elwynn Forest) for 2s; only while the faire is up, so treat as AH-only in practice",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://foreverchanges.pro/item/2319/medium-leather",
+        "note": "price null -> 200 from the foreverchanges.pro item page (single Forever source)"
+      }
+    },
+    {
+      "itemId": 4234,
+      "name": "Heavy Leather",
+      "price": 600,
+      "soldBy": "Local item DB only: Lhara (Darkmoon Faire Exotic Goods), only while the faire is up",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://foreverchanges.pro/item/4234/heavy-leather",
+      "note": "foreverchanges.pro item page: sold only by Lhara (Darkmoon Faire Exotic Goods, Elwynn Forest) for 6s; only while the faire is up, so treat as AH-only in practice",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://foreverchanges.pro/item/4234/heavy-leather",
+        "note": "price null -> 600 from the foreverchanges.pro item page (single Forever source)"
+      }
+    }
+  ],
+  "guide_paths": [
+    {
+      "source": "https://www.wow-professions.com/forever/engineering-leveling-guide",
+      "steps": [
+        {
+          "from": 1,
+          "to": 35,
+          "recipe": "Rough Blasting Powder",
+          "crafts": 52
+        },
+        {
+          "from": 35,
+          "to": 55,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 26
+        },
+        {
+          "from": 55,
+          "to": 56,
+          "recipe": "Arclight Spanner",
+          "crafts": 1
+        },
+        {
+          "from": 56,
+          "to": 75,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 26,
+          "note": "yellow from 60; train Journeyman first"
+        },
+        {
+          "from": 75,
+          "to": 90,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 51
+        },
+        {
+          "from": 90,
+          "to": 100,
+          "recipe": "Coarse Dynamite",
+          "crafts": 17,
+          "note": "turns green at 97"
+        },
+        {
+          "from": 100,
+          "to": 105,
+          "recipe": "Silver Contact",
+          "crafts": 5,
+          "note": "alternative: 5 Flying Tiger Goggles"
+        },
+        {
+          "from": 105,
+          "to": 125,
+          "recipe": "Bronze Tube",
+          "crafts": 25,
+          "note": "keep 10"
+        },
+        {
+          "from": 125,
+          "to": 135,
+          "recipe": "Standard Scope",
+          "crafts": 10,
+          "note": "alternative: Heavy Blasting Powder"
+        },
+        {
+          "from": 135,
+          "to": 150,
+          "recipe": "Heavy Blasting Powder",
+          "crafts": 30,
+          "note": "made first, same range as the gizmos"
+        },
+        {
+          "from": 135,
+          "to": 150,
+          "recipe": "Whirring Bronze Gizmo",
+          "crafts": 15
+        }
+      ]
+    },
+    {
+      "source": "https://www.wowhead.com/forever/profession-leveling-guides/engineering",
+      "steps": [
+        {
+          "from": 1,
+          "to": 30,
+          "recipe": "Rough Blasting Powder",
+          "crafts": 32,
+          "note": "text also says 'craft 60 and save'"
+        },
+        {
+          "from": 30,
+          "to": 50,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 20,
+          "note": "text also says 'craft 30 and save'"
+        },
+        {
+          "from": 50,
+          "to": 51,
+          "recipe": "Arclight Spanner",
+          "crafts": 1
+        },
+        {
+          "from": 51,
+          "to": 75,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 29
+        },
+        {
+          "from": 75,
+          "to": 90,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 16
+        },
+        {
+          "from": 90,
+          "to": 100,
+          "recipe": "Coarse Dynamite",
+          "crafts": 15
+        },
+        {
+          "from": 100,
+          "to": 105,
+          "recipe": "Silver Contact",
+          "crafts": 5
+        },
+        {
+          "from": 105,
+          "to": 125,
+          "recipe": "Bronze Tube",
+          "crafts": 25
+        },
+        {
+          "from": 125,
+          "to": 135,
+          "recipe": "Standard Scope",
+          "crafts": 10
+        },
+        {
+          "from": 135,
+          "to": 150,
+          "recipe": "Whirring Bronze Gizmo",
+          "crafts": 23
+        }
+      ]
+    },
+    {
+      "source": "https://rankedboost.com/world-of-warcraft/forever/professions/engineering-leveling/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 45,
+          "recipe": "Crafted Light Shot",
+          "crafts": 33,
+          "note": "plus 33 Rough Blasting Powder made first"
+        },
+        {
+          "from": 45,
+          "to": 60,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 50
+        },
+        {
+          "from": 60,
+          "to": 75,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 21
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 12,
+          "note": "green"
+        },
+        {
+          "from": 80,
+          "to": 105,
+          "recipe": "Rough Boomstick",
+          "crafts": 26,
+          "note": "plus 26 Copper Tube and 26 bolts made first"
+        },
+        {
+          "from": 105,
+          "to": 125,
+          "recipe": "Bronze Tube",
+          "crafts": 26
+        },
+        {
+          "from": 125,
+          "to": 141,
+          "recipe": "Crafted Solid Shot",
+          "crafts": 16,
+          "note": "plus 16 Heavy Blasting Powder made first"
+        },
+        {
+          "from": 141,
+          "to": 145,
+          "recipe": "Whirring Bronze Gizmo",
+          "crafts": 7
+        },
+        {
+          "from": 145,
+          "to": 150,
+          "recipe": "Bronze Framework",
+          "crafts": 6
+        }
+      ],
+      "note": "craft counts and green thresholds are marked as estimates on the page"
+    },
+    {
+      "source": "https://metabot.gg/en/wow-forever/professions/engineering",
+      "steps": [
+        {
+          "from": 1,
+          "to": 38,
+          "recipe": "Rough Blasting Powder",
+          "crafts": 61
+        },
+        {
+          "from": 38,
+          "to": 40,
+          "recipe": "Crafted Light Shot",
+          "crafts": 3
+        },
+        {
+          "from": 40,
+          "to": 57,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 28
+        },
+        {
+          "from": 57,
+          "to": 68,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 13
+        },
+        {
+          "from": 68,
+          "to": 75,
+          "recipe": "Arclight Spanner",
+          "crafts": 8
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "recipe": "Copper Tube",
+          "crafts": 5
+        },
+        {
+          "from": 80,
+          "to": 93,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 20
+        },
+        {
+          "from": 93,
+          "to": 94,
+          "recipe": "Coarse Dynamite",
+          "crafts": 2
+        },
+        {
+          "from": 94,
+          "to": 107,
+          "recipe": "Copper Modulator",
+          "crafts": 16
+        },
+        {
+          "from": 107,
+          "to": 111,
+          "recipe": "Silver Contact",
+          "crafts": 4
+        },
+        {
+          "from": 111,
+          "to": 120,
+          "recipe": "Practice Lock",
+          "crafts": 10
+        },
+        {
+          "from": 120,
+          "to": 139,
+          "recipe": "Heavy Blasting Powder",
+          "crafts": 28
+        },
+        {
+          "from": 139,
+          "to": 140,
+          "recipe": "Whirring Bronze Gizmo",
+          "crafts": 2
+        },
+        {
+          "from": 140,
+          "to": 145,
+          "recipe": "Bronze Framework",
+          "crafts": 5
+        },
+        {
+          "from": 145,
+          "to": 160,
+          "recipe": "Aquadynamic Fish Attractor",
+          "crafts": 19,
+          "note": "step runs past 150"
+        }
+      ],
+      "note": "learn skills on this page are estimates (yellow minus 5), so the step boundaries are unreliable"
+    },
+    {
+      "source": "https://wowtbc.gg/warcraftforever/professions/engineering/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 30,
+          "recipe": "Rough Blasting Powder",
+          "crafts": 34
+        },
+        {
+          "from": 30,
+          "to": 37,
+          "recipe": "Rough Dynamite",
+          "crafts": 9
+        },
+        {
+          "from": 37,
+          "to": 53,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 20
+        },
+        {
+          "from": 53,
+          "to": 61,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 8
+        },
+        {
+          "from": 61,
+          "to": 62,
+          "recipe": "Arclight Spanner",
+          "crafts": 1
+        },
+        {
+          "from": 62,
+          "to": 75,
+          "recipe": "Copper Tube",
+          "crafts": 13
+        },
+        {
+          "from": 75,
+          "to": 85,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 10
+        },
+        {
+          "from": 85,
+          "to": 87,
+          "recipe": "Coarse Dynamite",
+          "crafts": 2
+        },
+        {
+          "from": 87,
+          "to": 90,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 5
+        },
+        {
+          "from": 90,
+          "to": 96,
+          "recipe": "Copper Modulator",
+          "crafts": 6
+        },
+        {
+          "from": 96,
+          "to": 100,
+          "recipe": "Silver Contact",
+          "crafts": 4
+        },
+        {
+          "from": 100,
+          "to": 125,
+          "recipe": "Flying Tiger Goggles",
+          "crafts": 25
+        },
+        {
+          "from": 125,
+          "to": 135,
+          "recipe": "Heavy Blasting Powder",
+          "crafts": 28
+        },
+        {
+          "from": 135,
+          "to": 145,
+          "recipe": "Flying Tiger Goggles",
+          "crafts": 17
+        },
+        {
+          "from": 145,
+          "to": 150,
+          "recipe": "Bronze Framework",
+          "crafts": 6
+        }
+      ],
+      "note": "AH-price-optimised route (prices rescanned every 24-72h)"
+    },
+    {
+      "source": "https://timesaver.gg/tools/wow-forever/professions/engineering",
+      "steps": [
+        {
+          "from": 1,
+          "to": 36,
+          "recipe": "Rough Blasting Powder",
+          "crafts": 50
+        },
+        {
+          "from": 36,
+          "to": 56,
+          "recipe": "Rough Dynamite",
+          "crafts": 51
+        },
+        {
+          "from": 56,
+          "to": 75,
+          "recipe": "Copper Tube",
+          "crafts": 19
+        },
+        {
+          "from": 75,
+          "to": 93,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 25
+        },
+        {
+          "from": 93,
+          "to": 105,
+          "recipe": "Crude Scope",
+          "crafts": 18
+        },
+        {
+          "from": 105,
+          "to": 125,
+          "recipe": "Bronze Tube",
+          "crafts": 26
+        },
+        {
+          "from": 125,
+          "to": 136,
+          "recipe": "Heavy Blasting Powder",
+          "crafts": 16
+        },
+        {
+          "from": 136,
+          "to": 145,
+          "recipe": "Whirring Bronze Gizmo",
+          "crafts": 13
+        },
+        {
+          "from": 145,
+          "to": 150,
+          "recipe": "Bronze Framework",
+          "crafts": 6
+        }
+      ],
+      "note": "'Cheapest' route, trainer recipes only, US Alliance AH medians of 2026-11-22"
+    },
+    {
+      "source": "https://www.gfinityesports.com/article/world-of-warcraft-forever-engineering-guide-1-300-leveling-trainers",
+      "steps": [
+        {
+          "from": 1,
+          "to": 30,
+          "recipe": "Rough Blasting Powder",
+          "crafts": 60
+        },
+        {
+          "from": 30,
+          "to": 50,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 30
+        },
+        {
+          "from": 50,
+          "to": 51,
+          "recipe": "Arclight Spanner",
+          "crafts": 1
+        },
+        {
+          "from": 51,
+          "to": 75,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 30
+        },
+        {
+          "from": 75,
+          "to": 85,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 20
+        },
+        {
+          "from": 85,
+          "to": 90,
+          "recipe": "Coarse Dynamite",
+          "crafts": 20
+        },
+        {
+          "from": 90,
+          "to": 100,
+          "recipe": "Silver Contact",
+          "crafts": 20
+        },
+        {
+          "from": 100,
+          "to": 120,
+          "recipe": "Flying Tiger Goggles",
+          "crafts": 30,
+          "note": "article lists wrong reagents (180 Bronze Bar, 120 Medium Leather)"
+        },
+        {
+          "from": 120,
+          "to": 125,
+          "recipe": "Bronze Tube",
+          "crafts": 5
+        },
+        {
+          "from": 125,
+          "to": 150,
+          "recipe": "Heavy Blasting Powder",
+          "crafts": 30
+        },
+        {
+          "from": 125,
+          "to": 150,
+          "recipe": "Whirring Bronze Gizmo",
+          "crafts": 15,
+          "note": "article calls it 'Whirring Bronze Unbound'"
+        }
+      ]
+    },
+    {
+      "source": "https://conquestcapped.com/guides/wow-forever/wow-forever-engineering/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 30,
+          "recipe": "Rough Blasting Powder",
+          "crafts": 64
+        },
+        {
+          "from": 30,
+          "to": 50,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 32
+        },
+        {
+          "from": 50,
+          "to": 51,
+          "recipe": "Arclight Spanner",
+          "crafts": 1
+        },
+        {
+          "from": 51,
+          "to": 75,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 32
+        },
+        {
+          "from": 75,
+          "to": 90,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 60
+        },
+        {
+          "from": 90,
+          "to": 100,
+          "recipe": "Coarse Dynamite",
+          "crafts": 20
+        },
+        {
+          "from": 100,
+          "to": 105,
+          "recipe": "Silver Contact",
+          "crafts": 5,
+          "note": "or 5 Flying Tiger Goggles"
+        },
+        {
+          "from": 105,
+          "to": 125,
+          "recipe": "Bronze Tube",
+          "crafts": 27
+        },
+        {
+          "from": 125,
+          "to": 135,
+          "recipe": "Standard Scope",
+          "crafts": 10
+        },
+        {
+          "from": 135,
+          "to": 150,
+          "recipe": "Heavy Blasting Powder",
+          "crafts": 30
+        },
+        {
+          "from": 135,
+          "to": 150,
+          "recipe": "Whirring Bronze Gizmo",
+          "crafts": 15
+        }
+      ]
+    },
+    {
+      "source": "https://foreverchanges.pro/professions/engineering",
+      "steps": [
+        {
+          "from": 1,
+          "to": 30,
+          "recipe": "Rough Blasting Powder",
+          "crafts": 33
+        },
+        {
+          "from": 30,
+          "to": 37,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 7
+        },
+        {
+          "from": 37,
+          "to": 45,
+          "recipe": "Rough Dynamite",
+          "crafts": 13
+        },
+        {
+          "from": 45,
+          "to": 54,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 14
+        },
+        {
+          "from": 54,
+          "to": 61,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 7
+        },
+        {
+          "from": 61,
+          "to": 75,
+          "recipe": "Copper Tube",
+          "crafts": 14
+        },
+        {
+          "from": 75,
+          "to": 95,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 44
+        },
+        {
+          "from": 95,
+          "to": 100,
+          "recipe": "Coarse Dynamite",
+          "crafts": 10
+        },
+        {
+          "from": 100,
+          "to": 125,
+          "recipe": "Flying Tiger Goggles",
+          "crafts": 25
+        },
+        {
+          "from": 125,
+          "to": 135,
+          "recipe": "Heavy Blasting Powder",
+          "crafts": 14
+        },
+        {
+          "from": 135,
+          "to": 145,
+          "recipe": "Flying Tiger Goggles",
+          "crafts": 15
+        },
+        {
+          "from": 145,
+          "to": 150,
+          "recipe": "Bronze Framework",
+          "crafts": 6
+        }
+      ],
+      "note": "Default 'least gold' route; craft counts are averages (~); reagents without an AH price are counted at vendor price (beta auction house prices of 2026-11-21)"
+    },
+    {
+      "source": "https://lfcarry.com/guides/wow-forever-engineering",
+      "steps": [
+        {
+          "from": 1,
+          "to": 30,
+          "recipe": "Rough Blasting Powder",
+          "crafts": 60
+        },
+        {
+          "from": 30,
+          "to": 50,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": 30
+        },
+        {
+          "from": 50,
+          "to": 51,
+          "recipe": "Arclight Spanner",
+          "crafts": 1
+        },
+        {
+          "from": 51,
+          "to": 75,
+          "recipe": "Rough Copper Bomb",
+          "crafts": 30
+        },
+        {
+          "from": 75,
+          "to": 90,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": 60
+        },
+        {
+          "from": 90,
+          "to": 100,
+          "recipe": "Coarse Dynamite",
+          "crafts": 20
+        },
+        {
+          "from": 100,
+          "to": 105,
+          "recipe": "Silver Contact",
+          "crafts": 5,
+          "note": "Flying Tiger Goggles can replace it"
+        },
+        {
+          "from": 105,
+          "to": 125,
+          "recipe": "Bronze Tube",
+          "crafts": 25
+        },
+        {
+          "from": 125,
+          "to": 135,
+          "recipe": "Standard Scope",
+          "crafts": 10
+        },
+        {
+          "from": 135,
+          "to": 150,
+          "recipe": "Heavy Blasting Powder",
+          "crafts": 30,
+          "note": "same range as the gizmos"
+        },
+        {
+          "from": 135,
+          "to": 150,
+          "recipe": "Whirring Bronze Gizmo",
+          "crafts": 15
+        }
+      ],
+      "note": "added by completeness pass"
+    },
+    {
+      "source": "https://www.ssegold.com/wow-forever-engineering-leveling",
+      "steps": [
+        {
+          "from": 1,
+          "to": 21,
+          "recipe": "Rough Blasting Powder",
+          "crafts": null
+        },
+        {
+          "from": 21,
+          "to": 31,
+          "recipe": "Rough Dynamite",
+          "crafts": null
+        },
+        {
+          "from": 31,
+          "to": 50,
+          "recipe": "Handful of Copper Bolts",
+          "crafts": null
+        },
+        {
+          "from": 50,
+          "to": 75,
+          "recipe": "Copper Tube",
+          "crafts": null,
+          "note": "article says 'Copper Tube and related components'"
+        },
+        {
+          "from": 75,
+          "to": 86,
+          "recipe": "Coarse Blasting Powder",
+          "crafts": null
+        },
+        {
+          "from": 86,
+          "to": 91,
+          "recipe": "Coarse Dynamite",
+          "crafts": null
+        },
+        {
+          "from": 91,
+          "to": 100,
+          "recipe": "Silver Contact",
+          "crafts": null
+        },
+        {
+          "from": 100,
+          "to": 125,
+          "recipe": "Practice Lock",
+          "crafts": null,
+          "note": "one of three recipes named for 100-125"
+        },
+        {
+          "from": 100,
+          "to": 125,
+          "recipe": "Large Copper Bomb",
+          "crafts": null,
+          "note": "one of three recipes named for 100-125"
+        },
+        {
+          "from": 100,
+          "to": 125,
+          "recipe": "Small Bronze Bomb",
+          "crafts": null,
+          "note": "one of three recipes named for 100-125"
+        },
+        {
+          "from": 125,
+          "to": 150,
+          "recipe": "Heavy Blasting Powder",
+          "crafts": null,
+          "note": "one of three recipes named for 125-150"
+        },
+        {
+          "from": 125,
+          "to": 150,
+          "recipe": "Whirring Bronze Gizmo",
+          "crafts": null,
+          "note": "one of three recipes named for 125-150"
+        },
+        {
+          "from": 125,
+          "to": 150,
+          "recipe": "Bronze Framework",
+          "crafts": null,
+          "note": "one of three recipes named for 125-150"
+        }
+      ],
+      "note": "added by completeness pass; the article says it is based on beta data and gives no craft counts"
+    }
+  ],
+  "open_questions": [
+    "Yield not verified in game for: SAF-T Tabs, SAF-T Dynamite, SAF-T Copper Bomb, EZ-Thro Wrap, EZ-Thro Copper Bomb XL, Hoof-Shaped Foot Pedal, No Slip SAF-T Padding. foreverchanges.pro, wowtbc.gg and metabot.gg all say 1 per craft, but the Wowhead Forever tooltip shows the created quantity as '(0)'.",
+    "Green thresholds with a half point: timesaver and wowtbc.gg round down (Handful of Copper Bolts 52, Coarse Dynamite 97, rockets 137, Standard Scope 147, ...), metabot rounds up (53, 98, 138, 148). This file uses the rounded-down values (also what wow-professions quotes: Coarse Dynamite 'green at 97').",
+    "Reagent Bot and Repair Bot colours are disputed 2 against 2 (audit status unconfirmed): timesaver 20/20/22/25 and 140/140/142/145 (kept in colors) with metabot agreeing on the grey points, versus foreverchanges.pro and wowtbc.gg 20/20/20/20 and 140/140/140/140 (stored in colorsAlt), which would mean they never give a skill point. A calculator should not use either recipe for skill-ups.",
+    "Repair Bot blueprint: foreverchanges.pro (Sneed, The Deadmines, 5.6%), the Wowhead Forever tooltip (Sneed 6.69%), the wiki (Drop), rankedboost and the local client item DB (npc drop: Sneed, no vendor entry) say drop; timesaver and wow.gg say vendor 'Happy Camper' (Dun Morogh) for 15s. An NPC called Happy Camper does exist in the local NPC DB (Dun Morogh and Durotar) but the item DB does not list it as a seller. Treated as drop; trainCost left null. Worth a 1-minute in-game check at Happy Camper.",
+    "Hoof-Shaped Foot Pedal schematic: wow-professions says 15 Carved Centaur Totems at Magram Honored; timesaver says 30 silver from Gorhak; foreverchanges.pro says sold by Gorhak (no price) and also a reward choice of the quest 'Gizmo for Warug'; the wiki says Quest. trainCost left null.",
+    "Merchant's Favor schematics have no copper price (trainCost null, see altCost). RESOLVED how it is earned (see forever_notes: Waylaid Crate turn-ins, 5-30 Favor per crate, not tradeable). Still open: there is no fixed gold equivalent - the real cost of 45 Favor is the AH price of 2-9 empty crates plus the materials to fill them, which this file does not hold; Artisan crate payouts are not confirmed.",
+    "Small Rocket schematics: PARTLY RESOLVED. The local Forever client item DB still puts Schematic: Small Blue/Green/Red Rocket inside the container 'Small Rocket Recipes' (item 21740), the reward of the Lunar Festival quest 'Small Rockets' (quest 8876) - i.e. the Classic source, only available during the Lunar Festival (not running in November). foreverchanges.pro says 'Classic: container 33%; Forever: acquisition source not recorded'. The three new colours (Schematic: Small Purple/White/Yellow Rocket, items 286076-286078) have no source in the local DB or on any site. Treat all six as unobtainable for now; rows keep source 'other'.",
+    "Per-recipe trainer costs come from timesaver.gg only among Forever sources. The audit compared them with legacy trainer data (wotlkdb.com): every Classic-era trainer recipe matches except Green Tinted Goggles (timesaver 750, legacy 450; 750 kept). Reagent Bot (105) and Sandpaper (500) are new and rest on timesaver alone. Starting recipes are given trainCost 0.",
+    "Copper Modulator (2s), Medium Leather (2s, Lhara / Darkmoon Faire only) and Heavy Leather (6s, Lhara only) vendor prices come from foreverchanges.pro item pages alone; whether Copper Modulator is limited stock in Forever is not stated there (flag carried over from Classic).",
+    "Vendor prices: the unit guesses for the wow-professions NPC pages (Wooden Stock 2s, Heavy Stock 20s, Bronze Tube 8s, Bronze Framework 24s, Silver Contact 1s, Gyrochronatom 30s) are now confirmed by foreverchanges.pro item pages, which print units. One vendor (Namdo Bizzfizzle) lists Copper Tube at 4s32c instead of 4s80c.",
+    "Stock sizes and restock timers of limited-stock parts (Rough/Coarse Blasting Powder, Copper Tube, Bronze Tube, Bronze Framework, Silver Contact) and of limited schematics are not confirmed for Forever; whether the Reagent Bot camp object sells blasting powder without a stock limit is unknown.",
+    "Limited-stock flag for the Minor Recombobulator schematic at Namdo Bizzfizzle is unverified in Forever (wow-professions: 'limited in Classic', vendor not yet re-checked).",
+    "Crafted Light/Heavy/Solid Shot show no vendor sell price in the Wowhead Forever tooltip; sellPrice left null.",
+    "Wowhead spell tooltips show 'Requires Engineering (N)' only as the created item's use requirement, so trainer learn skills could not be cross-checked there; they rest on timesaver + wowtbc.gg. Schematic item tooltips do confirm the skill for every vendor/drop schematic listed.",
+    "Deliberately omitted: Goblin Rocket Boots (schematic requires Engineering 130, Thermaplugg drop 0.44%; listed 130/245/255/265). It stays out because its reagents (Black Mageweave Boots, 2 Mithril Tube, 2 Goblin Rocket Fuel, Unstable Trigger) are skill 195-230 crafts whose own recipe rows are outside this 1-150 file, so it can never be a cheap step below 150. The other recipes that the audit pass had omitted (Harvester Override Signalcaster, Flame Deflector, 9-60 Battery Pack, Shredder Autosalvage Unit, SAF-T Bronze Bomb, Moonsight Rifle, SAF-T Jumbo Dynamite) were added by the completeness pass.",
+    "Pages that could not be read (re-tried 2026-11-21 in the completeness pass): icy-veins /engineering-leveling-guide and /engineering (HTTP 403), mobalytics profession-changes and engineering-profession-guide (403), overgear (403), epiccarry (403), dving.net (403), method.gg engineering guide (404), Wowhead's guide pages (not retried). wow.gg's route table only shows 'Calculating the route...'. warcrafttavern's Forever engineering page has no leveling path (it links to its Classic guide) and expcarry lists skill breakpoints without a route, so neither has a guide_paths entry. wow-professions trainer NPC pages list only the rank training, not the recipes each trainer teaches.",
+    "Trainer learn skills (learnSkill of every source=trainer row) are Classic values: foreverchanges.pro states the Forever client does not hold trainer requirements, so no datamined site can confirm them; only the hand-written guides (Wowhead, wow-professions) support them indirectly. Sandpaper is listed at 130 by three databases but at 120 by warcraft.wiki.gg.",
+    "guide_paths for metabot.gg, wowtbc.gg, timesaver.gg and gfinity were not re-read step by step in the audit (their route tables were cut off or blocked); the wow-professions, Wowhead, rankedboost and conquestcapped paths were re-read and match.",
+    "Limited-stock flags: foreverchanges.pro item pages do not mark limited stock for parts (only for schematics), so the limited flags on Rough/Coarse Blasting Powder, Copper Tube, Bronze Tube, Bronze Framework, Silver Contact, Gyrochronatom and Copper Modulator rest on wow-professions NPC pages or Classic behaviour.",
+    "Shredder Autosalvage Unit (135): row added as unconfirmed. It is a Season of Discovery recipe that wowtbc.gg, metabot.gg and the wiki list for Forever, timesaver.gg does not, and Wowhead marks 'May not be in WoW: Forever'. Spell id, tools, sell price and schematic source are unknown (null / empty).",
+    "SAF-T Jumbo Dynamite (150): schematic source unknown on every site and in the local item DB (wow.gg's page seems to say 'vendor, limited stock' but its layout could not be parsed reliably).",
+    "Rows added by the completeness pass: yields of SAF-T Bronze Bomb, SAF-T Jumbo Dynamite and 9-60 Battery Pack are 1 per wowtbc.gg but the Wowhead Forever tooltip prints '(0)'; trainer fees of Iron Strut (8s), Gyrochronatom (9s) and Gyromatic Micro-Adjustor (10s) rest on timesaver.gg alone.",
+    "Flame Deflector schematic drop rate: Wowhead Forever tooltip 0.54%, timesaver.gg 2% (both Mekgineer Thermaplugg).",
+    "foreverchanges.pro states that 33 Engineering recipes are left out of its list because the client does not describe them and that sources are known for only 111 of 158 recipes; a trainer recipe that exists only server-side would be invisible to every datamined list used here. No hand-written guide mentions such a recipe at or below 150.",
+    "Intermediate coverage: Iron Strut (160), Gyrochronatom (170) and the Gyromatic Micro-Adjustor tool (175) were added because Hoof-Shaped Foot Pedal / 9-60 Battery Pack need them; they are above 150 and exist only to make those two rows computable. Their own reagents (Iron Bar, Steel Bar) are smelted, not engineered."
+  ],
+  "audit_summary": {
+    "date": "2026-11-21",
+    "recipes": {
+      "confirmed": 59,
+      "corrected": 0,
+      "unconfirmed": 2
+    },
+    "method": "Every recipe row was re-derived from foreverchanges.pro (independent read of client 1.60.1.71037) and cross-read against wowtbc.gg and metabot.gg; tools and Classic deltas from Wowhead Forever/Classic tooltips; trainer fees against legacy trainer data (wotlkdb.com); all item ids against the local Questie item database (all names match); hotfix notes 2026-11-05..11-20 checked."
+  },
+  "completeness_summary": {
+    "date": "2026-11-21",
+    "recipes_added": [
+      "Harvester Override Signalcaster",
+      "9-60 Battery Pack",
+      "Flame Deflector",
+      "Shredder Autosalvage Unit",
+      "SAF-T Bronze Bomb",
+      "Moonsight Rifle",
+      "SAF-T Jumbo Dynamite",
+      "Iron Strut",
+      "Gyrochronatom",
+      "Gyromatic Micro-Adjustor"
+    ],
+    "guide_paths_added": [
+      "https://lfcarry.com/guides/wow-forever-engineering",
+      "https://www.ssegold.com/wow-forever-engineering-leveling"
+    ],
+    "trainer_coverage": "for every skill 1..149 at least one trainer/starting recipe is orange or yellow (no gaps)",
+    "vendor_items": "every reagent with a vendor entry in the local item DB already had a priced vendorItems row; none of the reagents of the added rows is vendor-sold except Gyrochronatom/Heavy Stock/Bronze Tube, which already had rows",
+    "method": "name diff of the recipe lists of timesaver.gg, wowtbc.gg, metabot.gg and warcraft.wiki.gg against this file; two new guides read (lfcarry, ssegold) plus expcarry breakpoints; tools/sell prices of added rows from Wowhead Forever tooltips; item ids and schematic sources checked against the local Questie item/quest/npc databases"
+  }
+}

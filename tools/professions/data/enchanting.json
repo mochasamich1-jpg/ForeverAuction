@@ -1,0 +1,4664 @@
+{
+  "profession": "enchanting",
+  "updated": "2026-11-21",
+  "sources": [
+    "https://forever.warcraftdb.com/list/spells?f=profession%3Ain%3A333",
+    "https://forever.warcraftdb.com/api/data/list/spells?page=1&per_page=100&f=profession%3Ain%3A333",
+    "https://wowtbc.gg/warcraftforever/professions/enchanting/",
+    "https://wowtbc.gg/page-data/warcraftforever/professions/enchanting/page-data.json",
+    "https://timesaver.gg/tools/wow-forever/professions/enchanting",
+    "https://timesaver.gg/blog/wow-forever-enchanting-wands-shuffle",
+    "https://www.wowhead.com/forever/profession-leveling-guides/enchanting",
+    "https://www.wow-professions.com/forever/enchanting-leveling-guide",
+    "https://www.icy-veins.com/wow-forever/enchanting-leveling-guide",
+    "https://www.method.gg/wow-forever/enchanting-in-wow-forever-1-300-leveling-guide-and-trainers",
+    "https://rankedboost.com/world-of-warcraft/forever/professions/enchanting-leveling/",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-enchanting/",
+    "https://skycoach.gg/blog/wow-forever/articles/forever-enchanting-guide",
+    "https://guided.news/en/guides/wow-forever-enchanting-1-225-disenchant-enchantments/",
+    "https://www.warcrafttavern.com/forever/guides/enchanting/",
+    "https://foreverchanges.pro/professions",
+    "https://foreverchanges.pro/patch-notes",
+    "https://www.wow-professions.com/classic/enchanting-leveling-guide-classic-wow",
+    "https://foreverchanges.pro/professions/enchanting",
+    "https://foreverchanges.pro/patch-notes/page/2",
+    "https://foreverchanges.pro/item/11287",
+    "https://foreverchanges.pro/item/247786",
+    "https://forever.warcraftdb.com/api/data/node/spell/7418",
+    "https://www.icy-veins.com/wow-forever/enchanting",
+    "https://warcraft.wiki.gg/wiki/Forever_enchanting_formulas",
+    "https://seemeta.com/en/wow-forever/professions/enchanting",
+    "https://wow.gg/professions/forever/enchanting",
+    "https://epiccarry.com/blogs/wow-forever-enchanting-guide/",
+    "https://lfcarry.com/guides/wow-forever-enchanting",
+    "https://allthings.how/?p=349140",
+    "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-enchanting-leveling-guide-1-300/",
+    "https://www.ssegold.com/wow-forever-enchanting-leveling",
+    "https://www.gfinityesports.com/article/world-of-warcraft-forever-enchanting-guide-1-300-leveling-trainers",
+    "https://blizzardwatch.com/2026/09/21/every-new-enchant-world-warcraft-forever/",
+    "https://www.warcrafttavern.com/forever/guides/alchemy/",
+    "https://foreverdb.net/item/3371",
+    "https://foreverchanges.pro/item/11134",
+    "https://foreverchanges.pro/item/11174",
+    "https://foreverchanges.pro/item/273103"
+  ],
+  "ranks": {
+    "apprentice": {
+      "charLevel": 1,
+      "cost": 10
+    },
+    "journeyman": {
+      "skillRequired": 50,
+      "charLevel": 10,
+      "cost": 500
+    },
+    "expert": {
+      "skillRequired": 125,
+      "charLevel": 20,
+      "cost": 5000
+    },
+    "evidence": "https://forever.warcraftdb.com/data/spell/7412",
+    "note": "warcraftdb trained-by tables: Apprentice (spell 7411) 10c, Journeyman (7412) 500c at skill 50 / level 10, Expert (7413) 5000c at skill 125 / level 20. Kitta Firewind alone is listed 10 percent cheaper (9c / 450c / 4500c). timesaver and conquestcapped give the same 10c / 5s / 50s. Apprentice caps at 75, Journeyman at 150; Journeyman can be trained from 50. Audit 2026-11-21: Journeyman skill 50 / level 10 confirmed by wow-professions, Icy Veins, Method (level 10), foreverchanges and ConquestCapped (\"Skill 50 and character level 10, 5 silver\"); the 500c fee by timesaver and ConquestCapped. Apprentice has no level requirement per wow-professions and Icy Veins."
+  },
+  "forever_notes": [
+    "New reagent Mote of Magic (item 247786): sold by Enchanting Supplies vendors for 10c each (14 vendors on foreverchanges, both factions), unlimited stock, and also made by the new auto-learned recipe Dust to Motes (unlocks at 10 per foreverchanges and timesaver) (1 Strange Dust -> 3 Mote of Magic). https://forever.warcraftdb.com/data/item/247786 ; https://foreverchanges.pro/item/247786",
+    "Runed Copper Rod now needs 1 Copper Rod + 1 Mote of Magic (Classic: 1 Copper Rod, 1 Strange Dust, 1 Lesser Magic Essence). https://forever.warcraftdb.com/data/spell/7421 ; Classic baseline https://www.wow-professions.com/classic/enchanting-leveling-guide-classic-wow",
+    "Spell 7418 is now 'Enchant Bracer - Inferior Stamina' (was Enchant Bracer - Minor Health): reagent 1 Mote of Magic, known at skill 1, colours 1/20/22/25, so it only carries you to about 20-25 (Classic Minor Health was 1 Strange Dust and stayed orange to 70). https://forever.warcraftdb.com/data/spell/7418",
+    "Spell 7420 is now 'Enchant Chest - Inferior Stamina' (was Chest - Minor Health): 1 Strange Dust, trainer at 15, colours 15/70/90/110. https://forever.warcraftdb.com/data/spell/7420",
+    "Enchant Bracer - Minor Deflect costs 1 Lesser Magic Essence only (Classic: 1 Lesser Magic Essence + 1 Strange Dust, confirmed by the \"Classic\" column on foreverchanges), colours 20/80/100/120: auto-learned, usable from skill 20 per foreverchanges and timesaver (warcraftdb and wowtbc show 1), a 1-essence craft that stays orange to 80. https://forever.warcraftdb.com/data/spell/7428 ; https://foreverchanges.pro/item/10938",
+    "Many low-level reagent costs were cut and Greater Magic Essence was removed from sub-110 recipes: Minor Absorption 1 LME (Classic 2 Strange Dust + 1 LME); Bracer Minor Stamina 2 Strange Dust (Classic 3); Cloak Minor Protection 2 Strange Dust, trainer-taught at 70 (Classic 3 Strange Dust + 1 Greater Magic Essence); Greater Magic Wand 1 Simple Wood + 2 LME (Classic 1 Greater Magic Essence); Runed Silver Rod 1 Silver Rod + 3 Strange Dust + 4 LME + 1 Shadowgem (Classic 6 Strange Dust + 3 Greater Magic Essence); 2H Lesser Intellect 4 LME (Classic 3 GME); 2H Minor Impact 1 Strange Dust + 1 Small Glimmering Shard (Classic 4 dust); Bracer Lesser Stamina 1 Soul Dust (Classic 2); Runed Golden Rod 1 Greater Astral Essence + 1 Soul Dust (Classic 2 + 2). Forever values: https://wowtbc.gg/warcraftforever/professions/enchanting/ and https://forever.warcraftdb.com/list/spells ; Classic baseline for the rod, wand, Minor/Lesser Stamina and Minor Impact figures: https://www.wow-professions.com/classic/enchanting-leveling-guide-classic-wow ; all Classic figures in this line match the \"Classic\" reagent column on https://foreverchanges.pro/professions/enchanting (2H Minor Impact was 4 Strange Dust + 1 Small Glimmering Shard).",
+    "Skycoach states the Classic skill-up thresholds 'mostly carried over' (e.g. Minor Stamina 50/100/120/140, Runed Silver Rod 100/130/150/170, Bracer Lesser Stamina 130/155/175/195); what changed is names, reagents and the new sub-25 curve (Inferior Stamina 1/20/22/25, Dust to Motes and Novice's Practice Wand yellow 10 / green 12 / grey 15). warcraftdb and wowtbc agree on all four thresholds for every one of the 64 recipes here; foreverchanges and timesaver agree on yellow and grey for all of them and differ only on the learn skill of the auto-learned recipes (see open_questions). https://skycoach.gg/blog/wow-forever/articles/forever-enchanting-guide ; https://wowtbc.gg/warcraftforever/professions/enchanting/",
+    "Rod requirements in Forever: Shield - Minor Stamina (105), Cloak - Lesser Protection (115), 2H Weapon - Lesser Spirit (110) and everything below 110 need only the Runed Copper Rod; the Runed Silver Rod is first required by Cloak - Minor Agility (110), Shield - Lesser Protection (115) and Chest - Stamina (120), and by every recipe from 120 up except Arcane Salvager (Runed Golden Rod). So a route can stay on the copper rod to about 120-130 and the Silver Rod craft itself (orange until 130) is a guaranteed point. https://wowtbc.gg/warcraftforever/professions/enchanting/",
+    "New Forever recipes at or below 150: Dust to Motes, Novice's Practice Wand, Enchanted Lute (camping, no skill-ups), Enchant Bracer - Minor Intellect, Enchant Bracer - Minor Healing Power, Enchant Bracer - Lesser Agility, Arcane Salvager (camping, no skill-ups), and the Merchant's Favor set (Mystic Mushroom, Polished Driftwood Icon, Tenets of the Silver Hand, Glimmering Staff, Soulstaff, Orb of Mystic Insight, Orb of Souls, Enchant Weapon - Insight / Recovery / Revelation). The Merchant's Favor formulas cost 45 Merchant's Favor currency each, are bind on pickup and turn yellow the moment they are learned (130/140/160/180 or 140/140/160/180) with expensive shard reagents, so none is a cheap leveling option. https://wowtbc.gg/warcraftforever/professions/enchanting/",
+    "Copper Rod is now also craftable by Blacksmiths (spell 1245287, 1 Copper Bar) besides being vendor-sold at 124c. https://forever.warcraftdb.com/data/item/6217",
+    "Vendor formula stock is disputed: warcraftdb shows unlimited stock for all of them, foreverchanges says Chest - Minor Intellect, Chest - Lesser Intellect, 2H Lesser Intellect, Cloak - Minor Agility, Boots - Minor Agility and Bracer - Lesser Strength are sold \"in limited stock\" (as in Classic) while Minor Wizard Oil and Minor Mana Oil are not limited. Prices agree: Cloak - Minor Agility 800c and Bracer - Lesser Strength 2500c at Dalria (Ashenvale) / Kulwia (Stonetalon), Boots - Minor Agility 1000c at Zixil / Nata Dawnstrider, 2H Lesser Intellect 500c, Chest - Minor Intellect 300c. Formula: Enchant Cloak - Minor Agility is bind on pickup in Forever. https://forever.warcraftdb.com/data/item/11039 ; https://foreverchanges.pro/item/11039",
+    "Strange Dust and Lesser Magic Essence are sold by Enchanting Supplies vendors at 800c each but in limited stock (1-3 per vendor), so they are a cap on AH price, not a bulk source. https://forever.warcraftdb.com/data/item/10940",
+    "Disenchanting gives skill-ups with difficulty 1/20/40/60 (guaranteed to 20, stops at 60), a free way through the first levels if you have greens. https://www.wowhead.com/forever/profession-leveling-guides/enchanting",
+    "Trainer costs for recipes are the Classic base costs (50c, 1s, 2s50c ... 25s at 150); one trainer (Kitta Firewind) is listed 10 percent cheaper. https://forever.warcraftdb.com/data/spell/7420",
+    "Hotfix log checked through 2026-11-22 (all six pages of foreverchanges patch notes). Two hotfixes touch enchanting recipes at or below 150: 2026-11-10 \"Arcane Salvager is crafted with the Runed Golden Rod (was Runed Truesilver Rod)\" and 2026-11-11 \"Campsite recipes ... now turn grey at the skill where they used to turn yellow ... The ones learned at 140 ... give none\", which is why Enchanted Lute is 20/20/20/20 and Arcane Salvager 140/140/140/140 (sites not yet updated show 20/20/22/25 and grey 145). No hotfix changes an enchanting reagent, a reagent vendor price, a trainer fee or the skill requirement of any other recipe here; the November vendor-price hotfixes are for crafted bind-on-pickup armor, Spectral Essence, Minor Arcane Elixir, Iron Grenade, Mild Spices and Gustberry Juice. The wand vendor value was changed twice in the beta (October 1: 1 copper; October 8: back up to 1s10c / 2s). https://foreverchanges.pro/patch-notes ; https://foreverchanges.pro/patch-notes/page/2 ; https://foreverchanges.pro/item/11287",
+    "Auto-learned recipes (no trainer, no recipe item): Runed Copper Rod and Enchant Bracer - Inferior Stamina come with Apprentice at skill 1; Dust to Motes and Novice's Practice Wand unlock at 10 and Enchant Bracer - Minor Deflect at 20 according to foreverchanges and timesaver, while warcraftdb and wowtbc show 1 for all five (Wowhead only shows the flag \"Recipe Hidden Until Known\" on these spells and no skill). Unverified in game. https://foreverchanges.pro/item/247786 ; https://timesaver.gg/tools/wow-forever/professions/enchanting",
+    "Vials are sold by vendors in stacks of five: Empty Vial 20c per 5 (4c each), Leaded Vial 2s per 5 (40c each). Only Minor Wizard Oil and Minor Mana Oil use them here, and their real cost is the Maple Seed (200c each, 2 for the mana oil). https://www.warcrafttavern.com/forever/guides/alchemy/ ; https://foreverdb.net/item/3371",
+    "Essence conversions are unchanged from Classic (3 lesser <-> 1 greater, item Use effect): Magic, Astral, Mystic and Nether all read 'Turn three lesser ... essences into a greater one' in the Forever client tooltips. A Greater Magic Essence can therefore stand in for 3 Lesser Magic Essence whenever it is cheaper. https://foreverchanges.pro/item/11134 ; https://foreverchanges.pro/item/11174 ; https://foreverchanges.pro/professions/enchanting"
+  ],
+  "recipes": [
+    {
+      "name": "Dust to Motes",
+      "spellId": 1245320,
+      "creates": {
+        "itemId": 247786,
+        "name": "Mote of Magic",
+        "qty": 3
+      },
+      "learnSkill": 10,
+      "source": "starting",
+      "sourceDetail": "Auto-learned, no trainer fee and no recipe item (wowtbc auto=true; warcraftdb lists no trainer). foreverchanges (Mote of Magic page: \"Enchanting (10) 3 per craft 10 12 15\"; Strange Dust page: \"Mote of Magic Learned at 10\") and timesaver (learn 10, yellow 10, grey 15) put it at skill 10, so it is never orange; warcraftdb and wowtbc show 1 (1/10/12/15).",
+      "trainCost": null,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 10,
+        "yellow": 10,
+        "green": 12,
+        "grey": 15
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": 0,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1245320",
+      "audit": {
+        "status": "unconfirmed",
+        "second_source": "https://foreverchanges.pro/item/247786",
+        "note": "Learn skill not settled, so this row is unconfirmed: learnSkill and colors.orange changed 1 -> 10 (the recipe then starts yellow) as the cautious reading. Learn-skill conflict: warcraftdb and wowtbc show 1 for every auto-learned recipe (warcraftdb also prints \"Enchanting (1)\" for recipes that are really taught much later, so its 1 is a placeholder), while foreverchanges (item pages, client build 1.60.1.71037) and timesaver give 10 (equal to the yellow point, so this could also be a fallback in those two sites). The later value is recorded; check the profession window in game. Reagents, items per craft (3) and yellow/green/grey 10/12/15 agree in warcraftdb, wowtbc, foreverchanges and timesaver."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Inferior Stamina",
+      "spellId": 7418,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Inferior Stamina",
+        "qty": 1
+      },
+      "learnSkill": 1,
+      "source": "starting",
+      "sourceDetail": "Learned automatically with Apprentice Enchanting (wowtbc flags auto=true; warcraftdb lists no trainer and no recipe item).",
+      "trainCost": null,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 1,
+        "yellow": 20,
+        "green": 22,
+        "grey": 25
+      },
+      "reagents": [
+        {
+          "itemId": 247786,
+          "name": "Mote of Magic",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7418",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 20/22/25 agree in wowtbc, foreverchanges, timesaver; learn skill 1 agrees in wowtbc. Learn skill: warcraftdb, wowtbc, the foreverchanges item pages (\"Learned at 1\") and every written guide (wow-professions, Icy Veins, Method: 2-20 x18) use it from skill 1; timesaver and one foreverchanges table print 20 (the yellow point) as the learn skill. 1 kept."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Minor Deflect",
+      "spellId": 7428,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Minor Deflect",
+        "qty": 1
+      },
+      "learnSkill": 20,
+      "source": "starting",
+      "sourceDetail": "Auto-learned, no trainer fee and no recipe item (wowtbc auto=true; warcraftdb lists no trainer). foreverchanges (\"Enchant Bracer - Minor Deflect Learned at 20\", colours 20/80/100/120) and timesaver (20/80/100/120) put it at skill 20; warcraftdb and wowtbc show 1. No Forever guide uses it below 20.",
+      "trainCost": null,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 20,
+        "yellow": 80,
+        "green": 100,
+        "grey": 120
+      },
+      "reagents": [
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7428",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://foreverchanges.pro/item/10938",
+        "note": "learnSkill and colors.orange 1 -> 20. Learn-skill conflict: warcraftdb and wowtbc show 1 for every auto-learned recipe (warcraftdb also prints \"Enchanting (1)\" for recipes that are really taught much later, so its 1 is a placeholder), while foreverchanges (item pages, client build 1.60.1.71037) and timesaver give 20 (neither the default 1 nor the yellow point 80). The later value is recorded; check the profession window in game. Reagent (1 Lesser Magic Essence) and yellow/green/grey 80/100/120 agree in warcraftdb, wowtbc, foreverchanges, timesaver and wow-professions."
+      }
+    },
+    {
+      "name": "Novice's Practice Wand",
+      "spellId": 1245321,
+      "creates": {
+        "itemId": 247789,
+        "name": "Novice's Practice Wand",
+        "qty": 1
+      },
+      "learnSkill": 10,
+      "source": "starting",
+      "sourceDetail": "Auto-learned, no trainer fee and no recipe item (wowtbc auto=true; warcraftdb lists no trainer). foreverchanges (item page 'Enchanting (10) 10 12 15'; Mote of Magic page 'Novice's Practice Wand Learned at 10') and timesaver (learn 10, yellow 10, grey 15; FAQ 'Novice's Practice Wand at 10') put it at skill 10, so it is never orange; warcraftdb and wowtbc show 1 (1/10/12/15) and Warcraft Tavern says the wand is made \"at Enchanting 1\".",
+      "trainCost": null,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 10,
+        "yellow": 10,
+        "green": 12,
+        "grey": 15
+      },
+      "reagents": [
+        {
+          "itemId": 4470,
+          "name": "Simple Wood",
+          "qty": 1
+        },
+        {
+          "itemId": 247786,
+          "name": "Mote of Magic",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": 5,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1245321",
+      "audit": {
+        "status": "unconfirmed",
+        "second_source": "https://foreverchanges.pro/item/247789",
+        "note": "Learn skill not settled, so this row is unconfirmed: learnSkill and colors.orange changed 1 -> 10 (the recipe then starts yellow) as the cautious reading. Learn-skill conflict: warcraftdb and wowtbc show 1 for every auto-learned recipe (warcraftdb also prints \"Enchanting (1)\" for recipes that are really taught much later, so its 1 is a placeholder), while foreverchanges (item pages, client build 1.60.1.71037) and timesaver give 10 (equal to the yellow point, so this could also be a fallback in those two sites). The later value is recorded; check the profession window in game. Reagents, items per craft (1) and yellow/green/grey 10/12/15 agree in warcraftdb, wowtbc, foreverchanges and timesaver."
+      }
+    },
+    {
+      "name": "Runed Copper Rod",
+      "spellId": 7421,
+      "creates": {
+        "itemId": 6218,
+        "name": "Runed Copper Rod",
+        "qty": 1
+      },
+      "learnSkill": 1,
+      "source": "starting",
+      "sourceDetail": "Learned automatically with Apprentice Enchanting (wowtbc flags auto=true; warcraftdb lists no trainer and no recipe item).",
+      "trainCost": null,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 1,
+        "yellow": 5,
+        "green": 7,
+        "grey": 10
+      },
+      "reagents": [
+        {
+          "itemId": 6217,
+          "name": "Copper Rod",
+          "qty": 1
+        },
+        {
+          "itemId": 247786,
+          "name": "Mote of Magic",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 24,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7421",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 5/7/10 agree in wowtbc, foreverchanges, timesaver; learn skill 1 agrees in wowtbc. timesaver prints learn 5 (the yellow point); warcraftdb, wowtbc, foreverchanges item page (\"Enchanting (1) 5 7 10\") and all guides say 1. Sell price 24c confirmed by timesaver and foreverchanges."
+      }
+    },
+    {
+      "name": "Minor Wizard Oil",
+      "spellId": 25124,
+      "creates": {
+        "itemId": 20744,
+        "name": "Minor Wizard Oil",
+        "qty": 1
+      },
+      "learnSkill": 5,
+      "source": "vendor",
+      "sourceDetail": "Formula: Minor Wizard Oil sold by Jessara Cordell (Stormwind City), Kania (Silithus), Kithas (Orgrimmar), Nasalanna Windsinger (Zephras Isle), Tilli Thistlefuzz (Dun Morogh) for 500c, unlimited stock per warcraftdb. wowtbc also lists vendors: Leo Sarn, Lilly, Nata Dawnstrider, Thaddeus Webb, Vaean.",
+      "trainCost": 500,
+      "recipeItemId": 20758,
+      "colors": {
+        "orange": 5,
+        "yellow": 30,
+        "green": 47,
+        "grey": 65
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 17034,
+          "name": "Maple Seed",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": 100,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/25124",
+      "note": "Created-quantity field reads 0 on warcraftdb and wowtbc (data shorthand); timesaver and foreverchanges both give 1 per craft.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 30/47/65 agree in wowtbc, foreverchanges, timesaver; learn skill 5 agrees in wowtbc, timesaver. Items per craft: warcraftdb and wowtbc store 0, timesaver and foreverchanges say 1; 1 kept. timesaver and foreverchanges show no green point for item recipes (they repeat yellow); green is the midpoint used by warcraftdb and wowtbc. Formula price 500c confirmed by wowtbc and foreverchanges."
+      }
+    },
+    {
+      "name": "Lesser Magic Wand",
+      "spellId": 14293,
+      "creates": {
+        "itemId": 11287,
+        "name": "Lesser Magic Wand",
+        "qty": 1
+      },
+      "learnSkill": 10,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 10. warcraftdb lists 8 trainers (Betty Quin, Eaysaa Brightgust, Kitta Firewind, Lalina Summermoon, Lucan Cordell, Melanie Sable, Nasalanna Windsinger, Thonys Pillarstone) at 50c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 45c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 50,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 10,
+        "yellow": 75,
+        "green": 95,
+        "grey": 115
+      },
+      "reagents": [
+        {
+          "itemId": 4470,
+          "name": "Simple Wood",
+          "qty": 1
+        },
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": 110,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/14293",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/11287",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 75/95/115 agree in wowtbc, foreverchanges, timesaver; learn skill 10 agrees in wowtbc, timesaver. Vendor sell price 110c confirmed by foreverchanges (client 1.60.1.71037) and timesaver/Wowhead; the \"wands sell for 1 copper\" change was the October 1 beta build and was changed again on October 8 (https://foreverchanges.pro/item/11287). Trainer fee 50c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Chest - Inferior Stamina",
+      "spellId": 7420,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Chest - Inferior Stamina",
+        "qty": 1
+      },
+      "learnSkill": 15,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 15. warcraftdb lists 8 trainers (Betty Quin, Eaysaa Brightgust, Kitta Firewind, Lalina Summermoon, Lucan Cordell, Melanie Sable, Nasalanna Windsinger, Thonys Pillarstone) at 50c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 45c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 50,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 15,
+        "yellow": 70,
+        "green": 90,
+        "grey": 110
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7420",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 70/90/110 agree in wowtbc, foreverchanges, timesaver; learn skill 15 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 50c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Chest - Minor Intellect",
+      "spellId": 7443,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Chest - Minor Intellect",
+        "qty": 1
+      },
+      "learnSkill": 20,
+      "source": "vendor",
+      "sourceDetail": "Formula: Enchant Chest - Minor Intellect sold by Jessara Cordell (Stormwind City), Kania (Silithus), Kithas (Orgrimmar), Nasalanna Windsinger (Zephras Isle), Tilli Thistlefuzz (Dun Morogh) for 300c, unlimited stock per warcraftdb. wowtbc also lists vendors: Eaysaa Brightgust, Leo Sarn, Lilly, Nata Dawnstrider, Thaddeus Webb, Vaean. Stock conflict: foreverchanges says this formula is sold \"in limited stock: when it is sold out, come back later\" (https://foreverchanges.pro/item/6342); warcraftdb shows unlimited stock.",
+      "trainCost": 300,
+      "recipeItemId": 6342,
+      "colors": {
+        "orange": 20,
+        "yellow": 80,
+        "green": 100,
+        "grey": 120
+      },
+      "reagents": [
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7443",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 80/100/120 agree in wowtbc, foreverchanges, timesaver; learn skill 20 agrees in wowtbc, foreverchanges, timesaver. Formula stock: limited per foreverchanges, unlimited per warcraftdb (see sourceDetail). Formula price 300c confirmed by wowtbc and foreverchanges."
+      }
+    },
+    {
+      "name": "Enchanted Lute",
+      "spellId": 1230643,
+      "creates": {
+        "itemId": 279976,
+        "name": "Enchanted Lute",
+        "qty": 1
+      },
+      "learnSkill": 20,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 20. warcraftdb lists 8 trainers (Betty Quin, Eaysaa Brightgust, Kitta Firewind, Lalina Summermoon, Lucan Cordell, Melanie Sable, Nasalanna Windsinger, Thonys Pillarstone) at 100c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 90c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 100,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 20,
+        "yellow": 20,
+        "green": 20,
+        "grey": 20
+      },
+      "reagents": [
+        {
+          "itemId": 4470,
+          "name": "Simple Wood",
+          "qty": 1
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 0,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1230643",
+      "note": "Never gives skill-ups: grey from the skill it is learned at (camping item).",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 20/20/20 agree in wowtbc, foreverchanges; learn skill 20 agrees in wowtbc, timesaver. Different yellow/grey in: timesaver. Hotfix of 2026-11-11: campsite recipes now turn grey where they used to turn yellow, so 20/20/20/20 (no skill-ups) is current; timesaver still shows the pre-hotfix 20/20/22/25 (https://foreverchanges.pro/patch-notes/page/2). Trainer fee: warcraftdb 100c, timesaver 105c."
+      }
+    },
+    {
+      "name": "Enchant Chest - Minor Absorption",
+      "spellId": 7426,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Chest - Minor Absorption",
+        "qty": 1
+      },
+      "learnSkill": 40,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 40. warcraftdb lists 8 trainers (Betty Quin, Eaysaa Brightgust, Kitta Firewind, Lalina Summermoon, Lucan Cordell, Melanie Sable, Nasalanna Windsinger, Thonys Pillarstone) at 100c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 90c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 100,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 40,
+        "yellow": 90,
+        "green": 110,
+        "grey": 130
+      },
+      "reagents": [
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7426",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 90/110/130 agree in wowtbc, foreverchanges, timesaver; learn skill 40 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 100c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Cloak - Minor Resistance",
+      "spellId": 7454,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Cloak - Minor Resistance",
+        "qty": 1
+      },
+      "learnSkill": 45,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 45. warcraftdb lists 8 trainers (Betty Quin, Eaysaa Brightgust, Kitta Firewind, Lalina Summermoon, Lucan Cordell, Melanie Sable, Nasalanna Windsinger, Thonys Pillarstone) at 100c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 90c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 100,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 45,
+        "yellow": 95,
+        "green": 115,
+        "grey": 135
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7454",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 95/115/135 agree in wowtbc, foreverchanges, timesaver; learn skill 45 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 100c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Minor Stamina",
+      "spellId": 7457,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Minor Stamina",
+        "qty": 1
+      },
+      "learnSkill": 50,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 50. warcraftdb lists 8 trainers (Betty Quin, Eaysaa Brightgust, Kitta Firewind, Lalina Summermoon, Lucan Cordell, Melanie Sable, Nasalanna Windsinger, Thonys Pillarstone) at 250c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 225c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 250,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 50,
+        "yellow": 100,
+        "green": 120,
+        "grey": 140
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7457",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 100/120/140 agree in wowtbc, foreverchanges, timesaver; learn skill 50 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 250c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Minor Spirit",
+      "spellId": 7766,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Minor Spirit",
+        "qty": 1
+      },
+      "learnSkill": 60,
+      "source": "drop",
+      "sourceDetail": "World drop (warcraftdb: Jergosh the Invoker 25% 1/4, Harvest Watcher 0.43%; timesaver: Mugglefin 0.56%, Apothecary Berard 0.28%). Tradeable (no bind line on tooltip), buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 6344,
+      "colors": {
+        "orange": 60,
+        "yellow": 105,
+        "green": 125,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7766",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 105/125/145 agree in wowtbc, foreverchanges, timesaver; learn skill 60 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Chest - Lesser Stamina",
+      "spellId": 7748,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Chest - Lesser Stamina",
+        "qty": 1
+      },
+      "learnSkill": 60,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 60. warcraftdb lists 8 trainers (Betty Quin, Eaysaa Brightgust, Kitta Firewind, Lalina Summermoon, Lucan Cordell, Melanie Sable, Nasalanna Windsinger, Thonys Pillarstone) at 250c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 225c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 250,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 60,
+        "yellow": 105,
+        "green": 125,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7748",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 105/125/145 agree in wowtbc, foreverchanges, timesaver; learn skill 60 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 250c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Minor Intellect",
+      "spellId": 1248458,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Minor Intellect",
+        "qty": 1
+      },
+      "learnSkill": 70,
+      "source": "drop",
+      "sourceDetail": "Forever-new formula, Binds when picked up. timesaver lists a drop (Vile Fin Tidehunter 0.09%); warcraftdb and wowtbc list no source.",
+      "trainCost": null,
+      "recipeItemId": 249474,
+      "colors": {
+        "orange": 70,
+        "yellow": 110,
+        "green": 130,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248458",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 110/130/150 agree in wowtbc, foreverchanges, timesaver; learn skill 70 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Cloak - Minor Protection",
+      "spellId": 7771,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Cloak - Minor Protection",
+        "qty": 1
+      },
+      "learnSkill": 70,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 70. warcraftdb lists 8 trainers (Betty Quin, Eaysaa Brightgust, Kitta Firewind, Lalina Summermoon, Lucan Cordell, Melanie Sable, Nasalanna Windsinger, Thonys Pillarstone) at 200c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 180c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff). Also taught by Formula: Imbue Cloak - Protection (item 6345; warcraftdb lists no source for that item).",
+      "trainCost": 200,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 70,
+        "yellow": 110,
+        "green": 130,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7771",
+      "note": "Trainer teaches it at 70 (warcraftdb trained-by table, wowtbc). The alternative Formula: Imbue Cloak - Protection requires 90; timesaver shows 90 as its first threshold.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 110/130/150 agree in wowtbc, foreverchanges, timesaver; learn skill 70 agrees in wowtbc. Trainer recipe at 70 for 200c in warcraftdb (8 trainers) and wowtbc; Icy Veins and wow-professions treat it as a trainer recipe. timesaver, foreverchanges, RankedBoost and guided.news only know the old Formula: Imbue Cloak - Protection (requires 90, no source), so they show 90 as the first threshold."
+      }
+    },
+    {
+      "name": "Greater Magic Wand",
+      "spellId": 14807,
+      "creates": {
+        "itemId": 11288,
+        "name": "Greater Magic Wand",
+        "qty": 1
+      },
+      "learnSkill": 70,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 70. warcraftdb lists 8 trainers (Betty Quin, Eaysaa Brightgust, Kitta Firewind, Lalina Summermoon, Lucan Cordell, Melanie Sable, Nasalanna Windsinger, Thonys Pillarstone) at 200c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 180c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 200,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 70,
+        "yellow": 110,
+        "green": 130,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 4470,
+          "name": "Simple Wood",
+          "qty": 1
+        },
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": 200,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/14807",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/11288",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 110/130/150 agree in wowtbc, foreverchanges, timesaver; learn skill 70 agrees in wowtbc, timesaver. Vendor sell price 200c confirmed by foreverchanges (client 1.60.1.71037) and timesaver/Wowhead; the \"wands sell for 1 copper\" change was the October 1 beta build and was changed again on October 8 (https://foreverchanges.pro/item/11288). Trainer fee 200c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Minor Agility",
+      "spellId": 7779,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Minor Agility",
+        "qty": 1
+      },
+      "learnSkill": 80,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 80. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 400c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 360c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 400,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 80,
+        "yellow": 115,
+        "green": 135,
+        "grey": 155
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7779",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 115/135/155 agree in wowtbc, foreverchanges, timesaver; learn skill 80 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 400c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Minor Strength",
+      "spellId": 7782,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Minor Strength",
+        "qty": 1
+      },
+      "learnSkill": 80,
+      "source": "drop",
+      "sourceDetail": "World drop (warcraftdb: Ghostly Citizen, Dark Iron Engineer, Scarlet Zealot; timesaver: Wild Buck 0.99%, Cannoneer Whessan 0.18%). Tradeable, buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 6347,
+      "colors": {
+        "orange": 80,
+        "yellow": 115,
+        "green": 135,
+        "grey": 155
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 3
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7782",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 115/135/155 agree in wowtbc, foreverchanges, timesaver; learn skill 80 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Chest - Lesser Intellect",
+      "spellId": 7776,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Chest - Lesser Intellect",
+        "qty": 1
+      },
+      "learnSkill": 80,
+      "source": "vendor",
+      "sourceDetail": "Formula: Enchant Chest - Lesser Intellect (item 6346) sold by Kithas (Orgrimmar) and Lilly per wowtbc and timesaver (Horde vendors); 400c is wowtbc's figure (same as Classic). warcraftdb has no vendor row for it; local Questie data lists vendor NPCs 3346 and 5757. Tradeable. Stock conflict: foreverchanges says this formula is sold \"in limited stock: when it is sold out, come back later\" (https://foreverchanges.pro/item/6346); warcraftdb shows unlimited stock. Horde-only vendors; also drops from Wrathtail Sea Witch (Ashenvale) per foreverchanges. The 400c price is in wowtbc only.",
+      "trainCost": 400,
+      "recipeItemId": 6346,
+      "colors": {
+        "orange": 80,
+        "yellow": 115,
+        "green": 135,
+        "grey": 155
+      },
+      "reagents": [
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7776",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 115/135/155 agree in wowtbc, foreverchanges, timesaver; learn skill 80 agrees in wowtbc, foreverchanges, timesaver. Formula stock: limited per foreverchanges, unlimited per warcraftdb (see sourceDetail). Vendor price 400c has one source (wowtbc); vendors Kithas and Lilly confirmed by timesaver and foreverchanges."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Minor Healing Power",
+      "spellId": 1248459,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Minor Healing Power",
+        "qty": 1
+      },
+      "learnSkill": 90,
+      "source": "drop",
+      "sourceDetail": "Forever-new formula (item 249475), Binds when picked up, so it cannot be bought on the AH. foreverchanges: drops from Dark Strand Cultist (Ashenvale), seen 4 times in 249 kills. warcraftdb, wowtbc and timesaver list no source.",
+      "trainCost": null,
+      "recipeItemId": 249475,
+      "colors": {
+        "orange": 90,
+        "yellow": 120,
+        "green": 140,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248459",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://foreverchanges.pro/item/249475",
+        "note": "source other -> drop (Dark Strand Cultist, Ashenvale) per foreverchanges; formula is bind on pickup. Reagents and thresholds agree in wowtbc, foreverchanges and timesaver."
+      }
+    },
+    {
+      "name": "Enchant Weapon - Minor Beastslayer",
+      "spellId": 7786,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Weapon - Minor Beastslayer",
+        "qty": 1
+      },
+      "learnSkill": 90,
+      "source": "drop",
+      "sourceDetail": "World drop (timesaver: Takk the Leaper 0.36%, Firecaller Radison 0.3%); warcraftdb lists no source. Tradeable, buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 6348,
+      "colors": {
+        "orange": 90,
+        "yellow": 120,
+        "green": 140,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 2
+        },
+        {
+          "itemId": 10939,
+          "name": "Greater Magic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7786",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 120/140/160 agree in wowtbc, foreverchanges, timesaver; learn skill 90 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Weapon - Minor Striking",
+      "spellId": 7788,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Weapon - Minor Striking",
+        "qty": 1
+      },
+      "learnSkill": 90,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 90. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 500c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 450c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 90,
+        "yellow": 120,
+        "green": 140,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 10978,
+          "name": "Small Glimmering Shard",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7788",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 120/140/160 agree in wowtbc, foreverchanges, timesaver; learn skill 90 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 500c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Intellect",
+      "spellId": 7793,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant 2H Weapon - Lesser Intellect",
+        "qty": 1
+      },
+      "learnSkill": 100,
+      "source": "vendor",
+      "sourceDetail": "Formula: Enchant 2H Weapon - Lesser Intellect sold by Kithas (Orgrimmar), Tilli Thistlefuzz (Dun Morogh) for 500c, unlimited stock per warcraftdb. wowtbc also lists vendors: Nata Dawnstrider. Stock conflict: foreverchanges says this formula is sold \"in limited stock: when it is sold out, come back later\" (https://foreverchanges.pro/item/6349); warcraftdb shows unlimited stock.",
+      "trainCost": 500,
+      "recipeItemId": 6349,
+      "colors": {
+        "orange": 100,
+        "yellow": 130,
+        "green": 150,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 4
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7793",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 130/150/170 agree in wowtbc, foreverchanges, timesaver; learn skill 100 agrees in wowtbc, foreverchanges, timesaver. Formula stock: limited per foreverchanges, unlimited per warcraftdb (see sourceDetail). Formula price 500c confirmed by wowtbc and foreverchanges."
+      }
+    },
+    {
+      "name": "Enchant 2H Weapon - Minor Impact",
+      "spellId": 7745,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant 2H Weapon - Minor Impact",
+        "qty": 1
+      },
+      "learnSkill": 100,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 100. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 500c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 450c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 100,
+        "yellow": 130,
+        "green": 150,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 10978,
+          "name": "Small Glimmering Shard",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7745",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 130/150/170 agree in wowtbc, foreverchanges, timesaver; learn skill 100 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 500c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Runed Silver Rod",
+      "spellId": 7795,
+      "creates": {
+        "itemId": 6339,
+        "name": "Runed Silver Rod",
+        "qty": 1
+      },
+      "learnSkill": 100,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 100. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 1000c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 900c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 1000,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 100,
+        "yellow": 130,
+        "green": 150,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 6338,
+          "name": "Silver Rod",
+          "qty": 1
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 3
+        },
+        {
+          "itemId": 10938,
+          "name": "Lesser Magic Essence",
+          "qty": 4
+        },
+        {
+          "itemId": 1210,
+          "name": "Shadowgem",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 24,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7795",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 130/150/170 agree in wowtbc, foreverchanges, timesaver; learn skill 100 agrees in wowtbc, timesaver. Trainer fee 1000c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Shield - Minor Stamina",
+      "spellId": 13378,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Shield - Minor Stamina",
+        "qty": 1
+      },
+      "learnSkill": 105,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 105. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 600c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 540c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 600,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 105,
+        "yellow": 130,
+        "green": 150,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13378",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 130/150/170 agree in wowtbc, foreverchanges, timesaver; learn skill 105 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 600c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Spirit",
+      "spellId": 13380,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant 2H Weapon - Lesser Spirit",
+        "qty": 1
+      },
+      "learnSkill": 110,
+      "source": "drop",
+      "sourceDetail": "World drop (timesaver: Lord Condar 0.4%, Foreman Rigger 0.3%); warcraftdb lists no source. Tradeable, buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 11038,
+      "colors": {
+        "orange": 110,
+        "yellow": 135,
+        "green": 155,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 3
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13380",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 135/155/175 agree in wowtbc, foreverchanges, timesaver; learn skill 110 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Cloak - Minor Agility",
+      "spellId": 13419,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Cloak - Minor Agility",
+        "qty": 1
+      },
+      "learnSkill": 110,
+      "source": "vendor",
+      "sourceDetail": "Formula: Enchant Cloak - Minor Agility sold by Dalria (Ashenvale), Kulwia (Stonetalon Mountains) for 800c, unlimited stock per warcraftdb. Formula binds when picked up. Also a drop. Stock conflict: foreverchanges says this formula is sold \"in limited stock: when it is sold out, come back later\" (https://foreverchanges.pro/item/11039); warcraftdb shows unlimited stock.",
+      "trainCost": 800,
+      "recipeItemId": 11039,
+      "colors": {
+        "orange": 110,
+        "yellow": 135,
+        "green": 155,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13419",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 135/155/175 agree in wowtbc, foreverchanges, timesaver; learn skill 110 agrees in wowtbc, foreverchanges, timesaver. Formula stock: limited per foreverchanges, unlimited per warcraftdb (see sourceDetail). Formula price 800c confirmed by wowtbc and foreverchanges."
+      }
+    },
+    {
+      "name": "Enchant Cloak - Lesser Protection",
+      "spellId": 13421,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Cloak - Lesser Protection",
+        "qty": 1
+      },
+      "learnSkill": 115,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 115. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 800c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 720c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 800,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 115,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 3
+        },
+        {
+          "itemId": 10978,
+          "name": "Small Glimmering Shard",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Copper Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13421",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 115 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 800c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Shield - Lesser Protection",
+      "spellId": 13464,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Shield - Lesser Protection",
+        "qty": 1
+      },
+      "learnSkill": 115,
+      "source": "drop",
+      "sourceDetail": "World drop (timesaver: Lake Thresher 0.36%, Apothecary Berard 0.18%); warcraftdb lists no source. Tradeable, buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 11081,
+      "colors": {
+        "orange": 115,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 10978,
+          "name": "Small Glimmering Shard",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13464",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 115 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Lesser Spirit",
+      "spellId": 7859,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Lesser Spirit",
+        "qty": 1
+      },
+      "learnSkill": 120,
+      "source": "drop",
+      "sourceDetail": "World drop (timesaver: Azzere the Skyblade 0.16% +2); warcraftdb lists no source. Tradeable, buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 6375,
+      "colors": {
+        "orange": 120,
+        "yellow": 145,
+        "green": 165,
+        "grey": 185
+      },
+      "reagents": [
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7859",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 145/165/185 agree in wowtbc, foreverchanges, timesaver; learn skill 120 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Chest - Stamina",
+      "spellId": 7857,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Chest - Stamina",
+        "qty": 1
+      },
+      "learnSkill": 120,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 120. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 1000c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 900c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 1000,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 120,
+        "yellow": 145,
+        "green": 165,
+        "grey": 185
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 2
+        },
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7857",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 145/165/185 agree in wowtbc, foreverchanges, timesaver; learn skill 120 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 1000c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Boots - Minor Agility",
+      "spellId": 7867,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Boots - Minor Agility",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "source": "vendor",
+      "sourceDetail": "Formula: Enchant Boots - Minor Agility sold by Zixil (Hillsbrad Foothills) for 1000c, unlimited stock per warcraftdb. wowtbc also lists vendors: Nata Dawnstrider. Stock conflict: foreverchanges says this formula is sold \"in limited stock: when it is sold out, come back later\" (https://foreverchanges.pro/item/6377); warcraftdb shows unlimited stock.",
+      "trainCost": 1000,
+      "recipeItemId": 6377,
+      "colors": {
+        "orange": 125,
+        "yellow": 150,
+        "green": 170,
+        "grey": 190
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 3
+        },
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7867",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 150/170/190 agree in wowtbc, foreverchanges, timesaver; learn skill 125 agrees in wowtbc, foreverchanges, timesaver. Formula stock: limited per foreverchanges, unlimited per warcraftdb (see sourceDetail). Formula price 1000c confirmed by wowtbc and foreverchanges."
+      }
+    },
+    {
+      "name": "Enchant Boots - Minor Stamina",
+      "spellId": 7863,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Boots - Minor Stamina",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 125. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 1400c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 1260c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff). Also taught by Formula: Enchant Boots - Minor Stamina (item 6376; warcraftdb lists no source for that item).",
+      "trainCost": 1400,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 125,
+        "yellow": 150,
+        "green": 170,
+        "grey": 190
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 4
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7863",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 150/170/190 agree in wowtbc, foreverchanges, timesaver; learn skill 125 agrees in wowtbc, foreverchanges, timesaver. Trainer recipe at 125 for 1400c in warcraftdb (3 trainers) and wowtbc; wow-professions uses it as a plain trainer step. timesaver and foreverchanges list only the formula item 6376 with no source. Trainer fee has no second source."
+      }
+    },
+    {
+      "name": "Enchant Cloak - Lesser Fire Resistance",
+      "spellId": 7861,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Cloak - Lesser Fire Resistance",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 125. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 1250c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 1125c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 1250,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 125,
+        "yellow": 150,
+        "green": 170,
+        "grey": 190
+      },
+      "reagents": [
+        {
+          "itemId": 6371,
+          "name": "Fire Oil",
+          "qty": 1
+        },
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7861",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 150/170/190 agree in wowtbc, foreverchanges, timesaver; learn skill 125 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 1250c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Lesser Stamina",
+      "spellId": 13501,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Lesser Stamina",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 130. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 1500c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 1350c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 1500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 130,
+        "yellow": 155,
+        "green": 175,
+        "grey": 195
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13501",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 155/175/195 agree in wowtbc, foreverchanges, timesaver; learn skill 130 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 1500c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Shield - Lesser Spirit",
+      "spellId": 13485,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Shield - Lesser Spirit",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 130. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 1500c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 1350c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 1500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 130,
+        "yellow": 155,
+        "green": 175,
+        "grey": 195
+      },
+      "reagents": [
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13485",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 155/175/195 agree in wowtbc, foreverchanges, timesaver; learn skill 130 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 1500c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Mystic Mushroom",
+      "spellId": 1248752,
+      "creates": {
+        "itemId": 249396,
+        "name": "Mystic Mushroom",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "other",
+      "sourceDetail": "Formula: Mystic Mushroom costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249476,
+      "colors": {
+        "orange": 130,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 10978,
+          "name": "Small Glimmering Shard",
+          "qty": 1
+        },
+        {
+          "itemId": 10939,
+          "name": "Greater Magic Essence",
+          "qty": 2
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 5
+        },
+        {
+          "itemId": 4605,
+          "name": "Red-speckled Mushroom",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": 499,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248752",
+      "note": "Created-quantity field reads 0 on warcraftdb and wowtbc (data shorthand); timesaver and foreverchanges both give 1 per craft.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 130 agrees in wowtbc, timesaver. Items per craft: warcraftdb and wowtbc store 0, timesaver and foreverchanges say 1; 1 kept. timesaver and foreverchanges show no green point for item recipes (they repeat yellow); green is the midpoint used by warcraftdb and wowtbc. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Polished Driftwood Icon",
+      "spellId": 1248755,
+      "creates": {
+        "itemId": 249398,
+        "name": "Polished Driftwood Icon",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "other",
+      "sourceDetail": "Formula: Polished Driftwood Icon costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249478,
+      "colors": {
+        "orange": 130,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 1
+        },
+        {
+          "itemId": 10939,
+          "name": "Greater Magic Essence",
+          "qty": 2
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 3
+        },
+        {
+          "itemId": 4470,
+          "name": "Simple Wood",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": 499,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248755",
+      "note": "Created-quantity field reads 0 on warcraftdb and wowtbc (data shorthand); timesaver and foreverchanges both give 1 per craft.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 130 agrees in wowtbc, timesaver. Items per craft: warcraftdb and wowtbc store 0, timesaver and foreverchanges say 1; 1 kept. timesaver and foreverchanges show no green point for item recipes (they repeat yellow); green is the midpoint used by warcraftdb and wowtbc. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Tenets of the Silver Hand",
+      "spellId": 1248754,
+      "creates": {
+        "itemId": 249397,
+        "name": "Tenets of the Silver Hand",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "other",
+      "sourceDetail": "Formula: Tenets of the Silver Hand costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249477,
+      "colors": {
+        "orange": 130,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 1
+        },
+        {
+          "itemId": 10939,
+          "name": "Greater Magic Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 2
+        },
+        {
+          "itemId": 3013,
+          "name": "Scroll of Protection",
+          "qty": 5
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": 450,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248754",
+      "note": "Created-quantity field reads 0 on warcraftdb and wowtbc (data shorthand); timesaver and foreverchanges both give 1 per craft.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 130 agrees in wowtbc, timesaver. Items per craft: warcraftdb and wowtbc store 0, timesaver and foreverchanges say 1; 1 kept. timesaver and foreverchanges show no green point for item recipes (they repeat yellow); green is the midpoint used by warcraftdb and wowtbc. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Enchant Cloak - Lesser Shadow Resistance",
+      "spellId": 13522,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Cloak - Lesser Shadow Resistance",
+        "qty": 1
+      },
+      "learnSkill": 135,
+      "source": "drop",
+      "sourceDetail": "World drop (warcraftdb: Shadowfang Whitescalp, Bluegill Puddlejumper, Hillsbrad Farmhand; timesaver: Sister Riven 0.26%, Holdout Warrior 0.16%). Tradeable, buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 11098,
+      "colors": {
+        "orange": 135,
+        "yellow": 160,
+        "green": 180,
+        "grey": 200
+      },
+      "reagents": [
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 6048,
+          "name": "Shadow Protection Potion",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13522",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 160/180/200 agree in wowtbc, foreverchanges, timesaver; learn skill 135 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Arcane Salvager",
+      "spellId": 1263056,
+      "creates": {
+        "itemId": 279985,
+        "name": "Arcane Salvager",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "vendor",
+      "sourceDetail": "Blueprint: Arcane Salvager sold by Happy Camper (Durotar) for 1500c, unlimited stock per warcraftdb. Also a drop. Completeness pass: foreverchanges (item 273103, 'seen in game') records the blueprint as a dungeon drop: Rath'mael (Ruins of Lordaeron) 6.5 percent, Shade of the Archmage (City of Dalaran) 7.6 percent, Charlga Razorflank (Razorfen Kraul) 7 percent, plus trash drops in Dalaran and Razorfen Kraul; warcraft.wiki.gg also says Drop. The Happy Camper vendor is in warcraftdb only.",
+      "trainCost": 1500,
+      "recipeItemId": 273103,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 140,
+        "grey": 140
+      },
+      "reagents": [
+        {
+          "itemId": 11137,
+          "name": "Vision Dust",
+          "qty": 2
+        },
+        {
+          "itemId": 11174,
+          "name": "Lesser Nether Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Golden Rod"
+      ],
+      "sellPrice": 0,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1263056",
+      "note": "Never gives skill-ups: grey from the skill it is learned at (camping item).",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/140/140 agree in wowtbc, foreverchanges; learn skill 140 agrees in wowtbc, timesaver. Different yellow/grey in: timesaver. Hotfixes: 2026-11-10 changed its tool to the Runed Golden Rod (was Runed Truesilver Rod); 2026-11-11 campsite recipes learned at 140 give no skill-ups, so 140/140/140/140 is current (timesaver still shows grey 145) (https://foreverchanges.pro/patch-notes/page/2). The 1500c vendor (Happy Camper) is in warcraftdb only; wowtbc and foreverchanges record no vendor."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Lesser Agility",
+      "spellId": 1248460,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Lesser Agility",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "other",
+      "sourceDetail": "Formula: Enchant Bracer - Lesser Agility costs 60 x Carved Centaur Totem (item 254432, Desolace quest/drop item) from Gorhak (Desolace); also a choice reward of the quest 'Mysterious Mysticism' (Desolace). Binds when picked up.",
+      "trainCost": null,
+      "recipeItemId": 249486,
+      "colors": {
+        "orange": 140,
+        "yellow": 165,
+        "green": 185,
+        "grey": 205
+      },
+      "reagents": [
+        {
+          "itemId": 11134,
+          "name": "Lesser Mystic Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248460",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 165/185/205 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, foreverchanges, timesaver. Formula cost 60 Carved Centaur Totem from Gorhak (Desolace) confirmed by foreverchanges and timesaver; wowtbc shows a price of 10000 that no other source has."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Lesser Strength",
+      "spellId": 13536,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Lesser Strength",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "vendor",
+      "sourceDetail": "Formula: Enchant Bracer - Lesser Strength sold by Dalria (Ashenvale), Kulwia (Stonetalon Mountains) for 2500c, unlimited stock per warcraftdb. Stock conflict: foreverchanges says this formula is sold \"in limited stock: when it is sold out, come back later\" (https://foreverchanges.pro/item/11101); warcraftdb shows unlimited stock.",
+      "trainCost": 2500,
+      "recipeItemId": 11101,
+      "colors": {
+        "orange": 140,
+        "yellow": 165,
+        "green": 185,
+        "grey": 205
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13536",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 165/185/205 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, foreverchanges, timesaver. Formula stock: limited per foreverchanges, unlimited per warcraftdb (see sourceDetail). Formula price 2500c confirmed by wowtbc and foreverchanges."
+      }
+    },
+    {
+      "name": "Enchant Chest - Lesser Absorption",
+      "spellId": 13538,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Chest - Lesser Absorption",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 140. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 2500c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 2250c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 2500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 140,
+        "yellow": 165,
+        "green": 185,
+        "grey": 205
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13538",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 165/185/205 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 2500c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Weapon - Insight",
+      "spellId": 1248757,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Weapon - Insight",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "other",
+      "sourceDetail": "Formula: Enchant Weapon - Insight costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249479,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 10
+        },
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 4
+        },
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 4
+        },
+        {
+          "itemId": 249391,
+          "name": "Pyrite",
+          "qty": 4
+        },
+        {
+          "itemId": 249399,
+          "name": "Frilled Lichen",
+          "qty": 4
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248757",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, foreverchanges, timesaver. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Enchant Weapon - Lesser Striking",
+      "spellId": 13503,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Weapon - Lesser Striking",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 140. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 2000c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 1800c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 2000,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 140,
+        "yellow": 165,
+        "green": 185,
+        "grey": 205
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13503",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 165/185/205 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 2000c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Weapon - Recovery",
+      "spellId": 1248760,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Weapon - Recovery",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "other",
+      "sourceDetail": "Formula: Enchant Weapon - Recovery costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249480,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 6
+        },
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 4
+        },
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 6
+        },
+        {
+          "itemId": 249391,
+          "name": "Pyrite",
+          "qty": 4
+        },
+        {
+          "itemId": 2775,
+          "name": "Silver Ore",
+          "qty": 4
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248760",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, foreverchanges, timesaver. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Enchant Weapon - Revelation",
+      "spellId": 1248805,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Weapon - Revelation",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "other",
+      "sourceDetail": "Formula: Enchant Weapon - Revelation costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249481,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 8
+        },
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 6
+        },
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 2
+        },
+        {
+          "itemId": 249409,
+          "name": "Cerulean Dye",
+          "qty": 4
+        },
+        {
+          "itemId": 249410,
+          "name": "Sulfuric Acid",
+          "qty": 4
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248805",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, foreverchanges, timesaver. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Glimmering Staff",
+      "spellId": 1248703,
+      "creates": {
+        "itemId": 249392,
+        "name": "Glimmering Staff",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "other",
+      "sourceDetail": "Formula: Glimmering Staff costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249482,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 4
+        },
+        {
+          "itemId": 10978,
+          "name": "Small Glimmering Shard",
+          "qty": 2
+        },
+        {
+          "itemId": 11291,
+          "name": "Star Wood",
+          "qty": 4
+        },
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 5
+        },
+        {
+          "itemId": 249391,
+          "name": "Pyrite",
+          "qty": 3
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": 601,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248703",
+      "note": "Created-quantity field reads 0 on warcraftdb and wowtbc (data shorthand); timesaver and foreverchanges both give 1 per craft.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, timesaver. Items per craft: warcraftdb and wowtbc store 0, timesaver and foreverchanges say 1; 1 kept. timesaver and foreverchanges show no green point for item recipes (they repeat yellow); green is the midpoint used by warcraftdb and wowtbc. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Orb of Mystic Insight",
+      "spellId": 1248745,
+      "creates": {
+        "itemId": 249394,
+        "name": "Orb of Mystic Insight",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "other",
+      "sourceDetail": "Formula: Orb of Mystic Insight costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249484,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 10978,
+          "name": "Small Glimmering Shard",
+          "qty": 2
+        },
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 2
+        },
+        {
+          "itemId": 10940,
+          "name": "Strange Dust",
+          "qty": 5
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": 499,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248745",
+      "note": "Created-quantity field reads 0 on warcraftdb and wowtbc (data shorthand); timesaver and foreverchanges both give 1 per craft.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, timesaver. Items per craft: warcraftdb and wowtbc store 0, timesaver and foreverchanges say 1; 1 kept. timesaver and foreverchanges show no green point for item recipes (they repeat yellow); green is the midpoint used by warcraftdb and wowtbc. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Orb of Souls",
+      "spellId": 1248748,
+      "creates": {
+        "itemId": 249395,
+        "name": "Orb of Souls",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "other",
+      "sourceDetail": "Formula: Orb of Souls costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249485,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 10978,
+          "name": "Small Glimmering Shard",
+          "qty": 2
+        },
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 2
+        },
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": 496,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248748",
+      "note": "Created-quantity field reads 0 on warcraftdb and wowtbc (data shorthand); timesaver and foreverchanges both give 1 per craft.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, timesaver. Items per craft: warcraftdb and wowtbc store 0, timesaver and foreverchanges say 1; 1 kept. timesaver and foreverchanges show no green point for item recipes (they repeat yellow); green is the midpoint used by warcraftdb and wowtbc. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Soulstaff",
+      "spellId": 1248739,
+      "creates": {
+        "itemId": 249393,
+        "name": "Soulstaff",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "other",
+      "sourceDetail": "Formula: Soulstaff costs 45 Merchant's Favor (currency, not gold) from Alynsia (Redridge Mountains), Beneris (The Barrens). Binds when picked up; cannot be bought on the AH.",
+      "trainCost": null,
+      "recipeItemId": 249483,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 160,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 2
+        },
+        {
+          "itemId": 10978,
+          "name": "Small Glimmering Shard",
+          "qty": 1
+        },
+        {
+          "itemId": 11291,
+          "name": "Star Wood",
+          "qty": 4
+        },
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 6
+        },
+        {
+          "itemId": 1210,
+          "name": "Shadowgem",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": 601,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1248739",
+      "note": "Created-quantity field reads 0 on warcraftdb and wowtbc (data shorthand); timesaver and foreverchanges both give 1 per craft.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 140/160/180 agree in wowtbc, foreverchanges, timesaver; learn skill 140 agrees in wowtbc, timesaver. Items per craft: warcraftdb and wowtbc store 0, timesaver and foreverchanges say 1; 1 kept. timesaver and foreverchanges show no green point for item recipes (they repeat yellow); green is the midpoint used by warcraftdb and wowtbc. Formula cost 45 Merchant's Favor confirmed by foreverchanges and timesaver; wowtbc prints 3250/3500 for these formulas, which no other source has."
+      }
+    },
+    {
+      "name": "Enchant 2H Weapon - Lesser Impact",
+      "spellId": 13529,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant 2H Weapon - Lesser Impact",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 145. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 2400c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 2160c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 2400,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 145,
+        "yellow": 170,
+        "green": 190,
+        "grey": 210
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13529",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 170/190/210 agree in wowtbc, foreverchanges, timesaver; learn skill 145 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 2400c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Chest - Intellect",
+      "spellId": 13607,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Chest - Intellect",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 145. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 2400c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 2160c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 2400,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 145,
+        "yellow": 170,
+        "green": 190,
+        "grey": 210
+      },
+      "reagents": [
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13607",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 170/190/210 agree in wowtbc, foreverchanges, timesaver; learn skill 145 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 2400c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Gloves - Fishing",
+      "spellId": 13620,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Gloves - Fishing",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "drop",
+      "sourceDetail": "World drop (timesaver: Torn Fin Muckdweller 2.18% +2); warcraftdb lists no source. Tradeable, buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 11152,
+      "colors": {
+        "orange": 145,
+        "yellow": 170,
+        "green": 190,
+        "grey": 210
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 6370,
+          "name": "Blackmouth Oil",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13620",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 170/190/210 agree in wowtbc, foreverchanges, timesaver; learn skill 145 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Gloves - Herbalism",
+      "spellId": 13617,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Gloves - Herbalism",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "drop",
+      "sourceDetail": "World drop (warcraftdb: Crazed Ancient 1/4; timesaver: Blackened Ancient 2.44%). Tradeable, buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 11151,
+      "colors": {
+        "orange": 145,
+        "yellow": 170,
+        "green": 190,
+        "grey": 210
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13617",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 170/190/210 agree in wowtbc, foreverchanges, timesaver; learn skill 145 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Gloves - Mining",
+      "spellId": 13612,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Gloves - Mining",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "drop",
+      "sourceDetail": "World drop (warcraftdb: Dark Iron Saboteur 1/5; timesaver 2.5%). Tradeable, buy on AH.",
+      "trainCost": null,
+      "recipeItemId": 11150,
+      "colors": {
+        "orange": 145,
+        "yellow": 170,
+        "green": 190,
+        "grey": 210
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 2772,
+          "name": "Iron Ore",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13612",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 170/190/210 agree in wowtbc, foreverchanges, timesaver; learn skill 145 agrees in wowtbc, foreverchanges, timesaver."
+      }
+    },
+    {
+      "name": "Enchant Bracer - Lesser Intellect",
+      "spellId": 13622,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Bracer - Lesser Intellect",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 150. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 2500c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 2250c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 2500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 150,
+        "yellow": 175,
+        "green": 195,
+        "grey": 215
+      },
+      "reagents": [
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13622",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 175/195/215 agree in wowtbc, foreverchanges, timesaver; learn skill 150 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 2500c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Enchant Chest - Minor Stats",
+      "spellId": 13626,
+      "creates": {
+        "itemId": null,
+        "name": "Enchant Chest - Minor Stats",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 150. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 2500c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 2250c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 2500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 150,
+        "yellow": 175,
+        "green": 195,
+        "grey": 215
+      },
+      "reagents": [
+        {
+          "itemId": 10998,
+          "name": "Lesser Astral Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 11084,
+          "name": "Large Glimmering Shard",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": null,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13626",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 175/195/215 agree in wowtbc, foreverchanges, timesaver; learn skill 150 agrees in wowtbc, foreverchanges, timesaver. Trainer fee 2500c confirmed by timesaver."
+      }
+    },
+    {
+      "name": "Minor Mana Oil",
+      "spellId": 25125,
+      "creates": {
+        "itemId": 20745,
+        "name": "Minor Mana Oil",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "vendor",
+      "sourceDetail": "Formula: Minor Mana Oil sold by Jessara Cordell (Stormwind City), Kania (Silithus), Kithas (Orgrimmar), Nasalanna Windsinger (Zephras Isle), Tilli Thistlefuzz (Dun Morogh) for 3000c, unlimited stock per warcraftdb. wowtbc also lists vendors: Leo Sarn, Lilly, Nata Dawnstrider, Thaddeus Webb, Vaean.",
+      "trainCost": 3000,
+      "recipeItemId": 20752,
+      "colors": {
+        "orange": 150,
+        "yellow": 160,
+        "green": 170,
+        "grey": 180
+      },
+      "reagents": [
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        },
+        {
+          "itemId": 17034,
+          "name": "Maple Seed",
+          "qty": 2
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Runed Silver Rod"
+      ],
+      "sellPrice": 500,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/25125",
+      "note": "Created-quantity field reads 0 on warcraftdb and wowtbc (data shorthand); timesaver and foreverchanges both give 1 per craft.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 160/170/180 agree in wowtbc, foreverchanges, timesaver; learn skill 150 agrees in wowtbc, timesaver. Items per craft: warcraftdb and wowtbc store 0, timesaver and foreverchanges say 1; 1 kept. timesaver and foreverchanges show no green point for item recipes (they repeat yellow); green is the midpoint used by warcraftdb and wowtbc. Formula price 3000c confirmed by wowtbc and foreverchanges."
+      }
+    },
+    {
+      "name": "Runed Golden Rod",
+      "spellId": 13628,
+      "creates": {
+        "itemId": 11130,
+        "name": "Runed Golden Rod",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "trainer",
+      "sourceDetail": "Enchanting trainers at skill 150. warcraftdb lists 3 trainers (Kitta Firewind, Lucan Cordell, Melanie Sable) at 2500c; Kitta Firewind (Elwynn) is listed 10 percent cheaper at 2250c. Horde trainers are missing from warcraftdb's table; guides list Jhag/Godan (Orgrimmar), Malcomb Wynn/Lavinia Crowe (Undercity), Mot/Teg Dawnstrider (Thunder Bluff).",
+      "trainCost": 2500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 150,
+        "yellow": 175,
+        "green": 195,
+        "grey": 215
+      },
+      "reagents": [
+        {
+          "itemId": 11128,
+          "name": "Golden Rod",
+          "qty": 1
+        },
+        {
+          "itemId": 5500,
+          "name": "Iridescent Pearl",
+          "qty": 1
+        },
+        {
+          "itemId": 11082,
+          "name": "Greater Astral Essence",
+          "qty": 1
+        },
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 500,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/spell/13628",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/professions/enchanting",
+        "note": "Reagents and quantities agree in wowtbc, foreverchanges, timesaver (and warcraftdb re-read through its node API). Yellow/green/grey 175/195/215 agree in wowtbc, foreverchanges, timesaver; learn skill 150 agrees in wowtbc, timesaver. Trainer fee 2500c confirmed by timesaver."
+      }
+    }
+  ],
+  "vendorItems": [
+    {
+      "itemId": 247786,
+      "name": "Mote of Magic",
+      "price": 10,
+      "soldBy": "Enchanting Supplies vendors, both factions: Jessara Cordell (Stormwind), Tilli Thistlefuzz (Ironforge), Vaean (Darnassus), Kithas (Orgrimmar), Nata Dawnstrider (Thunder Bluff), Thaddeus Webb (Undercity), Vance Undergloom (Brill), Lilly and Leo Sarn (Silverpine, Leo Sarn 9c), Eaysaa Brightgust and Nasalanna Windsinger (Zephras Isle), Kania (Silithus), Crate of Enchanting Supplies (The Barrens, Redridge Mountains)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/247786",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/247786",
+        "note": "Price confirmed: foreverchanges 10c (9c at Leo Sarn). No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 6217,
+      "name": "Copper Rod",
+      "price": 124,
+      "soldBy": "Enchanting Supplies and trade supply vendors (44 listed)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/6217",
+      "note": "10 of the 44 vendors are listed at 112c (10 percent discount rows).",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/6217",
+        "note": "Price confirmed: foreverchanges 1s24c (1s12c at Leo Sarn), timesaver 124. No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 10940,
+      "name": "Strange Dust",
+      "price": 800,
+      "soldBy": "Enchanting Supplies vendors (same five as Mote of Magic)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/10940",
+      "note": "Limited stock: 2-3 per vendor.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/10940",
+        "note": "Price confirmed: foreverchanges 8s (7s20c at Leo Sarn). No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 10938,
+      "name": "Lesser Magic Essence",
+      "price": 800,
+      "soldBy": "Enchanting Supplies vendors (same five as Mote of Magic)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/10938",
+      "note": "Limited stock: 1-2 per vendor.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/10938",
+        "note": "Price confirmed: foreverchanges 8s (7s20c at Leo Sarn). No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 4470,
+      "name": "Simple Wood",
+      "price": 38,
+      "soldBy": "trade supply and Enchanting Supplies vendors (71 listed)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/4470",
+      "note": "19 vendors are listed at 35c (discount rows).",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4470",
+        "note": "Price confirmed: foreverchanges 38c (35c discount rows), timesaver 38, wowtbc 38. No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 11291,
+      "name": "Star Wood",
+      "price": 4500,
+      "soldBy": "trade supply and Enchanting Supplies vendors (56 listed)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/11291",
+      "note": "15 vendors are listed at 4050c (discount rows).",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/11291",
+        "note": "Price confirmed: foreverchanges 45s, timesaver 4500. No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 3371,
+      "name": "Empty Vial",
+      "price": 4,
+      "soldBy": "alchemy / trade supply vendors (73 listed)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/3371",
+      "note": "Vendor price 20c buys a stack of 5, so 4c per vial (18c per stack on discount rows). Per-vial price is derived, see audit note.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/3371",
+        "note": "Price confirmed: foreverchanges 20c, timesaver 20. No November 2026 hotfix changes it. Unit question still open: other vendor trade goods here cost about 4 times their vendor sell value (Simple Wood 38c/9c, Maple Seed 200c/50c, Star Wood 4500c/1125c); this vial costs 20c against a sell value of 1c, which fits that ratio only if the price buys a stack of 5 as in Classic. No Forever source states the stack size. Completeness pass 2026-11-22: unit price changed 20c -> 4c (price is now per vial; stackSize 5, stackPrice 20), matching the sibling alchemy.json. Basis: Warcraft Tavern's Forever alchemy guide says vials 'are sold by vendors in stacks of five' (https://www.warcrafttavern.com/forever/guides/alchemy/); foreverdb.net/item/3371 shows Empty Vials listed on the AH at 5-7c on six realms with 3,000-14,000 listed each (scans of 2026-11-20), which cannot happen if a vial cost 20c at the vendor. No Forever page prints the per-vial price outright."
+      },
+      "stackSize": 5,
+      "stackPrice": 20
+    },
+    {
+      "itemId": 3372,
+      "name": "Leaded Vial",
+      "price": 40,
+      "soldBy": "alchemy / trade supply vendors (59 listed)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/3372",
+      "note": "Vendor price 200c buys a stack of 5, so 40c per vial (180c per stack on discount rows). Per-vial price is derived, see audit note.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/3372",
+        "note": "Price confirmed: foreverchanges 2s, timesaver 200. No November 2026 hotfix changes it. Unit question still open: other vendor trade goods here cost about 4 times their vendor sell value (Simple Wood 38c/9c, Maple Seed 200c/50c, Star Wood 4500c/1125c); this vial costs 200c against a sell value of 10c, which fits that ratio only if the price buys a stack of 5 as in Classic. No Forever source states the stack size. Completeness pass 2026-11-22: unit price changed 200c -> 40c (price is now per vial; stackSize 5, stackPrice 200), matching the sibling alchemy.json. Basis: Warcraft Tavern's Forever alchemy guide says vials 'are sold by vendors in stacks of five' (https://www.warcrafttavern.com/forever/guides/alchemy/); the Empty Vial AH evidence (5-7c against a 20c stack price) supports the same stack-of-5 reading, and alchemy.json records Leaded Vials on the AH at 41-42c. No Forever page prints the per-vial price outright."
+      },
+      "stackSize": 5,
+      "stackPrice": 200
+    },
+    {
+      "itemId": 17034,
+      "name": "Maple Seed",
+      "price": 200,
+      "soldBy": "reagent vendors (25 listed)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/17034",
+      "note": "9 vendors are listed at 180c (discount rows).",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/17034",
+        "note": "Price confirmed: foreverchanges 2s. No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 4605,
+      "name": "Red-speckled Mushroom",
+      "price": 125,
+      "soldBy": "food / mushroom vendors (14 listed)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/4605",
+      "note": "5 vendors are listed at 113c (discount rows).",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/4605",
+        "note": "Price confirmed: foreverchanges 1s25c. No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 3013,
+      "name": "Scroll of Protection",
+      "price": 100,
+      "soldBy": "Professor Thaddeus Paleo (Darkmoon Faire, Elwynn) 100c; Adair Gilroy (Stormwind) 90c",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/3013",
+      "note": "Limited stock 3; mostly a drop.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/3013",
+        "note": "Price confirmed: foreverchanges 1s. No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 3356,
+      "name": "Kingsblood",
+      "price": 120,
+      "soldBy": "Lhara (Darkmoon Faire, Elwynn Forest)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/3356",
+      "note": "Limited stock 3; normally gathered (Herbalism) or bought on the AH.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/3356",
+        "note": "Price confirmed: foreverchanges 1s20c (Lhara). No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 249391,
+      "name": "Pyrite",
+      "price": 50000,
+      "soldBy": "Mister Graphed (Riverglades)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/249391",
+      "note": "Premium vendor price (5g); normally mined (Copper Vein 2.1 percent on warcraftdb) or bought on the AH. Local Questie data lists no vendor.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/249391",
+        "note": "Price confirmed: foreverchanges 5g (Mister Graphed). No November 2026 hotfix changes it."
+      }
+    },
+    {
+      "itemId": 249399,
+      "name": "Frilled Lichen",
+      "price": 50000,
+      "soldBy": "Mister Graphed (Riverglades)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://forever.warcraftdb.com/data/item/249399",
+      "note": "Premium vendor price (5g); normally a herbalism by-product or bought on the AH. Local Questie data lists no vendor.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/249399",
+        "note": "Price confirmed: foreverchanges 5g (Mister Graphed). No November 2026 hotfix changes it."
+      }
+    }
+  ],
+  "conversions": [
+    {
+      "name": "Greater Magic Essence -> 3 Lesser Magic Essence",
+      "spellId": 13362,
+      "from": {
+        "itemId": 10939,
+        "name": "Greater Magic Essence",
+        "qty": 1
+      },
+      "to": {
+        "itemId": 10938,
+        "name": "Lesser Magic Essence",
+        "qty": 3
+      },
+      "reversible": true,
+      "evidence": "https://forever.warcraftdb.com/data/spell/13362"
+    },
+    {
+      "name": "3 Lesser Magic Essence -> Greater Magic Essence",
+      "spellId": 13361,
+      "from": {
+        "itemId": 10938,
+        "name": "Lesser Magic Essence",
+        "qty": 3
+      },
+      "to": {
+        "itemId": 10939,
+        "name": "Greater Magic Essence",
+        "qty": 1
+      },
+      "reversible": true,
+      "evidence": "https://forever.warcraftdb.com/data/spell/13361"
+    },
+    {
+      "name": "Greater Astral Essence -> 3 Lesser Astral Essence",
+      "spellId": 13498,
+      "from": {
+        "itemId": 11082,
+        "name": "Greater Astral Essence",
+        "qty": 1
+      },
+      "to": {
+        "itemId": 10998,
+        "name": "Lesser Astral Essence",
+        "qty": 3
+      },
+      "reversible": true,
+      "evidence": "https://forever.warcraftdb.com/data/spell/13498"
+    },
+    {
+      "name": "3 Lesser Astral Essence -> Greater Astral Essence",
+      "spellId": 13497,
+      "from": {
+        "itemId": 10998,
+        "name": "Lesser Astral Essence",
+        "qty": 3
+      },
+      "to": {
+        "itemId": 11082,
+        "name": "Greater Astral Essence",
+        "qty": 1
+      },
+      "reversible": true,
+      "evidence": "https://forever.warcraftdb.com/data/spell/13497"
+    },
+    {
+      "name": "Greater Mystic Essence -> 3 Lesser Mystic Essence",
+      "spellId": 13633,
+      "from": {
+        "itemId": 11135,
+        "name": "Greater Mystic Essence",
+        "qty": 1
+      },
+      "to": {
+        "itemId": 11134,
+        "name": "Lesser Mystic Essence",
+        "qty": 3
+      },
+      "reversible": true,
+      "evidence": "https://forever.warcraftdb.com/data/spell/13633",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/11134",
+        "note": "added by completeness pass. Ratio 3:1 from the Forever item tooltip on foreverchanges (client 1.60.1.71037: 'Turn three lesser ... essences into a greater one', same as Classic) and the warcraftdb split spell (Create Item value 3). warcraftdb's created-by tab prints a reagent quantity of 2 for every greater-essence combine spell (13361, 13497, 13632, 13739), which would make a 2 -> 1 -> 3 loop; treated as a warcraftdb display error."
+      }
+    },
+    {
+      "name": "3 Lesser Mystic Essence -> Greater Mystic Essence",
+      "spellId": 13632,
+      "from": {
+        "itemId": 11134,
+        "name": "Lesser Mystic Essence",
+        "qty": 3
+      },
+      "to": {
+        "itemId": 11135,
+        "name": "Greater Mystic Essence",
+        "qty": 1
+      },
+      "reversible": true,
+      "evidence": "https://forever.warcraftdb.com/data/spell/13632",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/11134",
+        "note": "added by completeness pass. Ratio 3:1 from the Forever item tooltip on foreverchanges (client 1.60.1.71037: 'Turn three lesser ... essences into a greater one', same as Classic) and the warcraftdb split spell (Create Item value 3). warcraftdb's created-by tab prints a reagent quantity of 2 for every greater-essence combine spell (13361, 13497, 13632, 13739), which would make a 2 -> 1 -> 3 loop; treated as a warcraftdb display error."
+      }
+    },
+    {
+      "name": "Greater Nether Essence -> 3 Lesser Nether Essence",
+      "spellId": 13740,
+      "from": {
+        "itemId": 11175,
+        "name": "Greater Nether Essence",
+        "qty": 1
+      },
+      "to": {
+        "itemId": 11174,
+        "name": "Lesser Nether Essence",
+        "qty": 3
+      },
+      "reversible": true,
+      "evidence": "https://forever.warcraftdb.com/data/spell/13740",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/11174",
+        "note": "added by completeness pass. Ratio 3:1 from the Forever item tooltip on foreverchanges (client 1.60.1.71037: 'Turn three lesser ... essences into a greater one', same as Classic) and the warcraftdb split spell (Create Item value 3). warcraftdb's created-by tab prints a reagent quantity of 2 for every greater-essence combine spell (13361, 13497, 13632, 13739), which would make a 2 -> 1 -> 3 loop; treated as a warcraftdb display error."
+      }
+    },
+    {
+      "name": "3 Lesser Nether Essence -> Greater Nether Essence",
+      "spellId": 13739,
+      "from": {
+        "itemId": 11174,
+        "name": "Lesser Nether Essence",
+        "qty": 3
+      },
+      "to": {
+        "itemId": 11175,
+        "name": "Greater Nether Essence",
+        "qty": 1
+      },
+      "reversible": true,
+      "evidence": "https://forever.warcraftdb.com/data/spell/13739",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverchanges.pro/item/11174",
+        "note": "added by completeness pass. Ratio 3:1 from the Forever item tooltip on foreverchanges (client 1.60.1.71037: 'Turn three lesser ... essences into a greater one', same as Classic) and the warcraftdb split spell (Create Item value 3). warcraftdb's created-by tab prints a reagent quantity of 2 for every greater-essence combine spell (13361, 13497, 13632, 13739), which would make a 2 -> 1 -> 3 loop; treated as a warcraftdb display error."
+      }
+    }
+  ],
+  "externalRecipes": [
+    {
+      "profession": "Blacksmithing",
+      "name": "Copper Rod",
+      "spellId": 1245287,
+      "creates": {
+        "itemId": 6217,
+        "name": "Copper Rod",
+        "qty": 1
+      },
+      "learnSkill": 1,
+      "colors": {
+        "orange": 1,
+        "yellow": 10,
+        "green": 12,
+        "grey": 15
+      },
+      "reagents": [
+        {
+          "itemId": 2840,
+          "name": "Copper Bar",
+          "qty": 1
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Anvil"
+      ],
+      "sellPrice": 24,
+      "trainCost": null,
+      "note": "Forever-new Blacksmithing recipe; the rod is also sold by vendors for 124c, which is the normal source.",
+      "evidence": "https://forever.warcraftdb.com/data/spell/1245287"
+    },
+    {
+      "profession": "Blacksmithing",
+      "name": "Silver Rod",
+      "spellId": 7818,
+      "creates": {
+        "itemId": 6338,
+        "name": "Silver Rod",
+        "qty": 1
+      },
+      "learnSkill": 75,
+      "colors": {
+        "orange": 75,
+        "yellow": 80,
+        "green": 82,
+        "grey": 85
+      },
+      "reagents": [
+        {
+          "itemId": 2842,
+          "name": "Silver Bar",
+          "qty": 1
+        },
+        {
+          "itemId": 3470,
+          "name": "Rough Grinding Stone",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Anvil"
+      ],
+      "sellPrice": 125,
+      "trainCost": 100,
+      "note": "Not vendor-sold. Made by Blacksmiths (trainer recipe at Blacksmithing 75); buy on the AH or from a blacksmith. Needed once for the Runed Silver Rod.",
+      "evidence": "https://forever.warcraftdb.com/data/spell/7818"
+    },
+    {
+      "profession": "Blacksmithing",
+      "name": "Golden Rod",
+      "spellId": 14379,
+      "creates": {
+        "itemId": 11128,
+        "name": "Golden Rod",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "colors": {
+        "orange": 125,
+        "yellow": 130,
+        "green": 132,
+        "grey": 135
+      },
+      "reagents": [
+        {
+          "itemId": 3577,
+          "name": "Gold Bar",
+          "qty": 1
+        },
+        {
+          "itemId": 3478,
+          "name": "Coarse Grinding Stone",
+          "qty": 2
+        }
+      ],
+      "tools": [
+        "Blacksmith Hammer",
+        "Anvil"
+      ],
+      "sellPrice": 500,
+      "trainCost": 250,
+      "note": "Not vendor-sold. Made by Blacksmiths (trainer recipe at Blacksmithing 125); buy on the AH or from a blacksmith. Needed once for the Runed Golden Rod (learned at exactly 150).",
+      "evidence": "https://forever.warcraftdb.com/data/spell/14379"
+    },
+    {
+      "profession": "Alchemy",
+      "name": "Cerulean Dye",
+      "spellId": 1249630,
+      "creates": {
+        "itemId": 249409,
+        "name": "Cerulean Dye",
+        "qty": 1
+      },
+      "learnSkill": 40,
+      "colors": {
+        "orange": 40,
+        "yellow": 50,
+        "green": 70,
+        "grey": 90
+      },
+      "reagents": [
+        {
+          "itemId": 249399,
+          "name": "Frilled Lichen",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "trainCost": 150,
+      "note": "Reagent of Enchant Weapon - Revelation (Merchant's Favor formula, 140). Not vendor-sold (no sold-by tab on warcraftdb, no vendor in the local item data); made by Alchemists (trainer recipe at Alchemy 40, 1 per craft) or bought on the AH. Row copied from tools/professions/data/alchemy.json (its audit status: corrected) by the completeness pass on 2026-11-22; reagent list re-checked against the warcraftdb created-by tab.",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy"
+    },
+    {
+      "profession": "Alchemy",
+      "name": "Sulfuric Acid",
+      "spellId": 1249633,
+      "creates": {
+        "itemId": 249410,
+        "name": "Sulfuric Acid",
+        "qty": 1
+      },
+      "learnSkill": 40,
+      "colors": {
+        "orange": 40,
+        "yellow": 50,
+        "green": 70,
+        "grey": 90
+      },
+      "reagents": [
+        {
+          "itemId": 249391,
+          "name": "Pyrite",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 125,
+      "trainCost": 150,
+      "note": "Reagent of Enchant Weapon - Revelation (Merchant's Favor formula, 140). Not vendor-sold (no sold-by tab on warcraftdb, no vendor in the local item data); made by Alchemists (trainer recipe at Alchemy 40, 1 per craft) or bought on the AH. Row copied from tools/professions/data/alchemy.json (its audit status: corrected) by the completeness pass on 2026-11-22; reagent list re-checked against the warcraftdb created-by tab.",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy"
+    },
+    {
+      "profession": "Alchemy",
+      "name": "Blackmouth Oil",
+      "spellId": 7836,
+      "creates": {
+        "itemId": 6370,
+        "name": "Blackmouth Oil",
+        "qty": 1
+      },
+      "learnSkill": 80,
+      "colors": {
+        "orange": 80,
+        "yellow": 80,
+        "green": 90,
+        "grey": 100
+      },
+      "reagents": [
+        {
+          "itemId": 6358,
+          "name": "Oily Blackmouth",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 10,
+      "trainCost": 250,
+      "note": "Reagent of Enchant Gloves - Fishing (drop formula, 145). Not vendor-sold (no sold-by tab on warcraftdb, no vendor in the local item data); made by Alchemists (trainer recipe at Alchemy 80, 1 per craft) or bought on the AH. Row copied from tools/professions/data/alchemy.json (its audit status: confirmed) by the completeness pass on 2026-11-22; reagent list re-checked against the warcraftdb created-by tab.",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy"
+    },
+    {
+      "profession": "Alchemy",
+      "name": "Fire Oil",
+      "spellId": 7837,
+      "creates": {
+        "itemId": 6371,
+        "name": "Fire Oil",
+        "qty": 2
+      },
+      "learnSkill": 130,
+      "colors": {
+        "orange": 130,
+        "yellow": 150,
+        "green": 160,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 6359,
+          "name": "Firefin Snapper",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 12,
+      "trainCost": 1000,
+      "note": "Reagent of Enchant Cloak - Lesser Fire Resistance (trainer, 125). Not vendor-sold (no sold-by tab on warcraftdb, no vendor in the local item data); made by Alchemists (trainer recipe at Alchemy 130, 2 per craft) or bought on the AH. Row copied from tools/professions/data/alchemy.json (its audit status: confirmed) by the completeness pass on 2026-11-22; reagent list re-checked against the warcraftdb created-by tab.",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy"
+    },
+    {
+      "profession": "Alchemy",
+      "name": "Shadow Protection Potion",
+      "spellId": 7256,
+      "creates": {
+        "itemId": 6048,
+        "name": "Shadow Protection Potion",
+        "qty": 1
+      },
+      "learnSkill": 135,
+      "colors": {
+        "orange": 135,
+        "yellow": 160,
+        "green": 180,
+        "grey": 200
+      },
+      "reagents": [
+        {
+          "itemId": 3369,
+          "name": "Grave Moss",
+          "qty": 1
+        },
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 100,
+      "trainCost": 900,
+      "note": "Reagent of Enchant Cloak - Lesser Shadow Resistance (drop formula, 135). Not vendor-sold (no sold-by tab on warcraftdb, no vendor in the local item data); made by Alchemists (vendor recipe at Alchemy 135, 1 per craft) or bought on the AH. Row copied from tools/professions/data/alchemy.json (its audit status: confirmed) by the completeness pass on 2026-11-22; reagent list re-checked against the warcraftdb created-by tab.",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy"
+    }
+  ],
+  "guide_paths": [
+    {
+      "source": "https://www.wowhead.com/forever/profession-leveling-guides/enchanting",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 20,
+          "recipe": "Disenchant uncommon or better items",
+          "crafts": null
+        },
+        {
+          "from": 20,
+          "to": 79,
+          "recipe": "Lesser Magic Wand",
+          "crafts": 59
+        },
+        {
+          "from": 79,
+          "to": 90,
+          "recipe": "Enchant Chest - Minor Absorption",
+          "crafts": 11
+        },
+        {
+          "from": 90,
+          "to": 100,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 10
+        },
+        {
+          "from": 100,
+          "to": 101,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 101,
+          "to": 110,
+          "recipe": "Greater Magic Wand",
+          "crafts": 9
+        },
+        {
+          "from": 110,
+          "to": 135,
+          "recipe": "Enchant Cloak - Minor Agility",
+          "crafts": 25
+        },
+        {
+          "from": 135,
+          "to": 155,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 20
+        }
+      ],
+      "note": "Wowhead, last updated 2026-11-03; crafts are 'on average'."
+    },
+    {
+      "source": "https://www.wow-professions.com/forever/enchanting-leveling-guide",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 20,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 18
+        },
+        {
+          "from": 20,
+          "to": 70,
+          "recipe": "Enchant Chest - Inferior Stamina or Enchant Bracer - Minor Deflect",
+          "crafts": 50
+        },
+        {
+          "from": 70,
+          "to": 109,
+          "recipe": "Enchant Chest - Minor Absorption",
+          "crafts": 49
+        },
+        {
+          "from": 109,
+          "to": 110,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 110,
+          "to": 125,
+          "recipe": "Greater Magic Wand",
+          "crafts": 23
+        },
+        {
+          "from": 125,
+          "to": 150,
+          "recipe": "Enchant 2H Weapon - Lesser Intellect",
+          "crafts": 37
+        }
+      ],
+      "note": "wow-professions main route (based on the Forever beta)."
+    },
+    {
+      "source": "https://www.wow-professions.com/forever/enchanting-leveling-guide",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 20,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 18
+        },
+        {
+          "from": 20,
+          "to": 70,
+          "recipe": "Enchant Chest - Inferior Stamina or Enchant Bracer - Minor Deflect",
+          "crafts": 50
+        },
+        {
+          "from": 70,
+          "to": 85,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 21
+        },
+        {
+          "from": 85,
+          "to": 100,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 15
+        },
+        {
+          "from": 100,
+          "to": 109,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 9
+        },
+        {
+          "from": 109,
+          "to": 110,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 110,
+          "to": 130,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 29
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Enchant Boots - Minor Stamina (or 20 Enchant Bracer - Lesser Stamina if cheaper)",
+          "crafts": 20
+        }
+      ],
+      "note": "wow-professions alternative Strange Dust route."
+    },
+    {
+      "source": "https://www.icy-veins.com/wow-forever/enchanting-leveling-guide",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 20,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 18
+        },
+        {
+          "from": 20,
+          "to": 70,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 50
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 5
+        },
+        {
+          "from": 75,
+          "to": 100,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 25
+        },
+        {
+          "from": 100,
+          "to": 129,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 36
+        },
+        {
+          "from": 129,
+          "to": 130,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 20
+        }
+      ],
+      "note": "Icy Veins, last updated 2026-11-04. Alternative for 20-70: Enchant Bracer - Minor Deflect if Lesser Magic Essence is cheaper than Strange Dust."
+    },
+    {
+      "source": "https://www.method.gg/wow-forever/enchanting-in-wow-forever-1-300-leveling-guide-and-trainers",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 20,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 18
+        },
+        {
+          "from": 20,
+          "to": 75,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 57
+        },
+        {
+          "from": 75,
+          "to": 104,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 30
+        },
+        {
+          "from": 104,
+          "to": 105,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 105,
+          "to": 130,
+          "recipe": "Enchant Shield - Minor Stamina",
+          "crafts": 25
+        },
+        {
+          "from": 130,
+          "to": 155,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 25
+        }
+      ],
+      "note": "Method; craft counts marked approximate."
+    },
+    {
+      "source": "https://rankedboost.com/world-of-warcraft/forever/professions/enchanting-leveling/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 25,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 31
+        },
+        {
+          "from": 25,
+          "to": 70,
+          "recipe": "Enchant Bracer - Minor Deflect",
+          "crafts": 45
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 6
+        },
+        {
+          "from": 75,
+          "to": 99,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 46
+        },
+        {
+          "from": 99,
+          "to": 100,
+          "recipe": "Enchant Chest - Minor Absorption",
+          "crafts": 2
+        },
+        {
+          "from": 100,
+          "to": 129,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 51
+        },
+        {
+          "from": 129,
+          "to": 130,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 2
+        },
+        {
+          "from": 130,
+          "to": 140,
+          "recipe": "Enchant Shield - Minor Stamina",
+          "crafts": 12
+        },
+        {
+          "from": 140,
+          "to": 150,
+          "recipe": "Enchant Bracer - Lesser Strength",
+          "crafts": 10
+        }
+      ],
+      "note": "RankedBoost; Runed Copper Rod and Runed Silver Rod are made outside the listed steps."
+    },
+    {
+      "source": "https://wowtbc.gg/warcraftforever/professions/enchanting/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 1,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 1,
+          "to": 23,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 24
+        },
+        {
+          "from": 23,
+          "to": 50,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 27
+        },
+        {
+          "from": 50,
+          "to": 76,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 27
+        },
+        {
+          "from": 76,
+          "to": 103,
+          "recipe": "Enchant Chest - Minor Absorption",
+          "crafts": 31
+        },
+        {
+          "from": 103,
+          "to": 129,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 35
+        },
+        {
+          "from": 129,
+          "to": 130,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 130,
+          "to": 159,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 30
+        }
+      ],
+      "note": "wowtbc.gg route optimised on AH prices scanned 2026-11-20; the rod is listed as a pre-step."
+    },
+    {
+      "source": "https://conquestcapped.com/guides/wow-forever/wow-forever-enchanting/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 23,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 24
+        },
+        {
+          "from": 23,
+          "to": 76,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 54
+        },
+        {
+          "from": 76,
+          "to": 99,
+          "recipe": "Enchant Chest - Minor Absorption",
+          "crafts": 25
+        },
+        {
+          "from": 99,
+          "to": 130,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 41
+        },
+        {
+          "from": 130,
+          "to": 131,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 131,
+          "to": 175,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 54
+        }
+      ],
+      "note": "ConquestCapped (same shape as the wowtbc route)."
+    },
+    {
+      "source": "https://skycoach.gg/blog/wow-forever/articles/forever-enchanting-guide",
+      "steps": [
+        {
+          "from": 1,
+          "to": 24,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 26
+        },
+        {
+          "from": 24,
+          "to": 70,
+          "recipe": "Enchant Bracer - Minor Deflect",
+          "crafts": 46
+        },
+        {
+          "from": 70,
+          "to": 117,
+          "recipe": "Enchant Chest - Minor Absorption",
+          "crafts": 64
+        },
+        {
+          "from": 117,
+          "to": 135,
+          "recipe": "Greater Magic Wand",
+          "crafts": 31
+        },
+        {
+          "from": 135,
+          "to": 165,
+          "recipe": "Enchant Cloak - Minor Agility",
+          "crafts": 54
+        }
+      ],
+      "note": "Skycoach; Runed Silver Rod made around 135."
+    },
+    {
+      "source": "https://guided.news/en/guides/wow-forever-enchanting-1-225-disenchant-enchantments/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 20,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 18
+        },
+        {
+          "from": 20,
+          "to": 70,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 50
+        },
+        {
+          "from": 70,
+          "to": 100,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 30
+        },
+        {
+          "from": 100,
+          "to": 101,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 101,
+          "to": 110,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 10
+        },
+        {
+          "from": 110,
+          "to": 130,
+          "recipe": "Enchant Cloak - Minor Agility",
+          "crafts": 20
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 20
+        }
+      ],
+      "note": "guided.news; craft counts approximate."
+    },
+    {
+      "source": "https://timesaver.gg/tools/wow-forever/professions/enchanting",
+      "steps": [
+        {
+          "from": 5,
+          "to": 10,
+          "recipe": "Runed Copper Rod",
+          "crafts": 12
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "recipe": "Novice's Practice Wand",
+          "crafts": 7
+        },
+        {
+          "from": 14,
+          "to": 15,
+          "recipe": "Lesser Magic Wand",
+          "crafts": 1
+        },
+        {
+          "from": 15,
+          "to": 20,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 5
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 12
+        },
+        {
+          "from": 25,
+          "to": 78,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 54
+        },
+        {
+          "from": 78,
+          "to": 86,
+          "recipe": "Enchant Bracer - Minor Deflect",
+          "crafts": 9
+        },
+        {
+          "from": 86,
+          "to": 118,
+          "recipe": "Enchant Chest - Minor Absorption",
+          "crafts": 52
+        },
+        {
+          "from": 118,
+          "to": 130,
+          "recipe": "Greater Magic Wand",
+          "crafts": 19
+        },
+        {
+          "from": 130,
+          "to": 164,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 36
+        }
+      ],
+      "note": "timesaver.gg calculator route, US Alliance prices of 2026-11-22, re-read from the page's own HowTo data during the audit (the earlier transcription was mis-parsed). It starts at 5 with twelve Runed Copper Rods because timesaver's data has the rod learned at 5 and Enchant Bracer - Inferior Stamina at 20; every other source has both at 1, so its first five steps are not a usable route."
+    },
+    {
+      "source": "https://foreverchanges.pro/professions/enchanting",
+      "steps": [
+        {
+          "from": 1,
+          "to": 1,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 1,
+          "to": 25,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 31
+        },
+        {
+          "from": 25,
+          "to": 75,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 51
+        },
+        {
+          "from": 75,
+          "to": 91,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 24
+        },
+        {
+          "from": 91,
+          "to": 121,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 39
+        },
+        {
+          "from": 121,
+          "to": 130,
+          "recipe": "Enchant Shield - Minor Stamina",
+          "crafts": 9
+        },
+        {
+          "from": 130,
+          "to": 130,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 20
+        }
+      ],
+      "note": "foreverchanges.pro default route (client build 1.60.1.71037, trainer recipes only, craft counts are averages); added by the audit."
+    },
+    {
+      "source": "https://epiccarry.com/blogs/wow-forever-enchanting-guide/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 20,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 18
+        },
+        {
+          "from": 20,
+          "to": 70,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 50
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 5
+        },
+        {
+          "from": 75,
+          "to": 100,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 25
+        },
+        {
+          "from": 100,
+          "to": 129,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 36
+        },
+        {
+          "from": 129,
+          "to": 130,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 20
+        }
+      ],
+      "note": "Epiccarry, updated 2026-11-05 (read directly); same shape as the Icy Veins route. Alternative for 20-70: Enchant Bracer - Minor Deflect if Lesser Magic Essence costs less than Strange Dust. Continues 150-159 with 10 more Enchant Bracer - Lesser Stamina. Says disenchanting guarantees a point per item from 2 to 20 and stops at 60. Added by the completeness pass."
+    },
+    {
+      "source": "https://lfcarry.com/guides/wow-forever-enchanting",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 20,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 18
+        },
+        {
+          "from": 20,
+          "to": 70,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": 50
+        },
+        {
+          "from": 70,
+          "to": 100,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 30
+        },
+        {
+          "from": 100,
+          "to": 101,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 101,
+          "to": 110,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 9
+        },
+        {
+          "from": 110,
+          "to": 130,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": 32
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Enchant Boots - Minor Stamina",
+          "crafts": 20
+        }
+      ],
+      "note": "LFCarry, updated 2026-11-21 (read through the fetch tool summary). Strange Dust route; swaps offered: Greater Magic Wand for 70-110, Enchant Bracer - Lesser Stamina for 130-150, or a Lesser Magic Essence route (Minor Deflect, Minor Absorption, Enchant 2H Weapon - Lesser Intellect, about 310 essences). States Dust to Motes is available from skill 10. Added by the completeness pass."
+    },
+    {
+      "source": "https://allthings.how/?p=349140",
+      "steps": [
+        {
+          "from": 1,
+          "to": 25,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 35
+        },
+        {
+          "from": 25,
+          "to": 90,
+          "recipe": "Enchant Bracer - Minor Deflect",
+          "crafts": 70
+        },
+        {
+          "from": 90,
+          "to": 100,
+          "recipe": "Enchant Chest - Minor Absorption",
+          "crafts": 12
+        },
+        {
+          "from": 100,
+          "to": 120,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 30
+        },
+        {
+          "from": 120,
+          "to": 130,
+          "recipe": "Enchant Weapon - Minor Striking",
+          "crafts": 12
+        },
+        {
+          "from": 130,
+          "to": 145,
+          "recipe": "Enchant 2H Weapon - Minor Impact",
+          "crafts": 20
+        },
+        {
+          "from": 145,
+          "to": 160,
+          "recipe": "Enchant Chest - Stamina",
+          "crafts": 20
+        }
+      ],
+      "note": "All Things How, updated 2026-11-11 (read through the fetch tool summary); craft counts are approximate. Rods are made outside the listed steps. Its recipe table lists the auto-learned recipes as 'Known when learned' with no learn skill. Added by the completeness pass."
+    },
+    {
+      "source": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-enchanting-leveling-guide-1-300/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 24,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": 26
+        },
+        {
+          "from": 24,
+          "to": 70,
+          "recipe": "Enchant Bracer - Minor Deflect",
+          "crafts": 46
+        },
+        {
+          "from": 70,
+          "to": 117,
+          "recipe": "Enchant Chest - Minor Absorption",
+          "crafts": 64
+        },
+        {
+          "from": 117,
+          "to": 135,
+          "recipe": "Greater Magic Wand",
+          "crafts": 31
+        },
+        {
+          "from": 135,
+          "to": 165,
+          "recipe": "Enchant Cloak - Minor Agility",
+          "crafts": 54
+        }
+      ],
+      "note": "Leprestore, published 2026-10-29 from beta client 1.60.1 data (read through the fetch tool summary); identical to the Skycoach route. Runed Copper Rod first, Runed Silver Rod prepared around 110-135. Names Enchant Cloak - Minor Protection and Enchant Boots - Minor Stamina as trainer substitutes if the cloak formula is unavailable. Added by the completeness pass."
+    },
+    {
+      "source": "https://www.ssegold.com/wow-forever-enchanting-leveling",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": null
+        },
+        {
+          "from": 2,
+          "to": 20,
+          "recipe": "Enchant Bracer - Inferior Stamina",
+          "crafts": null
+        },
+        {
+          "from": 20,
+          "to": 70,
+          "recipe": "Enchant Chest - Inferior Stamina",
+          "crafts": null
+        },
+        {
+          "from": 70,
+          "to": 100,
+          "recipe": "Enchant Bracer - Minor Stamina (or Enchant Chest - Minor Absorption)",
+          "crafts": null
+        },
+        {
+          "from": 100,
+          "to": 101,
+          "recipe": "Runed Silver Rod",
+          "crafts": null
+        },
+        {
+          "from": 101,
+          "to": 110,
+          "recipe": "Enchant Cloak - Minor Protection",
+          "crafts": null
+        },
+        {
+          "from": 110,
+          "to": 130,
+          "recipe": "Enchant Cloak - Minor Agility or Enchant 2H Weapon - Minor Impact",
+          "crafts": null
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Enchant Bracer - Lesser Stamina (or Enchant Boots - Minor Stamina)",
+          "crafts": null
+        }
+      ],
+      "note": "SSEGold, undated (read through the fetch tool summary); the page gives no craft counts. Added by the completeness pass."
+    },
+    {
+      "source": "https://www.gfinityesports.com/article/world-of-warcraft-forever-enchanting-guide-1-300-leveling-trainers",
+      "steps": [
+        {
+          "from": 1,
+          "to": 2,
+          "recipe": "Runed Copper Rod",
+          "crafts": 1
+        },
+        {
+          "from": 2,
+          "to": 50,
+          "recipe": "Enchant Bracer - Minor Health (Classic name of spell 7418, which is Enchant Bracer - Inferior Stamina in Forever) or disenchanting",
+          "crafts": 48
+        },
+        {
+          "from": 50,
+          "to": 70,
+          "recipe": "Enchant Bracer - Minor Health (Classic name of spell 7418)",
+          "crafts": 20
+        },
+        {
+          "from": 70,
+          "to": 75,
+          "recipe": "Enchant Weapon - Minor Striking",
+          "crafts": 5
+        },
+        {
+          "from": 75,
+          "to": 80,
+          "recipe": "Runed Silver Rod",
+          "crafts": 1
+        },
+        {
+          "from": 80,
+          "to": 100,
+          "recipe": "Enchant Bracer - Minor Stamina",
+          "crafts": 20
+        },
+        {
+          "from": 100,
+          "to": 110,
+          "recipe": "Greater Magic Wand",
+          "crafts": 10
+        },
+        {
+          "from": 110,
+          "to": 135,
+          "recipe": "Enchant Cloak - Minor Agility",
+          "crafts": 25
+        },
+        {
+          "from": 135,
+          "to": 150,
+          "recipe": "Enchant Bracer - Lesser Stamina",
+          "crafts": 15
+        }
+      ],
+      "note": "Gfinity, last updated 2026-10-21 (read through the fetch tool summary). NOT usable as written: it is the Classic route under a Forever title, with Classic names and Classic reagents (rod from Strange Dust + Lesser Magic Essence, Greater Magic Essence wands, 3-dust Minor Stamina, 2-dust Lesser Stamina) and no mention of Mote of Magic. In Forever spell 7418 goes grey at 25, Minor Striking is learned at 90 and the Silver Rod at 100. Recorded only so the path list is complete. Added by the completeness pass."
+    }
+  ],
+  "open_questions": [
+    "RESOLVED by audit: wand vendor values are Lesser Magic Wand 110c and Greater Magic Wand 200c (warcraftdb, timesaver/Wowhead, and the foreverchanges item pages for client 1.60.1.71037). Skycoach's \"1 copper\" is the October 1 beta build; the sell price was changed again on October 8 (https://foreverchanges.pro/item/11287).",
+    "RESOLVED by completeness pass: vials are sold in stacks of five (Warcraft Tavern Forever alchemy guide), so the 20c / 200c vendor cost is per stack and the unit price is 4c (Empty) / 40c (Leaded); vendorItems now carries the unit price with stackSize 5 and stackPrice. Supported by foreverdb.net AH data (Empty Vials at 5-7c with thousands listed on six realms, 2026-11-20). Still derived: no Forever page prints the per-vial price itself.",
+    "sellPrice 0 for Mote of Magic, Enchanted Lute and Arcane Salvager means the warcraftdb tooltip has no Sell Price line (not vendorable), not a quoted number.",
+    "Trainer costs: warcraftdb shows the same recipe at 50c/100c/250c... at most trainers and 10 percent less at Kitta Firewind; the base figure is recorded. Its trained-by tables list Alliance and neutral trainers only, so Horde trainer prices are assumed equal, not seen. timesaver gives Enchanted Lute as 1s5c versus warcraftdb 100c.",
+    "ConquestCapped states the Runed Silver Rod is taught at 130 and the Runed Golden Rod at 175 in Forever. warcraftdb (trainer req skill 100 / 150), wowtbc and timesaver all say 100 and 150 (colours 100/130/150/170 and 150/175/195/215); those are recorded. Several guides craft the Silver Rod at 129-130 only because it is still orange there. Audit: ConquestCapped's 130 / 175 are the yellow points; one foreverchanges table prints the yellow point as \"learn\" for every crafted item (Lesser Magic Wand 75, Greater Magic Wand 110, Silver Rod 130) while its item page says \"Enchanting (100) 130 150 170\". 100 and 150 stand.",
+    "Enchant Cloak - Minor Protection: trainer-taught at 70 per warcraftdb and wowtbc; timesaver shows 90 (the old formula item's requirement) with 'source not listed'. RankedBoost calls it a recipe item of unconfirmed source. Audit: foreverchanges and guided.news also know only the formula (requires 90); Icy Veins says every recipe on its route, this one included, is from a trainer. The trainer rows (8 trainers, skill 70, 200c) are in warcraftdb only, so 70-90 with this recipe rests on warcraftdb and wowtbc. Same pattern for Enchant Boots - Minor Stamina (trainer at 125 for 1400c in warcraftdb, formula-only elsewhere). Completeness pass: a third list agrees with the trainer reading: warcraft.wiki.gg 'Forever enchanting formulas' (2026-10-28) has Enchant Cloak - Minor Protection at 70, Trainer, and Enchant Boots - Minor Stamina at 125, Trainer; Epiccarry (2026-11-05) says every recipe on its 1-225 route, Minor Protection included, comes from initial training or trainers. seemeta, All Things How and wow.gg still show only the formulas (90 / 125). If the trainer rows were wrong, 100-109 would still be covered (Minor Stamina yellow to 119, Silver Rod orange) and 125-129 by Chest - Stamina (orange to 144), so coverage does not depend on them, only the cheapest 100-150 route does.",
+    "Formula item names differ from the local Questie item data: 6342 is 'Formula: Enchant Chest - Minor Intellect' on warcraftdb/wowtbc but 'Formula: Enchant Chest - Minor Mana' locally; 6346 is 'Formula: Enchant Chest - Lesser Intellect' versus local 'Formula: Enchant Chest - Lesser Mana'. Recipe item ids 6345 and 6376 (alternate formulas for trainer recipes) are not in the local data at all. All reagent and created item ids matched the local data by name.",
+    "Formula: Enchant Chest - Lesser Intellect (6346): vendors Kithas and Lilly (Horde only) are in wowtbc, timesaver and foreverchanges; the 400c price is in wowtbc only and foreverchanges says the stock is limited. Also a drop (Wrathtail Sea Witch, Ashenvale).",
+    "Vendor formula stock: warcraftdb shows unlimited (max_count 0); foreverchanges says Chest - Minor Intellect, Chest - Lesser Intellect, 2H Lesser Intellect, Cloak - Minor Agility, Boots - Minor Agility and Bracer - Lesser Strength are in limited stock. Unverified in game; it affects availability, not price.",
+    "warcraftdb's vendor lists look incomplete (5 Enchanting Supplies vendors listed for Mote of Magic; wowtbc lists 10-11 for the same formulas, including Nata Dawnstrider, Vaean, Thaddeus Webb, Lilly, Leo Sarn, Eaysaa Brightgust). Prices are identical wherever both list a vendor.",
+    "Both new bind-on-pickup bracer formulas are drops and cannot be bought on the AH: Enchant Bracer - Minor Intellect (249474) from Vile Fin Tidehunter (Silverpine, 3 in 433 kills) and Coastal Frenzy (Darkshore, 1 in 11 kills); Enchant Bracer - Minor Healing Power (249475) from Dark Strand Cultist (Ashenvale, 4 in 249 kills). Single source (foreverchanges item pages), small samples.",
+    "RESOLVED by audit: Minor Wizard Oil, Minor Mana Oil and the relic/staff/orb crafts make 1 item per craft (timesaver and foreverchanges both give 1; the 0 on warcraftdb and wowtbc is a data shorthand).",
+    "Excluded: Scroll of Spatial Mending (spell 448624, skill 120) appears in warcraftdb's Enchanting list but its formula has no source and it is absent from wowtbc; treated as unobtainable leftover data. About 35 other skill-1 Enchanting spells with no trainer, item or guide mention (Blackfathom Mana Oil, Sigil of Living Dreams, etc.) were excluded for the same reason. Completeness pass: warcraft.wiki.gg's Forever formula list (2026-10-28, beta) also carries Scroll of Spatial Mending (120, Drop) and Blackfathom Mana Oil (100, source '?'); wowtbc, foreverchanges, timesaver, wow.gg and seemeta (2026-11-20) list neither, and warcraftdb shows no way to learn them, so they stay excluded.",
+    "Pyrite and Frilled Lichen are listed as vendor-sold only by warcraftdb (Mister Graphed, Riverglades, 5g each); the local Questie data has no vendor for them.",
+    "Wowhead's own Forever database/spell pages could not be read (article page readable through the fetch tool, database pages empty, direct requests 403); Icy Veins article read via direct request. Wowhead's guide notes 'Unconfirmed until checked on a live realm: how a new enchanter gets the first rod'.",
+    "Apprentice character level: warcraftdb shows required level 1, Method says 1, Icy Veins and wow-professions say no requirement (Classic was 5). Recorded as 1.",
+    "Skill-up chance model is not stated by any Forever source; the calculator should assume the Classic rule (orange 100 percent, then (grey - skill)/(grey - yellow) from yellow to grey) as an assumption.",
+    "Learn skill of the five auto-learned recipes is the main unresolved point of the audit. Recorded: Runed Copper Rod 1, Enchant Bracer - Inferior Stamina 1, Dust to Motes 10, Novice's Practice Wand 10, Enchant Bracer - Minor Deflect 20 (foreverchanges item pages; timesaver agrees on the last three but prints 5 for the rod and 20 for Inferior Stamina; warcraftdb and wowtbc print 1 for all five; Warcraft Tavern says the practice wand is made at Enchanting 1). If Inferior Stamina really unlocked at 20 the first 20 points would have to come from disenchanting or rods, which no written guide does. Check the profession window on a fresh enchanter. Completeness pass 2026-11-22, more data points, still unresolved: (a) foreverchanges contradicts itself: its enchant table has Enchant Bracer - Inferior Stamina 'learn 20' while its own route data and spell learn map on the same page (https://foreverchanges.pro/professions/enchanting) have 1; (b) wow.gg (updated 2026-11-08) repeats the timesaver values (rod 5, practice wand 10, Inferior Stamina 20, Minor Deflect 20); (c) seemeta (214 recipes, updated 2026-11-20) has rod, Dust to Motes, practice wand, Inferior Stamina and Minor Deflect all at 1, 'learned with profession rank'; (d) warcraft.wiki.gg 'Forever enchanting formulas' (last edited 2026-10-28) has rod, Dust to Motes and practice wand at 1 but Inferior Stamina at 20 and Minor Deflect at 80, both with source '?', and 20 and 80 are exactly those recipes' yellow points, so at least the wiki prints the yellow point where it has no learn skill; (e) every written route (Icy Veins, Method, wow-professions, Epiccarry 2026-11-05, LFCarry 2026-11-21, SSEGold, All Things How, Leprestore, Skycoach) casts Inferior Stamina from skill 1-2. The sibling alchemy audit found the same learn = yellow pattern on timesaver / wow.gg for new starter recipes and settled on skill 1. Effect on coverage: with the recorded values every skill 1-149 has an orange or yellow trainer/starting recipe. If the timesaver / wow.gg reading were right (rod 5, Inferior Stamina 20) there would be no trainer/starting recipe at all for 1-4 and only a green rod for 7-9; those points would come from disenchanting (guaranteed to 20). From 10 Lesser Magic Wand and from 15 Enchant Chest - Inferior Stamina are orange either way. One look at a fresh enchanter's profession window settles it.",
+    "Mote of Magic vendor sell value: no Sell Price line on warcraftdb or foreverchanges (recorded as 0); timesaver lists 1c.",
+    "Enchanted Lute trainer fee: 100c on warcraftdb (8 trainers), 1s5c on timesaver. The recipe gives no skill-ups, so it does not affect a leveling route.",
+    "Arcane Salvager blueprint: the 1500c vendor (Happy Camper, Durotar) is in warcraftdb only; foreverchanges records no acquisition source and wowtbc no vendor. No skill-ups either way. Completeness pass: foreverchanges item 273103 now does record a source: dungeon boss drop (Rath'mael 6.5 percent, Shade of the Archmage 7.6 percent, Charlga Razorflank 7 percent) and trash in Dalaran / Razorfen Kraul; warcraft.wiki.gg says Drop; wow.gg says Trainer. Three different answers (vendor, drop, trainer); the row keeps source 'vendor' from warcraftdb. Irrelevant to leveling cost (no skill-ups).",
+    "warcraftdb's created-by tab shows a reagent quantity of 2 for the greater-essence combine spells (e.g. https://forever.warcraftdb.com/data/item/10939 : Greater Magic Essence from 2 Lesser Magic Essence) while the Forever tooltips on foreverchanges say three and the split spells give 3. Recorded as 3:1 both ways; a 2 -> 1 -> 3 loop would duplicate essences, so 2 is taken as a warcraftdb error. Worth one in-game look because it changes the cheapest essence source.",
+    "Completeness pass, sources that could not be read: Wowhead Forever database pages (the spell list returns an empty search form), exitlag, the mobalytics enchanting guide and dving.net (HTTP 403). Guide paths taken through the fetch tool summary (LFCarry, All Things How, Leprestore, SSEGold, Gfinity) and the seemeta and wow.gg recipe lists were not read as raw text; Epiccarry, warcraftdb, wowtbc, foreverchanges, timesaver and warcraft.wiki.gg were.",
+    "Enchant Chest - Minor Intellect, Enchant Chest - Lesser Intellect and Enchant Cloak - Minor Agility are listed as 'Drop' (not vendor) on warcraft.wiki.gg's beta-era Forever formula list, and Minor Wizard Oil at skill 45 (its Classic value); warcraftdb, wowtbc, timesaver, wow.gg and foreverchanges all list vendors and skill 5, and the local item data has vendors for formulas 6342, 6346, 11039 and 20758, so the rows stand."
+  ],
+  "audit": {
+    "date": "2026-11-21",
+    "counts": {
+      "confirmed": 60,
+      "corrected": 2,
+      "unconfirmed": 2
+    },
+    "method": "Every recipe re-derived from sources other than its evidence URL: wowtbc page-data, foreverchanges.pro (client build 1.60.1.71037: enchant table, crafted table, item pages), timesaver calculator data, plus the wow-professions and Icy Veins guides; warcraftdb values re-read through its node, tooltip and tab API to rule out transcription errors. All item ids checked against the local Questie item data (names match except the two renamed Minor/Lesser Mana formulas 6342 and 6346; formula items 6345 and 6376 are absent locally).",
+    "corrections": [
+      {
+        "recipe": "Dust to Motes",
+        "field": "learnSkill",
+        "old": 1,
+        "new": 10,
+        "source": "https://foreverchanges.pro/item/247786 ; https://timesaver.gg/tools/wow-forever/professions/enchanting"
+      },
+      {
+        "recipe": "Dust to Motes",
+        "field": "colors.orange",
+        "old": 1,
+        "new": 10,
+        "source": "https://foreverchanges.pro/item/247786 ; https://timesaver.gg/tools/wow-forever/professions/enchanting"
+      },
+      {
+        "recipe": "Enchant Bracer - Minor Deflect",
+        "field": "learnSkill",
+        "old": 1,
+        "new": 20,
+        "source": "https://foreverchanges.pro/item/10938 ; https://timesaver.gg/tools/wow-forever/professions/enchanting"
+      },
+      {
+        "recipe": "Enchant Bracer - Minor Deflect",
+        "field": "colors.orange",
+        "old": 1,
+        "new": 20,
+        "source": "https://foreverchanges.pro/item/10938 ; https://timesaver.gg/tools/wow-forever/professions/enchanting"
+      },
+      {
+        "recipe": "Novice's Practice Wand",
+        "field": "learnSkill",
+        "old": 1,
+        "new": 10,
+        "source": "https://foreverchanges.pro/item/247789 ; https://timesaver.gg/tools/wow-forever/professions/enchanting"
+      },
+      {
+        "recipe": "Novice's Practice Wand",
+        "field": "colors.orange",
+        "old": 1,
+        "new": 10,
+        "source": "https://foreverchanges.pro/item/247789 ; https://timesaver.gg/tools/wow-forever/professions/enchanting"
+      },
+      {
+        "recipe": "Enchant Bracer - Minor Healing Power",
+        "field": "source",
+        "old": "other",
+        "new": "drop",
+        "source": "https://foreverchanges.pro/item/249475"
+      }
+    ]
+  },
+  "completeness": {
+    "date": "2026-11-22",
+    "recipes_added": [],
+    "method": "Recipe names and spell ids at learn skill <= 150 diffed against seven Forever recipe lists: warcraftdb spell list (271 Enchanting spells, API), wowtbc page data (225 recipes, 74 flagged new), foreverchanges (enchant table of 170 enchants plus its 221-entry spell learn map), timesaver (218 rows), seemeta (214 recipes, updated 2026-11-20), wow.gg (updated 2026-11-08) and warcraft.wiki.gg 'Forever enchanting formulas' (2026-10-28). Six more guide routes read and added to guide_paths. Reagents checked against the local item data (vendor key) and warcraftdb item tabs (sold-by / created-by).",
+    "result": "No recipe learnable at or below 150 is missing: all 64 rows are in the database lists, and the lists contain nothing else at <= 150 except data leftovers with no way to learn them (Scroll of Spatial Mending, Blackfathom Mana Oil, and about 35 skill-1 leftover spells on warcraftdb). All 17 Forever-new recipes at <= 150 flagged by wowtbc are present. Every recipe used between 1 and 150 by any of the 18 guide routes is present. Next recipes above the range: Enchant Cloak - Defense, Enchant Shield - Lesser Stamina, Lesser Mystic Wand (155), Enchant Boots - Lesser Agility, Enchant Chest - Greater Stamina (160).",
+    "coverage": "Skill 1-149: no gap. At every skill at least one trainer or auto-learned recipe is orange (1-19 Enchant Bracer - Inferior Stamina, 10-74 Lesser Magic Wand, 15-69 Enchant Chest - Inferior Stamina, 40-89 Minor Absorption, 50-99 Minor Stamina, 70-109 Minor Protection / Greater Magic Wand, 100-129 Runed Silver Rod / 2H Minor Impact, 105-129 Shield - Minor Stamina, 115-139 Cloak - Lesser Protection, 120-144 Chest - Stamina, 125-149 Boots - Minor Stamina, 130-154 Bracer - Lesser Stamina). Conditional gap: if Enchant Bracer - Inferior Stamina were really learned at 20 and the rod at 5 (timesaver / wow.gg reading, see open_questions) skills 1-4 and 7-9 would have no orange or yellow trainer recipe.",
+    "vendorItems": "All 12 reagents that the local item data marks vendor-sold already had priced rows; no reagent without a row has a sold-by tab on warcraftdb. Changed: Empty Vial 20 -> 4 and Leaded Vial 200 -> 40 (per vial, stack of 5).",
+    "added": [
+      "6 guide_paths (Epiccarry, LFCarry, All Things How, Leprestore, SSEGold, Gfinity)",
+      "4 conversions (Mystic and Nether essences)",
+      "5 externalRecipes made by Alchemy (Fire Oil, Blackmouth Oil, Shadow Protection Potion, Cerulean Dye, Sulfuric Acid)",
+      "2 forever_notes",
+      "3 new open_questions; 3 extended, 1 resolved (vials)"
+    ]
+  }
+}

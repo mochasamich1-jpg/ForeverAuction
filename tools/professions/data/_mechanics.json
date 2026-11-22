@@ -1,0 +1,378 @@
+{
+  "updated": "2026-11-21",
+  "summary": {
+    "skill_up_model": "orange = 1.0; from the yellow threshold to the grey threshold chance = (grey - skill) / (grey - yellow), 0 at grey (0.5 at the computed green midpoint). Orange = 100% is Forever-confirmed by several sites; the linear fall-off is the Classic community estimate that every Forever tool found reuses (SkillEazy, Umbral Market, MetaBot), never published by Blizzard and not measured in Forever by anyone.",
+    "points_per_skill_up": 1,
+    "what_changed_vs_classic": "Per-recipe yellow/grey thresholds (596 recipes, almost all earlier: Tailoring typically 35 points sooner, Blacksmithing and Leatherworking 25), 884 to 933 new recipes depending on the site, +15 racial skill bonuses removed, Legacy perk Working Overtime adds skill-up chance (4% per rank, additive or multiplicative unknown), Legacy perk Dedicated Study gives +1 skill in the lowest tradeskill every 23 hours. No source reports a change to the formula itself, guaranteed yellow skill-ups, multi-point crafts or a catch-up mechanic.",
+    "training_cost_copper": {
+      "apprentice": 10,
+      "journeyman": 500,
+      "expert": 5000,
+      "artisan": 50000
+    },
+    "training_cost_basis": "timesaver.gg Forever tool (cites Wowhead's Forever database); identical to Classic; Apprentice/Journeyman not confirmed by a second Forever source (checked again 2026-11-21, none found); only Expert 50 silver has a second source",
+    "journeyman_requirement": {
+      "skill": 50,
+      "character_level": 10,
+      "raises_cap_to": 150
+    },
+    "apprentice_requirement": {
+      "skill": 0,
+      "character_level": null,
+      "character_level_note": "sources disagree: 5 for crafting (Warcraft Tavern, Icy Veins) vs none (wow-professions.com, Method)"
+    },
+    "primary_profession_limit": 2,
+    "auction_house": {
+      "stackables": "commodity, priced and bought per unit, cheapest units first",
+      "cut_faction_house": 0.05,
+      "min_deposit_copper": null,
+      "min_deposit_note": "100 copper at launch; 1 copper change pulled Nov 12, not seen in hotfix notes through Nov 20"
+    },
+    "working_overtime": {
+      "tree": "Professions",
+      "tier": 1,
+      "ranks": 5,
+      "bonus_per_rank": 0.04,
+      "stacking": null,
+      "stacking_note": "additive vs multiplicative unknown; conservative model is chance x (1 + 0.04 x rank); effect unmeasured, one unanswered forum report says no visible benefit for Fishing"
+    },
+    "dedicated_study": {
+      "tree": "Professions",
+      "tier": 3,
+      "requires": "Bartering",
+      "skill_points": 1,
+      "cooldown_hours": 23,
+      "cast_seconds": 25,
+      "target": "lowest of the character's primary and secondary tradeskills"
+    }
+  },
+  "findings": [
+    {
+      "topic": "skill-up chance: orange",
+      "statement": "An orange recipe always gives a skill point (until the current rank cap). Stated by several Forever guides and by a Forever data page ('Every craft gives a point until 55' for Elixir of Minor Defense, orange, yellow from 55).",
+      "basis": "forever-source",
+      "evidence": "https://www.warcrafttavern.com/forever/guides/professions/ ; https://rankedboost.com/world-of-warcraft/forever/professions/alchemy-leveling/ ; https://boostroom.com/blog/wow-forever-apprentice-professions-guide-leveling-175-trainers-recipes-and-materials",
+      "confidence": "high",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://senseos.gg/guides/wow-forever/profession-skill/",
+        "note": "Independent Forever pages agree: senseos.gg 'A skill point every time', foreverdb.net 'a skill-up every time', umbralmarket.com 'Orange always gives a point, gray never'. No source contradicts it. Not changed by any hotfix through Nov 20."
+      }
+    },
+    {
+      "topic": "skill-up chance: yellow and green",
+      "statement": "No Forever-specific page publishes a measured formula. Forever guides only say yellow = good chance, green = low chance, grey = none. Three Forever tools state a model and all reuse the Classic estimate: Dekatek's SkillEazy and Umbral Market give it explicitly as chance = (grey - skill) / (grey - yellow), 100% at the yellow threshold falling linearly to 0% at grey; MetaBot gives no equation, only 'a chance that falls from 100% at yellow to 0% at grey'. SkillEazy notes 'Blizzard has never published the exact formula'; Umbral Market says 'Blizzard never published it and nobody has measured it in Forever' and warns that if Forever is stingier every craft count is too low by the same factor; warcraft.wiki.gg says exact chances are not known. The only in-game figures found are one forum poster's guess (yellow 50-75%, green 5-40%), which is not a measurement. Use the linear formula, but treat it as an assumption. Edge case: a search summary of wowforever.gameslantern.com says some new recipes turn grey at the same skill they turn yellow (formula would divide by zero; treat as orange-only); that page returned 403 and was not read.",
+      "basis": "classic-assumed",
+      "evidence": "https://www.curseforge.com/wow/addons/dekateks-skilleazy ; https://umbralmarket.com/forever/professions ; https://metabot.gg/en/wow-forever/profession-leveling-calculator ; https://warcraft.wiki.gg/wiki/Skill_up ; https://us.forums.blizzard.com/en/wow/t/working-overtime-legacy-talents/2407813",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://umbralmarket.com/forever/professions",
+        "note": "Tried to refute with a Forever measurement or a different stated rule: none exists. Every Forever tool found reuses the Classic linear estimate and two say outright that it is unmeasured in Forever. Corrected the attribution: MetaBot does not print the equation; SkillEazy and Umbral Market do. warcraft.wiki.gg/wiki/Skill_up is a general page that does not mention Forever. Verdict is 'supported as an assumption', not confirmed game behaviour."
+      }
+    },
+    {
+      "topic": "skill-up chance: green threshold",
+      "statement": "The linear formula needs only the yellow and grey thresholds. The Forever client stores only those two per recipe ('the skill where it turns yellow and the skill where it turns grey'); the green point is not stored and sites compute it as the midpoint of yellow and grey (senseos.gg; e.g. Linen Bag yellow 30, grey 65, green 47). RankedBoost marks its green values as estimates ('Craft counts and green colors are estimates'). Under the linear model the chance at the green point is therefore 50%.",
+      "basis": "forever-source",
+      "evidence": "https://rankedboost.com/world-of-warcraft/forever/professions/alchemy-leveling/ ; https://senseos.gg/guides/wow-forever/profession-skill/",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://senseos.gg/guides/wow-forever/profession-skill/",
+        "note": "senseos.gg (updated 15 Nov 2026) independently says the client holds only yellow and grey and that its green is the halfway point; RankedBoost's index page repeats that green colours are estimates."
+      }
+    },
+    {
+      "topic": "what 'Forever changes the skill curve' means",
+      "statement": "The change is in per-recipe thresholds, not in the rule. RankedBoost (build 1.60.1.70959): 596 recipes turn yellow and grey at different skill points than in the original game, almost all earlier (Tailoring 208, Leatherworking 198, Blacksmithing 184, Alchemy 3, Enchanting 2, Engineering 1). classicwowforever.com (older build 1.60.1.70634, compared with Classic Era 1.15.9) agrees closely: Tailoring 208 recipes grey out sooner, typically by 35 points; Leatherworking 198 and Blacksmithing 185, typically by 25 points; Alchemy 2; Engineering 1. New-recipe counts disagree: RankedBoost 884, foreverchanges.pro 933 new of 2,194 total. foreverchanges says professions still level from 1 to 300 the way they did in Classic. So Classic yellow/grey numbers are unsafe for Tailoring, Leatherworking and Blacksmithing in particular (they would overstate how long a recipe keeps giving points).",
+      "basis": "forever-source",
+      "evidence": "https://rankedboost.com/world-of-warcraft/forever/professions/ ; https://foreverchanges.pro/professions ; https://classicwowforever.com/professions/",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://classicwowforever.com/professions/",
+        "note": "Second site with its own client diff gives the same per-profession pattern (208 / 198 / 185 / 2 / 1). Small count differences (Blacksmithing 184 vs 185, Alchemy 3 vs 2) fit the different builds and the Nov 6-10 hotfixes. Corrected: the '884 new recipes' figure is RankedBoost's; foreverchanges.pro says 933."
+      }
+    },
+    {
+      "topic": "wow-professions.com 'easier profession leveling' post",
+      "statement": "That post is 'Easier profession leveling in 7.2, Crafted Legendaries' from 2017 (retail Legion patch 7.2). It is not about Forever. The site's news index has no Forever post about skill-ups.",
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/news",
+      "confidence": "high",
+      "verify": {
+        "verdict": "supported",
+        "second_source": null,
+        "note": "Re-read the news index: the post is 'Easier profession leveling in 7.2, Crafted Legendaries' (2017, retail patch 7.2); no Forever news posts are listed. Only the site itself can show this, so there is no second source."
+      }
+    },
+    {
+      "topic": "guaranteed yellow skill-ups / catch-up",
+      "statement": "No source found describes guaranteed skill-ups while yellow, a catch-up mechanic or pity counter in Forever. Forever guides say the opposite: wow-professions.com 'Once a recipe turns yellow you won't get a skill point from every craft'; Method 'Yellow and Green crafts do not always give a guaranteed skill up'; Leprestore 'orange guarantees a skill-up; yellow and green can require extra attempts'.",
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/alchemy-leveling-guide ; https://www.method.gg/wow-forever/tailoring-in-wow-forever-1-300-leveling-guide-and-trainers ; https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-engineering-leveling-guide-1-300/",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://www.warcrafttavern.com/forever/guides/professions/",
+        "note": "Searched specifically for guaranteed-yellow, pity or catch-up claims in Forever: none. Warcraft Tavern, senseos.gg, foreverdb.net and Leprestore all describe yellow as a chance. No hotfix through Nov 20 touches skill-up chance."
+      }
+    },
+    {
+      "topic": "multi-point crafts and first-craft bonuses",
+      "statement": "No Forever source mentions any craft that gives more than 1 skill point, or a first-craft bonus (those are retail mechanics). Assume 1 point per successful skill-up, as in Classic. Not verified against the client's per-recipe skill-up count: Wowhead's Forever spell pages show reagents only, and no other page exposes that field. Skill points that do NOT come from crafting exist in Forever: (a) the Legacy perk Dedicated Study gives +1 skill in the character's lowest tradeskill on a 23 hour cooldown (see that finding); (b) beginner manuals from the first profession quests add 2 skill, not above 15, to a gathering profession (senseos.gg; Icy Veins news per a search snippet). Neither is a multi-point craft and (b) does not apply to crafting professions.",
+      "basis": "classic-assumed",
+      "evidence": "https://umbralmarket.com/forever/professions ; https://senseos.gg/guides/wow-forever/profession-skill/ ; https://warcraft.wiki.gg/wiki/Dedicated_Study ; https://www.wowhead.com/forever/spell=2329/elixir-of-lions-strength",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "unverifiable",
+        "second_source": "https://senseos.gg/guides/wow-forever/profession-skill/",
+        "note": "Could not refute: an independent search for multi-point crafts in Forever found only retail (Dragonflight/Cataclysm-era) hits and 'makes 2 per craft' item-yield lines. But absence of mentions is not confirmation, and the client's skill-ups-per-craft value was not readable anywhere. The MetaBot page cited before does not discuss the topic. Added the two non-craft sources of skill points that the finding had missed. Settle it in game: watch whether any orange craft raises skill by more than 1."
+      }
+    },
+    {
+      "topic": "hotfixed skill-up thresholds (November 2026)",
+      "statement": "Blizzard hotfixes changed thresholds after launch: Nov 6 'Tanning Rack skill requirement lowered to 125 (was 140)' and 'Tanning Rack skill-ups lowered by 15 skill points to account for this'; Nov 10 'Coarse Grinding Stone now provides skill-ups to 90 (was 75)'; Nov 10 Journeyman Campfire Kit now needs Cooking 90 to place (was 140). The thread was re-read on 2026-11-21 and runs to Nov 20: no other skill-up threshold change is listed for Nov 11-20. Threshold data read from builds before these dates is stale for those recipes.",
+      "basis": "forever-source",
+      "evidence": "https://us.forums.blizzard.com/en/wow/t/2403040/1",
+      "confidence": "high",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/",
+        "note": "Blizzard's own thread re-read (latest section Nov 20, 2026). Warcraft Tavern's Nov 10 hotfix article repeats the Coarse Grinding Stone line verbatim, and senseos.gg and wow-professions.com's camping guide reflect the 90 and 125 values. The Tanning Rack line has only the Blizzard thread plus the camping guide's 125."
+      }
+    },
+    {
+      "topic": "hotfixed vendor prices (November 2026)",
+      "statement": "Nov 5: Mild Spices sell to vendors for 1 copper each (was 2). Nov 10: Minor Arcane Elixir sell value 5 copper (was 25); Iron Grenades vendor price 125 copper (was 500); 'Reduced the price vendors pay for some crafted armor items from Leatherworking, Tailoring, and Blacksmithing' (no item list given). Nov 11: Red Mageweave Bag 5 bolts (was 4) and now 14 slots, Green Silk Pack 5 bolts of silk (was 4) and now 12 slots, Black Silk Pack 6 bolts (was 5) and now 12 slots, Green Woolen Bag and Red Woolen Bag 5 bolts of wool (was 4) and now 10 slots. No vendor-price or reagent change is listed for Nov 12-20. A calculator that credits vendor sell-back of crafted armor must use post-Nov-10 values.",
+      "basis": "forever-source",
+      "evidence": "https://us.forums.blizzard.com/en/wow/t/2403040/1",
+      "confidence": "high",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/",
+        "note": "Every line matches Blizzard's thread as re-read on 2026-11-21; Warcraft Tavern's Nov 10 article quotes the same Minor Arcane Elixir, Iron Grenades and crafted-armor lines. The Nov 5 and Nov 11 lines were checked against the Blizzard thread only."
+      }
+    },
+    {
+      "topic": "Legacy perk: Working Overtime",
+      "statement": "Professions tree, tier 1, 5 ranks. Tooltip (rank 1): 'Increases your chance to gain a skill increase from using any primary, secondary, or class-based tradeskill by 4%.' Ranks are 4% / 8% / 12% / 16% / 20% (RankedBoost, checked 2026-11-11; Umbral Market: '5 ranks of 4 % each (client data)', build 1.60.1.70959; MetaBot shows the 5/5 tooltip as 20%). Whether the bonus is added to the chance (yellow 50% -> 70%) or multiplies it (50% -> 60%) is not stated anywhere: the SkillUp Forever addon keeps its estimate off by default for that reason, and Umbral Market says 'Whether 20 % multiplies the chance or adds 20 points is not known' and uses x1.2 as the more careful option. It cannot help orange crafts (already 100%) and does nothing at grey. Unconfirmed bug report (Blizzard forum, Nov 9, no Blizzard reply): two characters fishing 75-150 side by side showed no benefit from the perk, so its real effect is untested. One guide (senseos.gg) gives '10%', an outlier. For a cost model: leave it off, or use the multiplicative x(1 + 0.04 x rank) as the conservative case.",
+      "basis": "forever-source",
+      "evidence": "https://rankedboost.com/world-of-warcraft/forever/professions/bonuses/ ; https://www.warcrafttavern.com/forever/news/legacy-tree-rewards-in-world-of-warcraft-forever ; https://www.curseforge.com/wow/addons/skillup-forever ; https://umbralmarket.com/forever/professions ; https://us.forums.blizzard.com/en/wow/t/working-overtime-legacy-talents/2407813",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://umbralmarket.com/forever/professions",
+        "note": "Tooltip and 4% x 5 ranks confirmed by Warcraft Tavern (two pages), RankedBoost, Umbral Market, MetaBot, classicwowforever.com and games.gg. Additive-vs-multiplicative is unknown in every source; nobody has measured it. Corrections: the build number 1.60.1.70959 is on RankedBoost's professions index, not its bonuses page; added the tier, the forum bug report and the senseos 10% outlier. Do not use warcraft.wiki.gg/wiki/Working_Overtime: that page is the old retail/Cataclysm guild perk (10/20%), not the Forever perk."
+      }
+    },
+    {
+      "topic": "Legacy perk: Working Overtime cost and prerequisites",
+      "statement": "Working Overtime is a tier 1 perk of the Professions tree with no prerequisite perk (warcraft.wiki.gg Legacy tree table: tier 1, 5 ranks, no requirement; Icy Veins lists it as tier 1 per a search snippet). The foreverchanges planner counts 1 Legacy point per rank (5 points for 5/5) and shows it as '0/5' with no point gate, while later perks are marked 5 or 10 ('5 more points here open the perks marked 5'). The planner shows icons without names, so its part is an inference; the tier comes from the wiki. A character can spend 16 points at launch, so 5/5 is affordable but needs 5 completed Legacy Challenges on the account.",
+      "basis": "forever-source",
+      "evidence": "https://foreverchanges.pro/legacy-perks ; https://warcraft.wiki.gg/wiki/Legacy_Tree",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://warcraft.wiki.gg/wiki/Legacy_Tree",
+        "note": "The wiki's tree table independently places Working Overtime in tier 1 with 5 ranks and no listed requirement, which removes the dependence on icon matching. Point cost per rank (1) is still only from the foreverchanges planner; no page states it in words."
+      }
+    },
+    {
+      "topic": "Legacy points: how they are earned and capped",
+      "statement": "1 point per Legacy Challenge, earned once per account and spent separately by each character; a character can spend up to 16 at launch (65 challenges exist: Classes 27, Tradeskills 18, PvP 12, Adventure 2, Dungeons 3, Raids 3 per warcraft.wiki.gg). The Legacy window opens at character level 25 or 150 in a non-gathering tradeskill. Each crafting profession gives a point at skill 150, 225 and 300 (18 Tradeskills challenges across the six crafting professions); gathering and secondary professions give none. So on a first character, Working Overtime points have to come from other challenges before 150, and reaching 150 in a crafting profession itself pays 1 Legacy point (once per account per profession). Beta reset cost started at 1 silver and rose per reset.",
+      "basis": "forever-source",
+      "evidence": "https://foreverchanges.pro/legacy-perks ; https://www.warcrafttavern.com/forever/guides/legacy/ ; https://rankedboost.com/world-of-warcraft/forever/professions/bonuses/ ; https://warcraft.wiki.gg/wiki/Legacy_Tree",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://rankedboost.com/world-of-warcraft/forever/professions/bonuses/",
+        "note": "RankedBoost ('16 points per character', crafting points at 150/225/300 once per account, none for gathering or secondary) and warcraft.wiki.gg (65 challenges, 18 Tradeskills, 16 per character at launch) agree. MetaBot's wording of an account-wide seasonal cap is the lone outlier. Reset cost is beta-only data from one site."
+      }
+    },
+    {
+      "topic": "Legacy perk: Bartering (vendor prices)",
+      "statement": "Professions tree, tier 2, 2 ranks: 'Reduces the gold price of items from all vendors by 5%.' (5% / 10%). This cuts the cost of vendor-sold reagents (vials, thread, flux, dyes). In the foreverchanges planner the coin-icon perk is marked 5, meaning 5 points must already be spent in the Professions tree (mapping inferred from the icon; warcraft.wiki.gg confirms tier 2 but states no point threshold). Whether it also lowers trainer fees is not stated.",
+      "basis": "forever-source",
+      "evidence": "https://rankedboost.com/world-of-warcraft/forever/professions/bonuses/ ; https://www.warcrafttavern.com/forever/news/legacy-tree-rewards-in-world-of-warcraft-forever ; https://foreverchanges.pro/legacy-perks ; https://warcraft.wiki.gg/wiki/Legacy_Tree",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://metabot.gg/en/wow-forever/legacy",
+        "note": "MetaBot shows the 2/2 tooltip as 10% and chaosboost.com says 'merchants' prices are 10% lower'. Tier 2 is from the wiki. The 5-point gate remains an inference from the planner."
+      }
+    },
+    {
+      "topic": "Legacy perk: Dedicated Study",
+      "statement": "Professions tree, tier 3, 1 rank, requires Bartering (2/2 per a search snippet). It is NOT a one-off: it is an ability with a 25 second cast and a 23 hour cooldown. Tooltip: 'Increases your skill by 1 in your lowest tradeskill among your Primary and Secondary tradeskills.' So it gives one free skill point about once a day, with no materials, to whichever of the character's primary and secondary tradeskills is lowest (a low Cooking, First Aid or Fishing would take the point instead of the crafting profession). With both primaries and all three secondaries at 300 it gives random Elemental Essences instead (3 per warcraft.wiki.gg and RankedBoost; 2 to 4 per Warcraft Tavern and senseos.gg). Marked 10 in the foreverchanges planner (10 points in the tree first; mapping inferred), so the cheapest path is about 11 points: Working Overtime 5, Bartering 2, 3 more, then Dedicated Study. Whether the point can exceed the current rank cap, or needs the profession to be below its cap, is not stated.",
+      "basis": "forever-source",
+      "evidence": "https://warcraft.wiki.gg/wiki/Dedicated_Study ; https://classicwowforever.com/professions/ ; https://www.chaosboost.com/articles/wow-forever-professions-and-bonuses ; https://senseos.gg/guides/wow-forever/profession-skill/ ; https://www.warcrafttavern.com/forever/guides/legacy/ ; https://foreverchanges.pro/legacy-perks",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "refuted",
+        "second_source": "https://warcraft.wiki.gg/wiki/Dedicated_Study",
+        "note": "The earlier statement 'A one-off flat +1 point' is wrong. Four Forever sources give a repeatable daily use: warcraft.wiki.gg (25 sec cast, 23 hour cooldown, added in patch 1.60.1), classicwowforever.com (25-second cast, 23-hour cooldown, +1 skill), chaosboost.com ('once every 23 hours'), senseos.gg ('Once a day'). Warcraft Tavern, RankedBoost and games.gg simply omit the cooldown. Statement corrected in place."
+      }
+    },
+    {
+      "topic": "Legacy Professions tree: other perks",
+      "statement": "Bountiful Harvest (tier 1, 5 ranks, 20% to 100% chance to find Scarce materials when mining, skinning, herbing), Performance Bonus (tier 2, 3 ranks, 5/10/15% chance of double Merchant's Favor on crate turn-ins), Master Chef (tier 3, 5 ranks per Warcraft Tavern and RankedBoost, 10% to 50% chance of an extra result from a cooking recipe), Luremaster (tier 4, 2 ranks, 25%/50% extra fish with a lure), plus two hidden perks. RankedBoost's bonuses page also lists Gourmand, Field Medicine, Field Guide (cuts the shared 1 hour camp-object cooldown by up to 25%), Permanence and Reagent Economy without saying which tree each is in. No listed perk saves reagents or gives extra results for the six primary crafting professions, and none lowers training cost by name. 'Reagent Economy' removes vendor reagents for class abilities only.",
+      "basis": "forever-source",
+      "evidence": "https://rankedboost.com/world-of-warcraft/forever/professions/bonuses/ ; https://www.warcrafttavern.com/forever/guides/legacy/ ; https://warcraft.wiki.gg/wiki/Legacy_Tree",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://warcraft.wiki.gg/wiki/Legacy_Tree",
+        "note": "The wiki's Professions tree table lists the same seven named perks (Working Overtime, Bountiful Harvest, Bartering, Performance Bonus, Master Chef, Dedicated Study, Luremaster) and no crafting-yield or reagent-saving perk; chaosboost.com lists the same effects. Tiers added from the wiki (its table was partly garbled in extraction, so Master Chef and Luremaster tiers are low confidence)."
+      }
+    },
+    {
+      "topic": "racial profession bonuses",
+      "statement": "No racial adds profession skill in Forever. Gnome Engineering Specialization changed from 'Engineering skill increased by 15' to reducing the rate of engineering devices failing or backfiring by 20%. Tauren Cultivation changed from 'Herbalism skill increased by 15' to growing a duplicate of a nearby herb that can be harvested without Herbalism. So no race shifts recipe colours for a crafting profession.",
+      "basis": "forever-source",
+      "evidence": "https://foreverchanges.pro/racials ; https://rankedboost.com/world-of-warcraft/forever/professions/",
+      "confidence": "high",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://foreverdb.net/guide/professions",
+        "note": "foreverdb.net (client builds 70755 and 70959) quotes the same Gnome tooltip ('reduces the rate of engineering devices failing or backfiring when you use them by 20%') and says no other race has a profession racial in the client; RankedBoost's bonuses page says 'The gnome racial adds no skill'; Warcraft Tavern, chaosboost.com and games.gg describe both racials the same way. Tauren Cultivation was hotfixed Nov 9, 17 and 19 (bug fixes only, no skill bonus added)."
+      }
+    },
+    {
+      "topic": "item bonuses to profession skill",
+      "statement": "Items that add profession skill are all for gathering or fishing, none for a crafting profession. RankedBoost lists a glove enchant giving +10 Skinning and Goldthorn Tea giving +15 Herbalism for 15 minutes. chaosboost.com adds Enchant Gloves - Mining (+2) and Advanced Mining (+5), Miner's Cape and Goblin Mining Helm (+2 / +5 Mining), and cooked food that raises Fishing or Herbalism. Whether bonus skill changes recipe colour or skill-up chance in Forever is not stated by any source.",
+      "basis": "forever-source",
+      "evidence": "https://rankedboost.com/world-of-warcraft/forever/professions/bonuses/ ; https://www.chaosboost.com/articles/wow-forever-professions-and-bonuses",
+      "confidence": "low",
+      "verify": {
+        "verdict": "refuted",
+        "second_source": "https://www.chaosboost.com/articles/wow-forever-professions-and-bonuses",
+        "note": "The word 'only' was wrong: a second Forever page lists more gathering +skill items (Mining enchants, Miner's Cape, Goblin Mining Helm, food). The conclusion that matters for crafting cost is unchanged and holds across both pages: no item adds skill to a crafting profession. chaosboost is a boost-site article (updated 2026-11-17), so its item list is single-source."
+      }
+    },
+    {
+      "topic": "camp / campfire system",
+      "statement": "Camp objects give no skill-up chance, reagent saving or extra-craft effect. Their effect on leveling is access: some recipes need a crafting station that only exists at camps, and anyone at the fire can use it. Station skill to place: Tanning Rack (Leatherworking) 125, Fermenter (Alchemy) 140, Spinning Wheel (Tailoring) 140; Master Forge, Alchemy Laboratory, Arcane Forge, Anarchist's Workbench, Sewing Machine, Loom, Molten Foundry, Iron Oven at 300. Each profession's first camp object is trained at skill 20; tier 2 and 3 need a Blueprint. Placing one puts all camp items on a shared 1 hour cooldown. Engineering's tier 1 Reagent Bot is a vendor with profession supplies. A route to 150 should flag any recipe that needs a Tanning Rack, Fermenter or Spinning Wheel.",
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/camping-guide ; https://foreverchanges.pro/professions",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://us.forums.blizzard.com/en/wow/t/2403040/1",
+        "note": "Re-read both cited pages: station skills (Tanning Rack 125, Fermenter 140, Spinning Wheel 140, the rest 300), first object at skill 20 and the shared 1 hour cooldown all match, and neither lists any skill-up, extra-craft or reagent-saving effect. Blizzard's Nov 6 hotfix independently confirms Tanning Rack 125 (was 140). foreverchanges still words the tier-2 Blueprint step as skill 140 for every profession, which is stale for the Tanning Rack. Cooking's Journeyman Campfire Kit needs Cooking 90 since Nov 10. The Legacy perk Field Guide shortens the 1 hour cooldown by up to 25% (RankedBoost)."
+      }
+    },
+    {
+      "topic": "training: rank caps and requirements",
+      "statement": "Apprentice caps skill at 75, Journeyman at 150, Expert at 225, Artisan at 300 (senseos.gg: 'The caps come from the launch client, the same for all twelve professions'). Journeyman needs skill 50 and character level 10; Expert skill 125 and level 20; Artisan skill 200 and level 35. wow-professions.com, Method, Leprestore, games.gg, Warcraft Tavern and classicwowforever.com all give these numbers, but they are Classic's trainer rules carried over: foreverchanges says 'The trainer's skill and level requirements are Classic's; Forever's own are not in the client', classicwowforever.com says 'Trainer ranks follow Classic' and 'Blizzard hasn't confirmed them for Forever yet', senseos.gg says 'we have not yet seen the level each rank asks', and RankedBoost says the level and gold each rank needs are not confirmed yet.",
+      "basis": "forever-source",
+      "evidence": "https://www.wow-professions.com/forever/alchemy-leveling-guide ; https://www.warcrafttavern.com/forever/guides/professions/ ; https://foreverchanges.pro/professions/alchemy ; https://www.method.gg/wow-forever/tailoring-in-wow-forever-1-300-leveling-guide-and-trainers ; https://classicwowforever.com/professions/ ; https://senseos.gg/guides/wow-forever/profession-skill/",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://www.method.gg/wow-forever/tailoring-in-wow-forever-1-300-leveling-guide-and-trainers",
+        "note": "Caps are client-confirmed by a second site. The 50/10, 125/20, 200/35 requirements are repeated by six Forever guides and contradicted by none, but three data sites say the client does not hold them, so they rest on guide authors (some of whom wrote before launch). No hotfix through Nov 20 mentions trainer requirements."
+      }
+    },
+    {
+      "topic": "training: Apprentice level requirement",
+      "statement": "Sources disagree. Warcraft Tavern and Icy Veins: level 1 for gathering, level 5 for crafting and secondary professions; foreverdb.net also lists 5 but says that is Classic's trainer data which Forever may have changed. wow-professions.com: 'Apprentice Alchemy has no level requirement in Forever' (same for Tailoring). Method's table lists 0; games.gg lists level 1 for crafting. Stored as null.",
+      "basis": "forever-source",
+      "evidence": "https://www.warcrafttavern.com/forever/guides/professions/ ; https://www.wow-professions.com/forever/tailoring-leveling-guide ; https://www.method.gg/wow-forever/tailoring-in-wow-forever-1-300-leveling-guide-and-trainers ; https://foreverdb.net/guide/professions ; https://games.gg/world-of-warcraft/guides/wow-forever-professions-guide-every-profession-and-whats-changed/",
+      "confidence": "low",
+      "verify": {
+        "verdict": "unverifiable",
+        "second_source": null,
+        "note": "Two more sources read and they split the same way (foreverdb.net 5 from Classic data, games.gg 1). No source cites the client or an in-game check. It does not affect cost to 150; leave null."
+      }
+    },
+    {
+      "topic": "training: cost",
+      "statement": "timesaver.gg's Forever tool lists Apprentice 10 copper, Journeyman 500 copper (5 silver), Expert 5000 copper (50 silver), Artisan 50000 copper (5 gold), says its training fees come from Wowhead's Forever database, and adds '6 training fees are not listed yet and not counted'. wow-professions.com's Forever guides confirm Expert at 50 silver. These equal the Classic fees. The SkillUp Forever addon says its trainer fees 'come from Classic databases, as the game lists none until you visit', and senseos.gg says the game files do not hold the price of training. Total to 150: 510 copper per profession if the Classic fees hold. Recipe training fees are separate.",
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/enchanting ; https://www.wow-professions.com/forever/alchemy-leveling-guide ; https://www.curseforge.com/wow/addons/skillup-forever ; https://senseos.gg/guides/wow-forever/profession-skill/",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "unverifiable",
+        "second_source": null,
+        "note": "timesaver.gg re-read: figures match. No second Forever page states the Apprentice or Journeyman fee (Method, Warcraft Tavern, Leprestore, games.gg, foreverdb.net give none; a targeted search found none). Only Expert 50 silver has a second source. The amounts are tiny (510 copper), so the risk to a cost guide is negligible, but they are single-source and equal to Classic."
+      }
+    },
+    {
+      "topic": "profession limit",
+      "statement": "A character can have two primary professions (nine exist: six crafting, three gathering) plus all three secondary professions (Cooking, First Aid, Fishing).",
+      "basis": "forever-source",
+      "evidence": "https://www.warcrafttavern.com/forever/guides/professions/ ; https://foreverchanges.pro/professions",
+      "confidence": "high",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://foreverdb.net/guide/professions",
+        "note": "foreverdb.net and games.gg both say two primary professions plus Cooking, First Aid and Fishing, which use no primary slot."
+      }
+    },
+    {
+      "topic": "dropping a profession",
+      "statement": "Unlearning is done with the red X beside the skill bar and a typed confirmation; it wipes that profession's skill and recipes, and relearning starts from 1. No guide read lists a gold fee (Warcraft Tavern, games.gg and foreverdb.net give none; the boost-site guide said to call it free was not re-found). Secondary professions cannot be unlearned. The real cost is the materials and training fees already spent.",
+      "basis": "forever-source",
+      "evidence": "https://www.warcrafttavern.com/forever/guides/professions/ ; https://games.gg/world-of-warcraft/guides/wow-forever-professions-guide-every-profession-and-whats-changed/ ; https://foreverdb.net/guide/professions",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://foreverdb.net/guide/professions",
+        "note": "foreverdb.net: 'dropping a profession loses all of its skill and recipes', no cost given; games.gg: 'Unlearning wipes that profession's progress'. That no fee exists is an absence of evidence, not a stated fact. Blizzard's Nov 6 hotfix (quest cancelled 'if you unlearn the Skinning skill') confirms unlearning exists in Forever."
+      }
+    },
+    {
+      "topic": "auction house: stackable materials",
+      "statement": "Commodity style. 'Commodities are priced per unit' and 'The buyer types how many they want, and the house fills the order from the cheapest units first, across all sellers.' Gear is one auction per item. Local check: the installed Forever client's C_AuctionHouse table (saved by the Forever Auction addon's probe) contains the retail commodity functions StartCommoditiesPurchase, ConfirmCommoditiesPurchase, GetCommoditySearchResultInfo, PostCommodity and GetItemCommodityStatus. A calculator can therefore price an exact quantity by walking the per-unit price tiers, cheapest first; no whole-stack rounding.",
+      "basis": "forever-source",
+      "evidence": "https://conquestcapped.com/guides/wow-forever/wow-forever-auction-house/ ; https://www.u4n.com/news/wow-forever-auction-house-guide-commodities-auctionator-and-why-undercutting-has-changed.html",
+      "confidence": "high",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://www.u4n.com/news/wow-forever-auction-house-guide-commodities-auctionator-and-why-undercutting-has-changed.html",
+        "note": "u4n: 'Stackable goods are purchased by quantity, with the system automatically selecting the cheapest available auctions'. The per-unit-pricing quote is from ConquestCapped only (updated 16 Nov 2026), which adds that at equal prices the newest listing sells first. The local client check (commodity functions present in C_AuctionHouse) is independent of both and was not re-run here."
+      }
+    },
+    {
+      "topic": "auction house: scope, cut, deposit",
+      "statement": "One house per region, ruleset and faction (Forever has no realms). Faction house keeps 5% of a sale, neutral 15% (ConquestCapped; Blizzard has not published the commission); the 5% matches the user's own measured sale (6506 copper kept of 130130, rate 0.04999, one mail, 2026-11-19, in ForeverAuctionDB.ahCut). Minimum deposit was 100 copper per listing at launch. Blizzard's Nov 10 hotfix to 1 copper was pulled on Nov 12 ('We've temporarily removed Auction House changes from yesterday's update') and tied to the Nov 17 maintenance (Nov 18 EU), after which it was to 'appear again in the hotfixes update'. As of the thread's Nov 20 section it has not reappeared, and Warcraft Tavern's Nov 17 hotfix article has no Auction House line, so there is no evidence it is live. Deposit and cut do not affect buying.",
+      "basis": "forever-source",
+      "evidence": "https://conquestcapped.com/guides/wow-forever/wow-forever-auction-house/ ; https://kami-labs.fr/en/wow-forever/hotel-des-ventes-wow-forever-depot-1-cuivre/ ; https://us.forums.blizzard.com/en/wow/t/2403040/1 ; https://www.warcrafttavern.com/forever/news/cozy-sleeping-bag-shendralas-wow-forever-hotfixes-for-november-17/",
+      "confidence": "medium",
+      "verify": {
+        "verdict": "supported",
+        "second_source": "https://www.warcrafttavern.com/forever/news/cozy-sleeping-bag-shendralas-wow-forever-hotfixes-for-november-17/",
+        "note": "Deposit history confirmed by Blizzard's thread, kami-labs and ConquestCapped; added that the change is still absent from the Nov 17-20 notes. Ignore archyde.com, which reports the 1 copper deposit as deployed on Nov 10 against Blizzard's own retraction. The 5% / 15% cut has one guide plus the user's measurement; kami-labs notes Blizzard has published no commission figure."
+      }
+    }
+  ],
+  "open_questions": [
+    "Is the yellow-to-grey fall-off really linear in Forever? No Forever page publishes measured skill-up rates; every Forever tool reuses the Classic estimate (grey - skill) / (grey - yellow). Only an in-game sample of yellow crafts would confirm it.",
+    "Working Overtime: is +4% per rank added to the chance or multiplied into it? Not stated by any source; SkillUp Forever leaves it off and Umbral Market assumes x1.2. An unanswered Nov 9 forum report says it showed no benefit for Fishing 75-150, so whether it works at all is untested.",
+    "Working Overtime: tier 1 with no prerequisite is now backed by warcraft.wiki.gg, but the cost of 1 Legacy point per rank is still read only from the foreverchanges planner. Check the in-game Legacy panel.",
+    "Bartering (tier 2) and Dedicated Study (tier 3, requires Bartering) tiers are from warcraft.wiki.gg; the point gates (5 and 10 points spent in the Professions tree) are inferred from icon positions on foreverchanges.pro, not stated by name.",
+    "Does Bartering lower profession trainer fees, or only vendor item prices?",
+    "The two hidden Professions-tree perks are unknown; one could affect crafting cost.",
+    "Does any Forever recipe give more than 1 skill point per skill-up? No source mentions it, and no page exposing the client's per-recipe skill-up count was readable (Wowhead Forever spell pages show reagents only). Check in game on an orange craft.",
+    "Apprentice character level for crafting professions: 5 (Warcraft Tavern, Icy Veins) or none (wow-professions.com, Method)?",
+    "Apprentice (10 copper) and Journeyman (500 copper) training fees come from one Forever tool and match Classic; RankedBoost says the gold each rank needs is not confirmed. Read the fee at a trainer in game to settle it.",
+    "Journeyman skill 50 / level 10 is repeated by many Forever guides, but foreverchanges.pro says the client does not hold Forever's own trainer requirements.",
+    "Does unlearning a primary profession cost gold in Forever? Only a boost-site guide says it is free.",
+    "Is the 1 copper minimum auction deposit live? It was due with the Nov 17 maintenance but has not reappeared in Blizzard's hotfix notes through Nov 20; list one item in game to see the deposit.",
+    "Does bonus profession skill from items (only gathering items are known) change recipe colour or skill-up chance in Forever?",
+    "Which crafted armor items had their vendor sell price cut on Nov 10? Blizzard gave no list; foreverchanges.pro reports lower crafted-armor vendor prices in build 1.60.1.70938.",
+    "Pages that returned 403 and were not read: icy-veins.com Forever pages, mobalytics.gg, overgear.com, destructoid.com, playnews.gg, wowforever.gameslantern.com, bootybaybroker.com. Wowhead's Forever guide pages returned only a header stub and its spell pages show reagents but no skill colours, skill-ups per craft or fees.",
+    "Dedicated Study: can its daily +1 push a profession past the point where crafting would be needed (for example 149 to 150), does it respect the current rank cap, and does a low secondary profession (Cooking, First Aid, Fishing) always take the point first? Essence count at 5x300 is 3 (wiki, RankedBoost) or 2 to 4 (Warcraft Tavern, senseos.gg).",
+    "Recipes whose grey threshold equals their yellow threshold (reported for some new Forever recipes in a search snippet of wowforever.gameslantern.com, page not readable): the linear formula divides by zero there; treat them as orange-only until checked.",
+    "New-recipe count differs by site: RankedBoost 884, foreverchanges.pro 933 of 2,194. Not needed for costing, but it shows the recipe datasets are not identical."
+  ],
+  "verified": "2026-11-21",
+  "verify_summary": {
+    "supported": 20,
+    "refuted": 2,
+    "unverifiable": 3,
+    "method": "Each finding re-checked against at least one Forever page other than the one cited, plus Blizzard's hotfix thread re-read through its Nov 20 section. WebFetch only; no in-game test."
+  }
+}

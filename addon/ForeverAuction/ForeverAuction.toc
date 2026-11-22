@@ -1,0 +1,17 @@
+## Interface: 16001
+## Title: Forever Auction
+## Notes: Scans the auction house for items below vendor price, items quests need, gear worth disenchanting, and GearQuest gear upgrades.
+## Author: Mocha
+## Version: 0.5.1
+## OptionalDeps: Questie, QuestieDB, GearQuestForever
+## SavedVariables: ForeverAuctionDB
+
+Core.lua
+Scanner.lua
+Buyer.lua
+UI.lua
+Modules\Vendor.lua
+Modules\Quest.lua
+Modules\Upgrades.lua
+Modules\Disenchant.lua
+Modules\DisenchantLog.lua

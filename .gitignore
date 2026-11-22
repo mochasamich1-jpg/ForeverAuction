@@ -1,0 +1,5 @@
+tools/node_modules/
+backup/
+dist/
+__pycache__/
+*.pyc

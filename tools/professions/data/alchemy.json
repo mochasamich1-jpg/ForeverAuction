@@ -1,0 +1,3764 @@
+{
+  "profession": "alchemy",
+  "updated": "2026-11-21",
+  "sources": [
+    "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+    "https://seemeta.com/en/wow-forever/professions/alchemy",
+    "https://allthings.how/wow-forever-alchemy-leveling/",
+    "https://foreverchanges.pro/professions/alchemy",
+    "https://wow.gg/professions/forever/alchemy",
+    "https://conquestcapped.com/guides/wow-forever/wow-forever-alchemy/",
+    "https://rankedboost.com/world-of-warcraft/forever/professions/alchemy-leveling/",
+    "https://www.wowhead.com/forever/profession-leveling-guides/alchemy",
+    "https://www.method.gg/wow-forever/alchemy-in-wow-forever-leveling-guide-and-trainers",
+    "https://www.wow-professions.com/forever/alchemy-leveling-guide",
+    "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-alchemy-leveling-guide-1-300/",
+    "https://expcarry.com/wow-forever-alchemy-guide",
+    "https://www.warcrafttavern.com/forever/guides/alchemy/",
+    "https://foreverchanges.pro/patch-notes",
+    "https://www.wowhead.com/forever/item=<id>&xml",
+    "https://nether.wowhead.com/forever/tooltip/item/250380",
+    "https://warcraft.wiki.gg/wiki/Elixir_of_Minor_Force",
+    "https://warcraft.wiki.gg/wiki/Minor_Arcane_Elixir",
+    "https://warcraft.wiki.gg/wiki/Cerulean_Dye",
+    "https://warcraft.wiki.gg/wiki/Sulfuric_Acid",
+    "https://warcraft.wiki.gg/wiki/Magenta_Dye",
+    "https://warcraft.wiki.gg/wiki/Mana_Well",
+    "https://warcraft.wiki.gg/wiki/Lesser_Discolored_Healing_Potion",
+    "https://warcraft.wiki.gg/wiki/Discolored_Healing_Potion_(Forever)",
+    "https://warcraft.wiki.gg/wiki/Minor_Discolored_Healing_Potion",
+    "https://warcraft.wiki.gg/wiki/Odd_Child",
+    "https://warcraft.wiki.gg/wiki/Classic_alchemy_recipes",
+    "https://foreverdb.net/profession/alchemy",
+    "https://foreverdb.net/item/<id>",
+    "https://umbralmarket.com/forever/professions/alchemy",
+    "https://grindnstrat.com/?p=9777",
+    "https://worldofwarcraft.blizzard.com/news/24315281",
+    "https://www.warcrafttavern.com/forever/news/class-economy-changes-wow-forever-hotfixes-for-november-10/",
+    "https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes",
+    "https://metabot.gg/en/wow-forever/professions/alchemy",
+    "https://skycoach.gg/blog/wow-forever/articles/forever-alchemy-guide",
+    "https://blazingboost.com/wow-forever-classic/wow-forever-alchemy-guide",
+    "https://wow.gg/guides/wow-forever-new-recipes-alchemy",
+    "https://www.warcrafttavern.com/forever/news/new-alchemy-recipes-for-world-of-warcraft-forever/",
+    "https://foreverdb.net/profession/alchemy?p=2",
+    "https://warcraft.wiki.gg/wiki/Elixir_of_Coalesced_Regret",
+    "https://warcraft.wiki.gg/wiki/Recipe:_Elixir_of_Coalesced_Regret",
+    "https://www.wowhead.com/forever/item=210708&xml",
+    "https://www.wowhead.com/forever/item=210709&xml",
+    "https://foreverdb.net/item/210708",
+    "https://foreverdb.net/item/210709",
+    "https://warcraft.wiki.gg/wiki/Draught_of_Tongues",
+    "https://nether.wowhead.com/forever/tooltip/spell/2336"
+  ],
+  "ranks": {
+    "apprentice": {
+      "charLevel": null,
+      "cost": 10
+    },
+    "journeyman": {
+      "skillRequired": 50,
+      "charLevel": 10,
+      "cost": 500
+    },
+    "expert": {
+      "skillRequired": 125,
+      "charLevel": 20,
+      "cost": 5000
+    }
+  },
+  "forever_notes": [
+    "Healing potions (Minor through Major) are no longer Alchemy recipes - they moved to First Aid, so every Classic alchemy route that starts with Minor/Lesser Healing Potion is invalid. Alchemy keeps a Discolored Healing Potion line (each uses a Murloc Eye). https://rankedboost.com/world-of-warcraft/forever/professions/alchemy-leveling/ ; https://www.warcrafttavern.com/forever/guides/alchemy/ ; https://conquestcapped.com/guides/wow-forever/wow-forever-alchemy/",
+    "Skill colours (learn/yellow/green/grey) come from the timesaver recipe catalog (data from wow.gg + Blizzard Game Data API) and match seemeta and allthings: green is the midpoint of yellow and grey (rounded down here; seemeta rounds up, a 1-point difference on the new 5-point recipes and Magenta Dye). https://timesaver.gg/tools/wow-forever/professions/alchemy ; https://seemeta.com/en/wow-forever/professions/alchemy ; https://allthings.how/wow-forever-alchemy-leveling/",
+    "No curve change on the staple old recipes: Elixir of Wisdom 90/120/140/160, Lesser Mana Potion 120/145/165/185 and Blackmouth Oil 80/80/90/100 are the same as in Classic (an earlier version of this note claimed Classic was 90/120/135/150 and 120/145/160/175; that was wrong). Umbral Market (client build 1.60.1.70959) says Alchemy's thresholds equal Classic's apart from three recipes: Minor Discolored Healing Potion (80/120 -> 55/95), Wildvine Potion and Major Discolored Healing Potion. https://umbralmarket.com/forever/professions/alchemy ; https://warcraft.wiki.gg/wiki/Classic_alchemy_recipes ; https://seemeta.com/en/wow-forever/professions/alchemy",
+    "Elixir of Minor Defense is the skill-1 starter (orange to 55). It takes 1 Silverleaf + 1 Peacebloom + 1 Empty Vial, and Minor Mana Potion takes Mageroyal + Peacebloom + Empty Vial (each uses a Peacebloom where Classic used a Silverleaf). https://rankedboost.com/world-of-warcraft/forever/professions/alchemy-leveling/ ; https://www.wowhead.com/forever/item=5997&xml",
+    "Two new starter elixirs: Elixir of Minor Force (1 Silverleaf + vial, vendors for 25c) and Minor Arcane Elixir (1 Peacebloom + vial, vendor value cut from 25c to 5c in the 10 Nov 2026 hotfix). Yellow at 10, grey at 15. Known from skill 1 per warcraft.wiki.gg (1/10/12/15), seemeta ('learned automatically with profession rank'), foreverdb.net (client 1.60.1.71037), Umbral Market, Wowhead's guide, Method and allthings; timesaver/wow.gg and conquestcapped's 17 Nov changelog say skill 10, which equals the yellow point (the same learn = yellow fallback those data sites show for every new trainer recipe). https://warcraft.wiki.gg/wiki/Elixir_of_Minor_Force ; https://warcraft.wiki.gg/wiki/Minor_Arcane_Elixir ; https://worldofwarcraft.blizzard.com/news/24315281 ; https://www.wowhead.com/forever/profession-leveling-guides/alchemy ; https://conquestcapped.com/guides/wow-forever/wow-forever-alchemy/",
+    "Fire Oil (and Shadow/Frost/Stonescale Oil, Goblin Rocket Fuel, Ghost Dye) makes 2 per craft instead of 1; Blackmouth Oil still makes 1. Elixir of Fire Power needs 2 Fire Oil, so one Fire Oil craft feeds one elixir. https://rankedboost.com/world-of-warcraft/forever/professions/alchemy-leveling/ ; https://www.wowhead.com/forever/item=6371&xml",
+    "About 70 new Alchemy recipes. The new stat elixir/potion families (Spirit, Mageblood, Cleric's, Intellect, Arcane, Mender's, Spellblasting, Frenzy) all have a 5-point orange window: learn L, yellow L+5, green L+7, grey L+10 - poor for leveling. Their recipes are mob drops (Minor tiers and some mid tiers) or cost 45 Merchant's Favor from Nina Surefire / Apothecary Durelle. https://timesaver.gg/tools/wow-forever/professions/alchemy ; https://foreverchanges.pro/professions/alchemy",
+    "New trainer recipes at or below 150: Mana Well camp object (20; 20/20/22/25), Cerulean Dye and Sulfuric Acid (learn 40, 40/50/70/90), Lesser Discolored Healing Potion (85/85/105/125), Magenta Dye (learn 120, 120/130/142/155), Discolored Healing Potion (135/135/155/175) - tuples from warcraft.wiki.gg. The Forever client does not hold trainer skill requirements, so timesaver, wow.gg and foreverdb.net show all of these as 'yellow from N' (learn = yellow). The Discolored Healing Potion line is taught only by Odd Child (Moonbrook barn, Westfall, after the level 10 quests My First Alchemy Set and My First Real Potion) or Apothecary Renferrel (Silverpine Forest, Horde), not by ordinary Alchemy trainers. https://warcraft.wiki.gg/wiki/Cerulean_Dye ; https://warcraft.wiki.gg/wiki/Magenta_Dye ; https://warcraft.wiki.gg/wiki/Odd_Child ; https://warcraft.wiki.gg/wiki/Lesser_Discolored_Healing_Potion ; https://timesaver.gg/tools/wow-forever/professions/alchemy",
+    "Renames (item ids unchanged; the local Questie item database still has the Classic names): Elixir of Lion's Strength -> Elixir of Minor Strength (now learned at 40, not at skill 1), Weak/Strong Troll's Blood Potion -> Minor/Lesser Troll's Blood Elixir, Elixir of Defense -> Elixir of Lesser Defense, Elixir of Firepower -> Elixir of Fire Power, Elixir of Water Breathing -> Draught of Water Breathing, Elixir of Poison Resistance -> Potion of Poison Cleansing, Discolored Healing Potion (4596) -> Minor Discolored Healing Potion. https://rankedboost.com/world-of-warcraft/forever/professions/alchemy-leveling/ ; https://timesaver.gg/tools/wow-forever/professions/alchemy",
+    "Rank training: Apprentice 10 copper (timesaver; Umbral Market uses the Classic fee), Journeyman at skill 50 / level 10 for 5 silver, Expert at skill 125 / level 20 for 50 silver (train Expert before 150 to keep going). The skill/level rules are repeated by wow-professions, Method, conquestcapped and expcarry; the fees equal Classic's and RankedBoost calls them unconfirmed. https://conquestcapped.com/guides/wow-forever/wow-forever-alchemy/ ; https://timesaver.gg/tools/wow-forever/professions/alchemy ; https://www.wow-professions.com/forever/alchemy-leveling-guide",
+    "Vials are vendor items sold in stacks of five: Empty Vial 20c per 5 (4c each), Leaded Vial 2s per 5 (40c each). Leaded Vials are already needed below 150 by Lesser Troll's Blood Elixir, Magenta Dye, Elixir of Lesser Defense, Discolored Healing Potion and Elixir of Fire Power. https://www.warcrafttavern.com/forever/guides/alchemy/ ; https://www.wowhead.com/forever/item=3371&xml ; https://www.wowhead.com/forever/item=3372&xml Audit: foreverdb.net shows the same 20c / 2s vendor price, and this account's auction scan of 21 Nov has thousands of vials at 8c (Empty) and 41-42c (Leaded), which fits 4c / 40c per vial and rules out 20c / 2s per vial. https://foreverdb.net/item/3371 ; https://foreverdb.net/item/3372",
+    "Vendor-bought Minor Mana / Lesser Mana / Swiftness / Free Action potions are separate bind-on-pickup items and cannot stand in for crafted ones. https://allthings.how/wow-forever-alchemy-leveling/",
+    "Vendor sell values that lower net cost (Wowhead Forever item data): Elixir of Wisdom 1s, Elixir of Minor Force 25c, Sulfuric Acid 1s25c, Cerulean Dye 75c, Magenta Dye 2s50c, Fire Oil 12c each; Mender's and Frenzy potions only 1c. https://www.wowhead.com/forever/item=3383&xml ; https://www.wowhead.com/forever/item=247755&xml",
+    "Legacy perk 'Working Overtime' raises skill-up chance by 20%; reaching 150 in a crafting profession pays one Legacy point per account. https://conquestcapped.com/guides/wow-forever/wow-forever-alchemy/ ; https://foreverchanges.pro/professions",
+    "Data builds: RankedBoost cites build 1.60.1.70959 (updated 18 Nov 2026); foreverchanges cites client 1.60.1.71037 and notes that trainer skill/level requirements are not in the client, so trainer learn skills on data sites are Classic's or site-collected. https://foreverchanges.pro/professions/alchemy ; https://rankedboost.com/world-of-warcraft/forever/professions/alchemy-leveling/",
+    "Completeness check (22 Nov 2026): six recipe lists were diffed by name against this file for learn skill <= 150 - timesaver (58 recipes), wow.gg's new-recipes page (58), warcraft.wiki.gg's Forever recipe list (59), foreverdb.net pages 1-2 (60), metabot (60) and grindnstrat's rank tables. They agree on the same 58; the only extra names are Elixir of Coalesced Regret (a Season of Discovery quest elixir, vendor recipe, now in the file) and Draught of Tongues (no product item, in the file but flagged removed). Every ordinary-trainer recipe at or below 150 on any of them is in the file. https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes ; https://wow.gg/guides/wow-forever-new-recipes-alchemy ; https://metabot.gg/en/wow-forever/professions/alchemy ; https://foreverdb.net/profession/alchemy?p=2",
+    "Elixir of Detect Lesser Invisibility (Classic: a drop recipe learned at 140) is not a sub-150 recipe in Forever: it is now Draught of Detect Lesser Invisibility at 195/215/235/255 on seemeta and is missing from every list of recipes up to 160 (timesaver, wow.gg, warcraft.wiki.gg). The other new recipes announced before launch (the Smog, Dragonfire and Venomous Blood potions, Elixir of the Owl/Whale/Phalanx/Sages/Grizzly/Cunning/Ferocity, Greater and Major tiers) are absent from those same lists, so none is learnable at or below 150. https://seemeta.com/en/wow-forever/professions/alchemy ; https://www.warcrafttavern.com/forever/news/new-alchemy-recipes-for-world-of-warcraft-forever/"
+  ],
+  "recipes": [
+    {
+      "name": "Elixir of Minor Force",
+      "spellId": 1245250,
+      "creates": {
+        "itemId": 247755,
+        "name": "Elixir of Minor Force",
+        "qty": 1
+      },
+      "learnSkill": 1,
+      "source": "starting",
+      "sourceDetail": "Learned automatically with Apprentice Alchemy per Wowhead guide ('Known'), seemeta (orange 1, 'Learned with profession rank') and allthings ('Known when learned'). DISPUTED: timesaver/wow.gg and conquestcapped (17 Nov) say it needs skill 10 and is trainer-taught - see open_questions.",
+      "trainCost": 0,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 1,
+        "yellow": 10,
+        "green": 12,
+        "grey": 15
+      },
+      "reagents": [
+        {
+          "itemId": 765,
+          "name": "Silverleaf",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=247755&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://warcraft.wiki.gg/wiki/Elixir_of_Minor_Force",
+        "note": "warcraft.wiki.gg lists 'Skill: 1 10 12 15' with 1 Silverleaf + 1 Empty Vial; seemeta ('learned automatically with profession rank', 1/10/13/15), foreverdb.net (skill 1, client 1.60.1.71037) and Umbral Market ('you know this recipe from the start') agree. Vendor sell value 25c matches foreverdb.net/item/247755 (client build 1.60.1.71037). Still disputed: timesaver/wow.gg and conquestcapped's 17 Nov changelog say it needs skill 10. That 10 equals the yellow point, the same learn = yellow fallback those sites show for every new trainer recipe, so skill 1 is kept. If it is missing from the spellbook at skill 1, make Elixir of Minor Defense for the first 9 points."
+      }
+    },
+    {
+      "name": "Minor Arcane Elixir",
+      "spellId": 1245246,
+      "creates": {
+        "itemId": 247754,
+        "name": "Minor Arcane Elixir",
+        "qty": 1
+      },
+      "learnSkill": 1,
+      "source": "starting",
+      "sourceDetail": "Learned automatically with Apprentice Alchemy per Method ('Automatic with Alchemy'), seemeta (orange 1) and allthings. DISPUTED: timesaver/wow.gg list learn skill 10, 'Trainer, fee not listed' - see open_questions.",
+      "trainCost": 0,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 1,
+        "yellow": 10,
+        "green": 12,
+        "grey": 15
+      },
+      "reagents": [
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 5,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=247754&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://warcraft.wiki.gg/wiki/Minor_Arcane_Elixir",
+        "note": "warcraft.wiki.gg lists 1/10/12/15 with 1 Peacebloom + 1 Empty Vial; seemeta and foreverdb.net (skill 1) agree; Method (15 Nov) says it unlocks automatically with Alchemy. Vendor sell value 5c: Blizzard hotfix of 10 Nov 2026 ('Minor Arcane Elixir sell value reduced to 5 copper (was 25 copper)') and foreverdb.net/item/247754. Same skill-1-or-10 dispute as Elixir of Minor Force (timesaver/wow.gg say 10)."
+      }
+    },
+    {
+      "name": "Elixir of Minor Defense",
+      "spellId": 7183,
+      "creates": {
+        "itemId": 5997,
+        "name": "Elixir of Minor Defense",
+        "qty": 1
+      },
+      "learnSkill": 1,
+      "source": "starting",
+      "sourceDetail": "Known as soon as Apprentice Alchemy is learned (Wowhead guide 'Known', Method 'Automatic with Alchemy', seemeta 'Learned with profession rank'); timesaver/foreverchanges label it 'Trainer' with no fee.",
+      "trainCost": 0,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 1,
+        "yellow": 55,
+        "green": 75,
+        "grey": 95
+      },
+      "reagents": [
+        {
+          "itemId": 765,
+          "name": "Silverleaf",
+          "qty": 1
+        },
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 5,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=5997&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "seemeta: learned with the profession, 1/55/75/95, 1 Silverleaf + 1 Peacebloom + 1 Empty Vial; the same recipe and per-craft amounts are used by wow-professions, Wowhead, conquestcapped and foreverdb.net ('changed' from Classic's 2 Silverleaf). Thresholds equal Classic's. Vendor sell value 5c matches foreverdb.net/item/5997 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Minor Spirit",
+      "spellId": 1250793,
+      "creates": {
+        "itemId": 250344,
+        "name": "Elixir of Minor Spirit",
+        "qty": 1
+      },
+      "learnSkill": 15,
+      "source": "drop",
+      "sourceDetail": "Recipe: Elixir of Minor Spirit. Drops from Gnarlpine Gardener (Teldrassil) ~0.1%, Kul Tiras Sailor (Durotar) ~0.02%.",
+      "trainCost": null,
+      "recipeItemId": 250380,
+      "colors": {
+        "orange": 15,
+        "yellow": 20,
+        "green": 22,
+        "grey": 25
+      },
+      "reagents": [
+        {
+          "itemId": 2449,
+          "name": "Earthroot",
+          "qty": 2
+        },
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250344&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 15 matches seemeta's recipe-item skill. Vendor sell value 25c matches foreverdb.net/item/250344 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Minor Troll's Blood Elixir",
+      "spellId": 3170,
+      "creates": {
+        "itemId": 3382,
+        "name": "Minor Troll's Blood Elixir",
+        "qty": 1
+      },
+      "learnSkill": 15,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer. Classic name: Weak Troll's Blood Potion.",
+      "trainCost": 50,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 15,
+        "yellow": 60,
+        "green": 80,
+        "grey": 100
+      },
+      "reagents": [
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 2449,
+          "name": "Earthroot",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 10,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=3382&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 15 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 10c matches foreverdb.net/item/3382 (client build 1.60.1.71037). Trainer fee 50c equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Mana Well",
+      "spellId": 1230564,
+      "creates": {
+        "itemId": 279956,
+        "name": "Mana Well",
+        "qty": 1
+      },
+      "learnSkill": 20,
+      "source": "trainer",
+      "sourceDetail": "Alchemy trainer (warcraft.wiki.gg: 'taught by trainers', Alchemy 20). Camp object item (placing it needs a campfire; camp features share a 1 hour cooldown). Colours: warcraft.wiki.gg 20/20/22/25, timesaver 20/20/22/25, grindnstrat 20/25; seemeta alone shows 20/20/20 (never gives skill).",
+      "trainCost": 100,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 20,
+        "yellow": 20,
+        "green": 22,
+        "grey": 25
+      },
+      "reagents": [
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=279956&xml",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://warcraft.wiki.gg/wiki/Mana_Well",
+        "note": "colors green 20 -> 22 and grey 20 -> 25: three sources (warcraft.wiki.gg 20/20/22/25, grindnstrat 20/25, timesaver) say it gives skill-ups from 20 to 24; only seemeta shows it grey at once. Reagents (1 Peacebloom, 1 Empty Vial) agree on all four. Trainer fee 1s is timesaver only. No vendor sell value on foreverdb.net/item/279956."
+      }
+    },
+    {
+      "name": "Minor Mageblood Elixir",
+      "spellId": 1250788,
+      "creates": {
+        "itemId": 250339,
+        "name": "Minor Mageblood Elixir",
+        "qty": 1
+      },
+      "learnSkill": 25,
+      "source": "drop",
+      "sourceDetail": "Recipe: Minor Mageblood Elixir. Drops from Young Wendigo (Dun Morogh), Venture Co. Hireling (Mulgore).",
+      "trainCost": null,
+      "recipeItemId": 250375,
+      "colors": {
+        "orange": 25,
+        "yellow": 30,
+        "green": 32,
+        "grey": 35
+      },
+      "reagents": [
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250339&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 25 matches seemeta's recipe-item skill. Vendor sell value 25c matches foreverdb.net/item/250339 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Minor Mana Potion",
+      "spellId": 2331,
+      "creates": {
+        "itemId": 2455,
+        "name": "Minor Mana Potion",
+        "qty": 1
+      },
+      "learnSkill": 25,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer.",
+      "trainCost": 100,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 25,
+        "yellow": 65,
+        "green": 85,
+        "grey": 105
+      },
+      "reagents": [
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 1
+        },
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 10,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=2455&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 25 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 10c matches foreverdb.net/item/2455 (client build 1.60.1.71037). Trainer fee 1s equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Minor Mender's Potion",
+      "spellId": 1251741,
+      "creates": {
+        "itemId": 250944,
+        "name": "Minor Mender's Potion",
+        "qty": 1
+      },
+      "learnSkill": 30,
+      "source": "drop",
+      "sourceDetail": "Recipe: Minor Mender's Potion. Drops from Gnarlpine Mystic (Teldrassil), Tirisfal Farmer (Tirisfal Glades).",
+      "trainCost": null,
+      "recipeItemId": 250988,
+      "colors": {
+        "orange": 30,
+        "yellow": 35,
+        "green": 37,
+        "grey": 40
+      },
+      "reagents": [
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 2
+        },
+        {
+          "itemId": 2453,
+          "name": "Bruiseweed",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 1,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250944&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 30 matches seemeta's recipe-item skill. Vendor sell value 1c matches foreverdb.net/item/250944 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Minor Spellblasting Potion",
+      "spellId": 1251729,
+      "creates": {
+        "itemId": 250932,
+        "name": "Minor Spellblasting Potion",
+        "qty": 1
+      },
+      "learnSkill": 35,
+      "source": "drop",
+      "sourceDetail": "Recipe: Minor Spellblasting Potion. Drops from Kobold Geomancer (Elwynn Forest), Dustwind Harpy (Durotar).",
+      "trainCost": null,
+      "recipeItemId": 250976,
+      "colors": {
+        "orange": 35,
+        "yellow": 40,
+        "green": 42,
+        "grey": 45
+      },
+      "reagents": [
+        {
+          "itemId": 765,
+          "name": "Silverleaf",
+          "qty": 1
+        },
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 1,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250932&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 35 matches seemeta's recipe-item skill. Vendor sell value 1c matches foreverdb.net/item/250932 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Minor Frenzy Potion",
+      "spellId": 1251735,
+      "creates": {
+        "itemId": 250938,
+        "name": "Minor Frenzy Potion",
+        "qty": 1
+      },
+      "learnSkill": 40,
+      "source": "drop",
+      "sourceDetail": "Recipe: Minor Frenzy Potion. Drops from Windfury Wind Witch (Mulgore) ~0.07%, Bloodfeather Harpy (Teldrassil) ~0.03%, Hatescreech and Windmistress Gaedress (Teldrassil).",
+      "trainCost": null,
+      "recipeItemId": 250982,
+      "colors": {
+        "orange": 40,
+        "yellow": 45,
+        "green": 47,
+        "grey": 50
+      },
+      "reagents": [
+        {
+          "itemId": 2449,
+          "name": "Earthroot",
+          "qty": 1
+        },
+        {
+          "itemId": 765,
+          "name": "Silverleaf",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 1,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250938&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 40 matches seemeta's recipe-item skill. Vendor sell value 1c matches foreverdb.net/item/250938 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Minor Strength",
+      "spellId": 2329,
+      "creates": {
+        "itemId": 2454,
+        "name": "Elixir of Minor Strength",
+        "qty": 1
+      },
+      "learnSkill": 40,
+      "source": "trainer",
+      "sourceDetail": "Trainer per wow.gg, allthings and seemeta; learn skill 40 per wow.gg/timesaver (timesaver: 'source not listed yet'). Trainer fee not found. Classic name: Elixir of Lion's Strength (a skill-1 recipe in Classic).",
+      "trainCost": null,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 40,
+        "yellow": 55,
+        "green": 75,
+        "grey": 95
+      },
+      "reagents": [
+        {
+          "itemId": 2449,
+          "name": "Earthroot",
+          "qty": 1
+        },
+        {
+          "itemId": 765,
+          "name": "Silverleaf",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 20,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=2454&xml",
+      "audit": {
+        "status": "unconfirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents and yellow 55 / green 75 / grey 95 are confirmed (seemeta, warcraft.wiki.gg, grindnstrat). Vendor sell value 20c matches foreverdb.net/item/2454 (client build 1.60.1.71037). NOT confirmed: learnSkill 40. It comes from wow.gg (timesaver copies it); seemeta, foreverdb.net ('Yellow from 55') and the wiki give no learn skill, and Umbral Market assumes Classic's skill 1. Classic taught it at skill 1. 40 is the cautious value (the recipe can only be available earlier, not later). Trainer fee unknown. Completeness pass 2026-11-22: two Forever pages now state learn skill 15 from a trainer - warcraft.wiki.gg's Forever recipe list ('Elixir of Minor Strength | 15 | Elixir | Old | Trainer', https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes) and Umbral Market, whose route crafts it from 15 to 73 (https://umbralmarket.com/forever/professions/alchemy; it no longer assumes skill 1). The 40 of wow.gg/timesaver equals yellow minus 15, the same estimate formula metabot marks as 'estimated' (https://metabot.gg/en/wow-forever/professions/alchemy), so 40 may be an estimate rather than data. Kept at 40 (cautious: a plan built on 40 still works if the real value is 15, not the other way round); ask a trainer at 15."
+      }
+    },
+    {
+      "name": "Minor Rejuvenation Potion",
+      "spellId": 2332,
+      "creates": {
+        "itemId": 2456,
+        "name": "Minor Rejuvenation Potion",
+        "qty": 1
+      },
+      "learnSkill": 40,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer.",
+      "trainCost": 150,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 40,
+        "yellow": 70,
+        "green": 90,
+        "grey": 110
+      },
+      "reagents": [
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 2
+        },
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 15,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=2456&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 40 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 15c matches foreverdb.net/item/2456 (client build 1.60.1.71037). Trainer fee 1s50c equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Minor Cleric's Elixir",
+      "spellId": 1250779,
+      "creates": {
+        "itemId": 250330,
+        "name": "Minor Cleric's Elixir",
+        "qty": 1
+      },
+      "learnSkill": 45,
+      "source": "drop",
+      "sourceDetail": "Recipe: Minor Cleric's Elixir. Drops from Vile Fin Attacker (Tirisfal Glades) ~0.62%, Murloc Forager (Elwynn Forest) ~0.03%, Vile Fin Muckdweller, Elder Finseer.",
+      "trainCost": null,
+      "recipeItemId": 250366,
+      "colors": {
+        "orange": 45,
+        "yellow": 50,
+        "green": 52,
+        "grey": 55
+      },
+      "reagents": [
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 2
+        },
+        {
+          "itemId": 2453,
+          "name": "Bruiseweed",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250330&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 45 matches seemeta's recipe-item skill. Vendor sell value 25c matches foreverdb.net/item/250330 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Cerulean Dye",
+      "spellId": 1249630,
+      "creates": {
+        "itemId": 249409,
+        "name": "Cerulean Dye",
+        "qty": 1
+      },
+      "learnSkill": 40,
+      "source": "trainer",
+      "sourceDetail": "Alchemy trainer. Reagent for other professions' new recipes. Learn skill 40 per warcraft.wiki.gg (40/50/70/90) and expcarry's beta guide; timesaver/wow.gg/foreverdb only show 'yellow from 50' because the client holds no trainer skill requirement.",
+      "trainCost": 150,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 40,
+        "yellow": 50,
+        "green": 70,
+        "grey": 90
+      },
+      "reagents": [
+        {
+          "itemId": 249399,
+          "name": "Frilled Lichen",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=249409&xml",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://warcraft.wiki.gg/wiki/Cerulean_Dye",
+        "note": "learnSkill and colors.orange 50 -> 40: warcraft.wiki.gg lists 40/50/70/90 and expcarry's beta guide says 40; the 50 in timesaver/wow.gg is their learn = yellow fallback (foreverdb.net shows 'Yellow from 50', i.e. no learn skill in the client). Yellow 50 / grey 90 and reagents match seemeta, the wiki and grindnstrat. Vendor sell value 75c matches foreverdb.net/item/249409 (client build 1.60.1.71037). Trainer fee 1s50c is timesaver only. Completeness pass 2026-11-22: skycoach (8 Nov 2026) also says learnable at 40 Alchemy (https://skycoach.gg/blog/wow-forever/articles/forever-alchemy-guide)."
+      }
+    },
+    {
+      "name": "Sulfuric Acid",
+      "spellId": 1249633,
+      "creates": {
+        "itemId": 249410,
+        "name": "Sulfuric Acid",
+        "qty": 1
+      },
+      "learnSkill": 40,
+      "source": "trainer",
+      "sourceDetail": "Alchemy trainer. Reagent for other professions' new recipes. Learn skill 40 per warcraft.wiki.gg (40/50/70/90) and expcarry's beta guide; timesaver/wow.gg/foreverdb only show 'yellow from 50' because the client holds no trainer skill requirement.",
+      "trainCost": 150,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 40,
+        "yellow": 50,
+        "green": 70,
+        "grey": 90
+      },
+      "reagents": [
+        {
+          "itemId": 249391,
+          "name": "Pyrite",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 125,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=249410&xml",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://warcraft.wiki.gg/wiki/Sulfuric_Acid",
+        "note": "learnSkill and colors.orange 50 -> 40: warcraft.wiki.gg lists 40/50/70/90 and expcarry's beta guide says 40; the 50 in timesaver/wow.gg is their learn = yellow fallback (foreverdb.net shows 'Yellow from 50', i.e. no learn skill in the client). Yellow 50 / grey 90 and reagents match seemeta, the wiki and grindnstrat. Vendor sell value 1s25c matches foreverdb.net/item/249410 (client build 1.60.1.71037). Trainer fee 1s50c is timesaver only. Completeness pass 2026-11-22: skycoach (8 Nov 2026) also says learnable at 40 Alchemy (https://skycoach.gg/blog/wow-forever/articles/forever-alchemy-guide)."
+      }
+    },
+    {
+      "name": "Minor Discolored Healing Potion",
+      "spellId": 4508,
+      "creates": {
+        "itemId": 4596,
+        "name": "Minor Discolored Healing Potion",
+        "qty": 1
+      },
+      "learnSkill": 50,
+      "source": "quest",
+      "sourceDetail": "Recipe: Minor Discolored Healing Potion (binds on pickup). Alliance: reward of the level 10 quest My First Real Potion (Odd Child, Moonbrook barn, Westfall; bring 3 Murloc Eyes). Horde: reward of Wild Hearts / Wild Eyes (Apothecary Renferrel, Silverpine Forest, level 11). If missed it can be relearned from Odd Child or Apothecary Renferrel. Classic name: Discolored Healing Potion (reagents changed).",
+      "trainCost": null,
+      "recipeItemId": 4597,
+      "colors": {
+        "orange": 50,
+        "yellow": 55,
+        "green": 75,
+        "grey": 95
+      },
+      "reagents": [
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        },
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 730,
+          "name": "Murloc Eye",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=4596&xml",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://warcraft.wiki.gg/wiki/Minor_Discolored_Healing_Potion",
+        "note": "sourceDetail corrected: the Alliance source exists (quest My First Real Potion, Westfall), and the recipe can be retrained at Odd Child / Apothecary Renferrel. Numbers confirmed: warcraft.wiki.gg 50/55/75/95 with 1 Empty Vial, 1 Peacebloom, 1 Murloc Eye; seemeta the same; Umbral Market lists it as one of three Alchemy recipes whose thresholds differ from Classic (80/120 -> 55/95). Vendor sell value 25c matches foreverdb.net/item/4596 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Minor Agility",
+      "spellId": 3230,
+      "creates": {
+        "itemId": 2457,
+        "name": "Elixir of Minor Agility",
+        "qty": 1
+      },
+      "learnSkill": 50,
+      "source": "drop",
+      "sourceDetail": "Recipe: Elixir of Minor Agility. World drop, mobs level 5-25.",
+      "trainCost": null,
+      "recipeItemId": 2553,
+      "colors": {
+        "orange": 50,
+        "yellow": 80,
+        "green": 100,
+        "grey": 120
+      },
+      "reagents": [
+        {
+          "itemId": 2452,
+          "name": "Swiftthistle",
+          "qty": 1
+        },
+        {
+          "itemId": 765,
+          "name": "Silverleaf",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 15,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=2457&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 50 matches seemeta's recipe-item skill. Vendor sell value 15c matches foreverdb.net/item/2457 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Minor Fortitude",
+      "spellId": 2334,
+      "creates": {
+        "itemId": 2458,
+        "name": "Elixir of Minor Fortitude",
+        "qty": 1
+      },
+      "learnSkill": 50,
+      "source": "trainer",
+      "sourceDetail": "Trainer per Wowhead guide, Method ('any Journeyman trainer'), wow.gg and seemeta. DISPUTED: timesaver and allthings list it as taught by an item named 'Deprecated Recipe: Elixir of Fortitude', source not listed. Trainer fee not found.",
+      "trainCost": null,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 50,
+        "yellow": 80,
+        "green": 100,
+        "grey": 120
+      },
+      "reagents": [
+        {
+          "itemId": 2449,
+          "name": "Earthroot",
+          "qty": 2
+        },
+        {
+          "itemId": 2447,
+          "name": "Peacebloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 15,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=2458&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "seemeta 50/80/100/120 with 2 Earthroot + 1 Peacebloom + 1 Empty Vial, 'trainer (no recipe item)'; Method: 'any Journeyman Alchemy trainer' at 50; Wowhead's guide: trainer; conquestcapped: turns yellow at 80. Same numbers as Classic. Vendor sell value 15c matches foreverdb.net/item/2458 (client build 1.60.1.71037). timesaver's 'Deprecated Recipe' label is a data artefact. Trainer fee not found anywhere (trainCost stays null; the plan counts it as 0 and says so). Completeness pass 2026-11-22: warcraft.wiki.gg's Forever recipe list also has it as a trainer recipe at 50 ('Old | Trainer', https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes), and two more guides (skycoach, blazingboost) craft it 65-90. metabot labels it 'Recipe' like timesaver/allthings, but the local client item database has no recipe item for it (no 'Recipe: Elixir of Minor Fortitude', no 'Deprecated Recipe' item), so there is nothing to buy or loot - trainer stands."
+      }
+    },
+    {
+      "name": "Rage Potion",
+      "spellId": 6617,
+      "creates": {
+        "itemId": 5631,
+        "name": "Rage Potion",
+        "qty": 1
+      },
+      "learnSkill": 60,
+      "source": "vendor",
+      "sourceDetail": "Recipe: Rage Potion, limited stock. Xandar Goodbeard (Loch Modan, Alliance), Hagrus (Orgrimmar, Horde), Ranik (Ratchet, The Barrens), Defias Profiteer (Westfall).",
+      "trainCost": 100,
+      "recipeItemId": 5640,
+      "colors": {
+        "orange": 60,
+        "yellow": 90,
+        "green": 110,
+        "grey": 130
+      },
+      "reagents": [
+        {
+          "itemId": 5635,
+          "name": "Sharp Claw",
+          "qty": 1
+        },
+        {
+          "itemId": 2450,
+          "name": "Briarthorn",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 30,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=5631&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 60 matches seemeta and the recipe item on foreverdb.net. Vendor sell value 30c matches foreverdb.net/item/5631 (client build 1.60.1.71037). Recipe price 1s confirmed by foreverdb.net/item/5640 (same vendors); thresholds equal Classic's. Limited stock is not stated by any Forever page (Classic behaviour)."
+      }
+    },
+    {
+      "name": "Swiftness Potion",
+      "spellId": 2335,
+      "creates": {
+        "itemId": 2459,
+        "name": "Swiftness Potion",
+        "qty": 1
+      },
+      "learnSkill": 60,
+      "source": "drop",
+      "sourceDetail": "Recipe: Swiftness Potion. World drop, mobs level 5-25 (used by the RankedBoost route 86-100).",
+      "trainCost": null,
+      "recipeItemId": 2555,
+      "colors": {
+        "orange": 60,
+        "yellow": 90,
+        "green": 110,
+        "grey": 130
+      },
+      "reagents": [
+        {
+          "itemId": 2452,
+          "name": "Swiftthistle",
+          "qty": 1
+        },
+        {
+          "itemId": 2450,
+          "name": "Briarthorn",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=2459&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 60 matches seemeta's recipe-item skill. Vendor sell value 25c matches foreverdb.net/item/2459 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Lesser Spirit",
+      "spellId": 1250794,
+      "creates": {
+        "itemId": 250345,
+        "name": "Elixir of Lesser Spirit",
+        "qty": 1
+      },
+      "learnSkill": 65,
+      "source": "vendor",
+      "sourceDetail": "Recipe item sold for 45 Merchant's Favor (not gold) by Nina Surefire (Azeroth Commerce Authority camp, Redridge Mountains, Alliance) or Apothecary Durelle (Durotar Supply and Logistics camp, The Barrens, Horde). Favor is earned from Craftsman's Writs. Recipe binds on pickup. Wowhead also lists a 16s25c buy price on this recipe item; whether gold is charged on top of Favor is unverified.",
+      "trainCost": null,
+      "recipeItemId": 250381,
+      "colors": {
+        "orange": 65,
+        "yellow": 70,
+        "green": 72,
+        "grey": 75
+      },
+      "reagents": [
+        {
+          "itemId": 3355,
+          "name": "Wild Steelbloom",
+          "qty": 2
+        },
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 50,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250345&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 65 matches seemeta and foreverdb.net/item/250381, which lists the recipe at 45 Merchant's Favor from Nina Surefire / Apothecary Durelle with no gold price (bind on pickup). Vendor sell value 50c matches foreverdb.net/item/250345 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Lesser Mageblood Elixir",
+      "spellId": 1250789,
+      "creates": {
+        "itemId": 250340,
+        "name": "Lesser Mageblood Elixir",
+        "qty": 1
+      },
+      "learnSkill": 75,
+      "source": "vendor",
+      "sourceDetail": "Recipe item sold for 45 Merchant's Favor (not gold) by Nina Surefire (Azeroth Commerce Authority camp, Redridge Mountains, Alliance) or Apothecary Durelle (Durotar Supply and Logistics camp, The Barrens, Horde). Favor is earned from Craftsman's Writs.",
+      "trainCost": null,
+      "recipeItemId": 250376,
+      "colors": {
+        "orange": 75,
+        "yellow": 80,
+        "green": 82,
+        "grey": 85
+      },
+      "reagents": [
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 3
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 50,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250340&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 75 matches seemeta's recipe-item skill. Recipe costs 45 Merchant's Favor (foreverchanges; foreverdb.net shows the same for the sister recipe Elixir of Lesser Spirit), not gold. Vendor sell value 50c matches foreverdb.net/item/250340 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Blackmouth Oil",
+      "spellId": 7836,
+      "creates": {
+        "itemId": 6370,
+        "name": "Blackmouth Oil",
+        "qty": 1
+      },
+      "learnSkill": 80,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer. Intermediate for Draught of Water Breathing (2), Swim Speed Potion (1), Free Action Potion (2). Makes 1 per craft.",
+      "trainCost": 250,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 80,
+        "yellow": 80,
+        "green": 90,
+        "grey": 100
+      },
+      "reagents": [
+        {
+          "itemId": 6358,
+          "name": "Oily Blackmouth",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 10,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=6370&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 80 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 10c matches foreverdb.net/item/6370 (client build 1.60.1.71037). Trainer fee 2s50c equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Lesser Mender's Potion",
+      "spellId": 1251742,
+      "creates": {
+        "itemId": 250945,
+        "name": "Lesser Mender's Potion",
+        "qty": 1
+      },
+      "learnSkill": 80,
+      "source": "drop",
+      "sourceDetail": "Recipe: Lesser Mender's Potion. Drops from Theramore Preserver (The Barrens) ~0.02%, Stormscale Siren (Darkshore) ~0.01%.",
+      "trainCost": null,
+      "recipeItemId": 250989,
+      "colors": {
+        "orange": 80,
+        "yellow": 85,
+        "green": 87,
+        "grey": 90
+      },
+      "reagents": [
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 2
+        },
+        {
+          "itemId": 3357,
+          "name": "Liferoot",
+          "qty": 2
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 1,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250945&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 80 matches seemeta's recipe-item skill. Vendor sell value 1c matches foreverdb.net/item/250945 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Lesser Discolored Healing Potion",
+      "spellId": 1244645,
+      "creates": {
+        "itemId": 247239,
+        "name": "Lesser Discolored Healing Potion",
+        "qty": 1
+      },
+      "learnSkill": 85,
+      "source": "trainer",
+      "sourceDetail": "Taught only by the Discolored-potion NPCs, not by ordinary Alchemy trainers: Odd Child (barn in Moonbrook, Westfall; needs the level 10 quests My First Alchemy Set and My First Real Potion) or Apothecary Renferrel (Silverpine Forest, Horde; quest Wild Eyes). Learn skill 85 per warcraft.wiki.gg (85/85/105/125 and the Odd Child page), timesaver, wow.gg; expcarry's beta guide said 55, kingboost 70.",
+      "trainCost": 100,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 85,
+        "yellow": 85,
+        "green": 105,
+        "grey": 125
+      },
+      "reagents": [
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        },
+        {
+          "itemId": 2450,
+          "name": "Briarthorn",
+          "qty": 1
+        },
+        {
+          "itemId": 730,
+          "name": "Murloc Eye",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=247239&xml",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://warcraft.wiki.gg/wiki/Lesser_Discolored_Healing_Potion",
+        "note": "sourceDetail corrected: not 'any Alchemy trainer' but Odd Child (Westfall) / Apothecary Renferrel (Silverpine Forest), behind a short quest chain. Numbers confirmed: warcraft.wiki.gg 85/85/105/125 with 1 Empty Vial, 1 Briarthorn, 1 Murloc Eye; seemeta 85/105/125. Vendor sell value 25c matches foreverdb.net/item/247239 (client build 1.60.1.71037). Trainer fee 1s is timesaver only. Completeness pass 2026-11-22: warcraft.wiki.gg's Forever recipe list repeats the learn skill and 'Special trainer' (https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes); metabot's lower learn skills (70 and 120, the same 70 kingboost had) are marked estimated and equal yellow minus 15, so they are not evidence."
+      }
+    },
+    {
+      "name": "Lesser Spellblasting Potion",
+      "spellId": 1251730,
+      "creates": {
+        "itemId": 250933,
+        "name": "Lesser Spellblasting Potion",
+        "qty": 1
+      },
+      "learnSkill": 85,
+      "source": "drop",
+      "sourceDetail": "Recipe: Lesser Spellblasting Potion. Drops from Witchwing Windcaller (The Barrens), Blackwood Totemic (Darkshore).",
+      "trainCost": null,
+      "recipeItemId": 250977,
+      "colors": {
+        "orange": 85,
+        "yellow": 90,
+        "green": 92,
+        "grey": 95
+      },
+      "reagents": [
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 1
+        },
+        {
+          "itemId": 765,
+          "name": "Silverleaf",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250933&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 85 matches seemeta's recipe-item skill. Vendor sell value 25c matches foreverdb.net/item/250933 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Lesser Frenzy Potion",
+      "spellId": 1251736,
+      "creates": {
+        "itemId": 250939,
+        "name": "Lesser Frenzy Potion",
+        "qty": 1
+      },
+      "learnSkill": 90,
+      "source": "drop",
+      "sourceDetail": "Recipe: Lesser Frenzy Potion. Drops from Raging Rot Hide (Silverpine Forest).",
+      "trainCost": null,
+      "recipeItemId": 250983,
+      "colors": {
+        "orange": 90,
+        "yellow": 95,
+        "green": 97,
+        "grey": 100
+      },
+      "reagents": [
+        {
+          "itemId": 2450,
+          "name": "Briarthorn",
+          "qty": 1
+        },
+        {
+          "itemId": 2449,
+          "name": "Earthroot",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 1,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250939&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 90 matches seemeta's recipe-item skill. Vendor sell value 1c matches foreverdb.net/item/250939 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Draught of Water Breathing",
+      "spellId": 7179,
+      "creates": {
+        "itemId": 5996,
+        "name": "Draught of Water Breathing",
+        "qty": 1
+      },
+      "learnSkill": 90,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer. Classic name: Elixir of Water Breathing.",
+      "trainCost": 450,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 90,
+        "yellow": 120,
+        "green": 140,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 3820,
+          "name": "Stranglekelp",
+          "qty": 1
+        },
+        {
+          "itemId": 6370,
+          "name": "Blackmouth Oil",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 95,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=5996&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 90 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 95c matches foreverdb.net/item/5996 (client build 1.60.1.71037). Trainer fee 4s50c equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Elixir of Giant Growth",
+      "spellId": 8240,
+      "creates": {
+        "itemId": 6662,
+        "name": "Elixir of Giant Growth",
+        "qty": 1
+      },
+      "learnSkill": 90,
+      "source": "drop",
+      "sourceDetail": "Recipe: Elixir of Giant Growth. Drops in The Barrens (Captain Gerogg Hammertoe ~1.18%, Silithid Harvester ~0.54%, others).",
+      "trainCost": null,
+      "recipeItemId": 6663,
+      "colors": {
+        "orange": 90,
+        "yellow": 120,
+        "green": 140,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 6522,
+          "name": "Deviate Fish",
+          "qty": 1
+        },
+        {
+          "itemId": 2449,
+          "name": "Earthroot",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 95,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=6662&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 90 matches seemeta's recipe-item skill. Vendor sell value 95c matches foreverdb.net/item/6662 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Wisdom",
+      "spellId": 3171,
+      "creates": {
+        "itemId": 3383,
+        "name": "Elixir of Wisdom",
+        "qty": 1
+      },
+      "learnSkill": 90,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer.",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 90,
+        "yellow": 120,
+        "green": 140,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 1
+        },
+        {
+          "itemId": 2450,
+          "name": "Briarthorn",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 100,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=3383&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 90 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 1s matches foreverdb.net/item/3383 (client build 1.60.1.71037). Trainer fee 5s equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Elixir of Coalesced Regret",
+      "spellId": null,
+      "creates": {
+        "itemId": 210708,
+        "name": "Elixir of Coalesced Regret",
+        "qty": 1
+      },
+      "learnSkill": 90,
+      "source": "vendor",
+      "sourceDetail": "Recipe: Elixir of Coalesced Regret (item 210709, requires Alchemy 90). Wowhead Forever lists the recipe item with a vendor source and a 1s buy price, and warcraft.wiki.gg's Forever recipe list says 'NEW / Vendor'. The only named sellers are the Season of Discovery ones (Kzixx in Duskwood, Zixil in Hillsbrad Foothills) and nobody confirms them for Forever: foreverdb.net says where to get the recipe is 'not known yet' and calls the elixir a Season of Discovery leftover that Forever did not change. The recipe item is not in the local client item database, and neither the recipe nor the elixir was in this account's 21 Nov auction scan. It is a quest consumable (talk to a corpse), not a leveling recipe: yellow from the moment it is learned, grey at 110, and one craft takes 5 Stranglekelp + 5 Grave Moss + 1 Soul Dust.",
+      "trainCost": 100,
+      "recipeItemId": 210709,
+      "colors": {
+        "orange": 90,
+        "yellow": 90,
+        "green": 100,
+        "grey": 110
+      },
+      "reagents": [
+        {
+          "itemId": 3820,
+          "name": "Stranglekelp",
+          "qty": 5
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        },
+        {
+          "itemId": 3369,
+          "name": "Grave Moss",
+          "qty": 5
+        },
+        {
+          "itemId": 11083,
+          "name": "Soul Dust",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 40,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://foreverdb.net/profession/alchemy",
+      "reagentEvidence": "https://grindnstrat.com/?p=9777",
+      "audit": {
+        "status": "unconfirmed",
+        "second_source": "https://www.wowhead.com/forever/item=210709&xml",
+        "note": "added by completeness pass (2026-11-22). Skill 90 and the reagents agree on foreverdb.net (client 1.60.1.71037), grindnstrat (90 / 90 / 110), metabot (90/90/100/110) and Wowhead Forever's recipe item (reqskillrank 90, buy price 100c); vendor sell 40c on Wowhead Forever and foreverdb.net/item/210708. Status is unconfirmed because no Forever page names a vendor that sells the recipe. 'New' relative to Classic: it is a Season of Discovery recipe (warcraft.wiki.gg's list tags it NEW, foreverdb.net does not). Spell id not shown anywhere (foreverdb.net: the Classic Era spell 426608 is not in the Forever client)."
+      }
+    },
+    {
+      "name": "Elixir of Lesser Intellect",
+      "spellId": 1250801,
+      "creates": {
+        "itemId": 250353,
+        "name": "Elixir of Lesser Intellect",
+        "qty": 1
+      },
+      "learnSkill": 95,
+      "source": "vendor",
+      "sourceDetail": "Recipe item sold for 45 Merchant's Favor (not gold) by Nina Surefire (Azeroth Commerce Authority camp, Redridge Mountains, Alliance) or Apothecary Durelle (Durotar Supply and Logistics camp, The Barrens, Horde). Favor is earned from Craftsman's Writs.",
+      "trainCost": null,
+      "recipeItemId": 250388,
+      "colors": {
+        "orange": 95,
+        "yellow": 100,
+        "green": 102,
+        "grey": 105
+      },
+      "reagents": [
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 3
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 50,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250353&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 95 matches seemeta's recipe-item skill. Recipe costs 45 Merchant's Favor (foreverchanges; foreverdb.net shows the same for the sister recipe Elixir of Lesser Spirit), not gold. Vendor sell value 50c matches foreverdb.net/item/250353 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Lesser Cleric's Elixir",
+      "spellId": 1250780,
+      "creates": {
+        "itemId": 250331,
+        "name": "Lesser Cleric's Elixir",
+        "qty": 1
+      },
+      "learnSkill": 95,
+      "source": "vendor",
+      "sourceDetail": "Recipe item sold for 45 Merchant's Favor (not gold) by Nina Surefire (Azeroth Commerce Authority camp, Redridge Mountains, Alliance) or Apothecary Durelle (Durotar Supply and Logistics camp, The Barrens, Horde). Favor is earned from Craftsman's Writs.",
+      "trainCost": null,
+      "recipeItemId": 250367,
+      "colors": {
+        "orange": 95,
+        "yellow": 100,
+        "green": 102,
+        "grey": 105
+      },
+      "reagents": [
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 2
+        },
+        {
+          "itemId": 3357,
+          "name": "Liferoot",
+          "qty": 2
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 50,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250331&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 95 matches seemeta's recipe-item skill. Recipe costs 45 Merchant's Favor (foreverchanges; foreverdb.net shows the same for the sister recipe Elixir of Lesser Spirit), not gold. Vendor sell value 50c matches foreverdb.net/item/250331 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Holy Protection Potion",
+      "spellId": 7255,
+      "creates": {
+        "itemId": 6051,
+        "name": "Holy Protection Potion",
+        "qty": 1
+      },
+      "learnSkill": 100,
+      "source": "vendor",
+      "sourceDetail": "Recipe: Holy Protection Potion, limited stock, binds on pickup. Xandar Goodbeard (Loch Modan, Alliance), Hula'mahi (The Barrens, Horde), Kzixx (Duskwood, neutral).",
+      "trainCost": 800,
+      "recipeItemId": 6053,
+      "colors": {
+        "orange": 100,
+        "yellow": 130,
+        "green": 150,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 2453,
+          "name": "Bruiseweed",
+          "qty": 1
+        },
+        {
+          "itemId": 2452,
+          "name": "Swiftthistle",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 62,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=6051&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 100 matches seemeta and the recipe item on foreverdb.net. Vendor sell value 62c matches foreverdb.net/item/6051 (client build 1.60.1.71037). Recipe price 8s confirmed by foreverdb.net/item/6053 (same vendors); thresholds equal Classic's. Limited stock is not stated by any Forever page (Classic behaviour)."
+      }
+    },
+    {
+      "name": "Swim Speed Potion",
+      "spellId": 7841,
+      "creates": {
+        "itemId": 6372,
+        "name": "Swim Speed Potion",
+        "qty": 1
+      },
+      "learnSkill": 100,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer.",
+      "trainCost": 1000,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 100,
+        "yellow": 130,
+        "green": 150,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 2452,
+          "name": "Swiftthistle",
+          "qty": 1
+        },
+        {
+          "itemId": 6370,
+          "name": "Blackmouth Oil",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 35,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=6372&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 100 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 35c matches foreverdb.net/item/6372 (client build 1.60.1.71037). Trainer fee 10s equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Draught of Tongues",
+      "spellId": 2336,
+      "creates": {
+        "itemId": null,
+        "name": "Draught of Tongues",
+        "qty": 1
+      },
+      "learnSkill": null,
+      "source": "other",
+      "sourceDetail": "NOT OBTAINABLE as far as any source shows; listed only so that allthings' 100-120 step has a row. The spell exists (Wowhead Forever's tooltip for spell 2336 is named Draught of Tongues) and client-derived lists carry it (foreverdb.net: 'yellow from 100', tagged New, the only recipe on its page without an item link; metabot: 'Recipe', learn 85 estimated; allthings: 'Trainer', 100 / 140). But its product (item 2460 per warcraft.wiki.gg) and the Classic recipe item 2556 both return 'Item not found' on Wowhead Forever, neither is in the local client item database or in this account's 21 Nov auction scan, and the recipe is absent from warcraft.wiki.gg's Forever recipe list, timesaver, wow.gg, seemeta and grindnstrat. It is the never-released Classic 'Elixir of Tongues' spell under Forever's Draught naming. Learn skill is unknown (null): foreverdb.net and allthings only give yellow 100, metabot's 85 is its yellow-minus-15 estimate.",
+      "trainCost": null,
+      "recipeItemId": null,
+      "colors": {
+        "orange": null,
+        "yellow": 100,
+        "green": 120,
+        "grey": 140
+      },
+      "reagents": [
+        {
+          "itemId": 2449,
+          "name": "Earthroot",
+          "qty": 2
+        },
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://foreverdb.net/profession/alchemy",
+      "reagentEvidence": "https://allthings.how/wow-forever-alchemy-leveling/",
+      "removed": true,
+      "audit": {
+        "status": "unconfirmed",
+        "second_source": "https://allthings.how/wow-forever-alchemy-leveling/",
+        "note": "added by completeness pass (2026-11-22) because one Forever guide (allthings, 100-120, about 30 crafts) uses it. Reagents (2 Earthroot, 2 Mageroyal, 1 Empty Vial) and yellow 100 agree on foreverdb.net, allthings and metabot; green 120 / grey 140 are allthings' and metabot's. Flagged removed = true (a flag cheapest.py already honours) so the planner and the guide-path comparison leave it out: no source shows a product item or a way to learn it. If a trainer does offer it, set learnSkill and colors.orange and drop the flag."
+      }
+    },
+    {
+      "name": "Minor Magic Resistance Potion",
+      "spellId": 3172,
+      "creates": {
+        "itemId": 3384,
+        "name": "Minor Magic Resistance Potion",
+        "qty": 1
+      },
+      "learnSkill": 110,
+      "source": "drop",
+      "sourceDetail": "Recipe: Minor Magic Resistance Potion. World drop (Ashenvale, The Barrens, Wetlands and many more zones).",
+      "trainCost": null,
+      "recipeItemId": 3393,
+      "colors": {
+        "orange": 110,
+        "yellow": 135,
+        "green": 155,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 3
+        },
+        {
+          "itemId": 3355,
+          "name": "Wild Steelbloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 20,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=3384&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 110 matches seemeta's recipe-item skill. Vendor sell value 20c matches foreverdb.net/item/3384 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Spirit",
+      "spellId": 1250795,
+      "creates": {
+        "itemId": 250346,
+        "name": "Elixir of Spirit",
+        "qty": 1
+      },
+      "learnSkill": 115,
+      "source": "drop",
+      "sourceDetail": "Recipe: Elixir of Spirit. Drops from Bloodfury Harpy (Stonetalon Mountains).",
+      "trainCost": null,
+      "recipeItemId": 250382,
+      "colors": {
+        "orange": 115,
+        "yellow": 120,
+        "green": 122,
+        "grey": 125
+      },
+      "reagents": [
+        {
+          "itemId": 3358,
+          "name": "Khadgar's Whisker",
+          "qty": 3
+        },
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250346&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 115 matches seemeta's recipe-item skill. Vendor sell value 75c matches foreverdb.net/item/250346 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Lesser Arcane Elixir",
+      "spellId": 1250791,
+      "creates": {
+        "itemId": 250342,
+        "name": "Lesser Arcane Elixir",
+        "qty": 1
+      },
+      "learnSkill": 120,
+      "source": "vendor",
+      "sourceDetail": "Recipe item sold for 45 Merchant's Favor (not gold) by Nina Surefire (Azeroth Commerce Authority camp, Redridge Mountains, Alliance) or Apothecary Durelle (Durotar Supply and Logistics camp, The Barrens, Horde). Favor is earned from Craftsman's Writs.",
+      "trainCost": null,
+      "recipeItemId": 250378,
+      "colors": {
+        "orange": 120,
+        "yellow": 125,
+        "green": 127,
+        "grey": 130
+      },
+      "reagents": [
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 4
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 50,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250342&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 120 matches seemeta's recipe-item skill. Recipe costs 45 Merchant's Favor (foreverchanges; foreverdb.net shows the same for the sister recipe Elixir of Lesser Spirit), not gold. Vendor sell value 50c matches foreverdb.net/item/250342 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Lesser Mana Potion",
+      "spellId": 3173,
+      "creates": {
+        "itemId": 3385,
+        "name": "Lesser Mana Potion",
+        "qty": 1
+      },
+      "learnSkill": 120,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer.",
+      "trainCost": 1500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 120,
+        "yellow": 145,
+        "green": 165,
+        "grey": 185
+      },
+      "reagents": [
+        {
+          "itemId": 785,
+          "name": "Mageroyal",
+          "qty": 1
+        },
+        {
+          "itemId": 3820,
+          "name": "Stranglekelp",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 30,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=3385&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 120 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 30c matches foreverdb.net/item/3385 (client build 1.60.1.71037). Trainer fee 15s equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Potion of Poison Cleansing",
+      "spellId": 3174,
+      "creates": {
+        "itemId": 3386,
+        "name": "Potion of Poison Cleansing",
+        "qty": 1
+      },
+      "learnSkill": 120,
+      "source": "drop",
+      "sourceDetail": "Recipe: Potion of Poison Cleansing. World drop (The Barrens, Ashenvale, Wetlands and many more zones). Classic name: Elixir of Poison Resistance.",
+      "trainCost": null,
+      "recipeItemId": 3394,
+      "colors": {
+        "orange": 120,
+        "yellow": 145,
+        "green": 165,
+        "grey": 185
+      },
+      "reagents": [
+        {
+          "itemId": 1288,
+          "name": "Large Venom Sac",
+          "qty": 1
+        },
+        {
+          "itemId": 2453,
+          "name": "Bruiseweed",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 35,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=3386&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 120 matches seemeta's recipe-item skill. Vendor sell value 35c matches foreverdb.net/item/3386 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Lesser Troll's Blood Elixir",
+      "spellId": 3176,
+      "creates": {
+        "itemId": 3388,
+        "name": "Lesser Troll's Blood Elixir",
+        "qty": 1
+      },
+      "learnSkill": 125,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer. Classic name: Strong Troll's Blood Potion.",
+      "trainCost": 1500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 125,
+        "yellow": 150,
+        "green": 170,
+        "grey": 190
+      },
+      "reagents": [
+        {
+          "itemId": 2453,
+          "name": "Bruiseweed",
+          "qty": 2
+        },
+        {
+          "itemId": 2450,
+          "name": "Briarthorn",
+          "qty": 2
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 40,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=3388&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 125 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 40c matches foreverdb.net/item/3388 (client build 1.60.1.71037). Trainer fee 15s equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Magenta Dye",
+      "spellId": 1249631,
+      "creates": {
+        "itemId": 249430,
+        "name": "Magenta Dye",
+        "qty": 1
+      },
+      "learnSkill": 120,
+      "source": "trainer",
+      "sourceDetail": "Alchemy trainer. Reagent for other professions' new recipes. Learn skill 120 per warcraft.wiki.gg (120/130/142/155; page is tagged 'potentially out-of-date'); timesaver/wow.gg/foreverdb only show 'yellow from 130'. If the trainer does not offer it at 120, it is available from 130 at the latest.",
+      "trainCost": 1500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 120,
+        "yellow": 130,
+        "green": 142,
+        "grey": 155
+      },
+      "reagents": [
+        {
+          "itemId": 249424,
+          "name": "Rosecap",
+          "qty": 2
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 250,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=249430&xml",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://warcraft.wiki.gg/wiki/Magenta_Dye",
+        "note": "learnSkill and colors.orange 130 -> 120 on ONE source: warcraft.wiki.gg lists 120/130/142/155 (it is the only site with real learn skills for the new trainer recipes; its 40 for the dye/acid is backed by expcarry). The 130 in timesaver/wow.gg is their learn = yellow fallback. Yellow 130 / green 142 / grey 155 and reagents (2 Rosecap, 1 Leaded Vial) match seemeta, grindnstrat and the wiki. Vendor sell value 2s50c matches foreverdb.net/item/249430 (client build 1.60.1.71037). Trainer fee 15s is timesaver only. Check at a trainer at 120. Completeness pass 2026-11-22: learn skill 120 now has more than one source - skycoach's guide (updated 8 Nov 2026) says 'learnable at 120 Alchemy' (https://skycoach.gg/blog/wow-forever/articles/forever-alchemy-guide) and warcraft.wiki.gg's Forever recipe list has it at 120 (https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes)."
+      }
+    },
+    {
+      "name": "Mender's Potion",
+      "spellId": 1251743,
+      "creates": {
+        "itemId": 250946,
+        "name": "Mender's Potion",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "vendor",
+      "sourceDetail": "Recipe item sold for 45 Merchant's Favor (not gold) by Nina Surefire (Azeroth Commerce Authority camp, Redridge Mountains, Alliance) or Apothecary Durelle (Durotar Supply and Logistics camp, The Barrens, Horde). Favor is earned from Craftsman's Writs.",
+      "trainCost": null,
+      "recipeItemId": 250990,
+      "colors": {
+        "orange": 130,
+        "yellow": 135,
+        "green": 137,
+        "grey": 140
+      },
+      "reagents": [
+        {
+          "itemId": 3819,
+          "name": "Wintersbite",
+          "qty": 2
+        },
+        {
+          "itemId": 4625,
+          "name": "Firebloom",
+          "qty": 2
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 1,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250946&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 130 matches seemeta's recipe-item skill. Recipe costs 45 Merchant's Favor (foreverchanges; foreverdb.net shows the same for the sister recipe Elixir of Lesser Spirit), not gold. Vendor sell value 1c matches foreverdb.net/item/250946 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Fire Oil",
+      "spellId": 7837,
+      "creates": {
+        "itemId": 6371,
+        "name": "Fire Oil",
+        "qty": 2
+      },
+      "learnSkill": 130,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer. MAKES 2 PER CRAFT in Forever (Wowhead minCount/maxCount 2; allthings and RankedBoost agree; leprestore's beta-era page said 3). Intermediate for Elixir of Fire Power (2 each).",
+      "trainCost": 1000,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 130,
+        "yellow": 150,
+        "green": 160,
+        "grey": 170
+      },
+      "reagents": [
+        {
+          "itemId": 6359,
+          "name": "Firefin Snapper",
+          "qty": 2
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 12,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=6371&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://www.wow-professions.com/forever/alchemy-leveling-guide",
+        "note": "Yield 2 per craft: wow-professions ('each craft yields 2 oils'), RankedBoost ('now make 2 per craft instead of 1'), allthings (makes 2), timesaver ('makes 2'). 2 Firefin Snapper + 1 Empty Vial and 150/170 match seemeta and grindnstrat; learn 130 is the Classic trainer value (Method gives 130/150/160/170). Vendor sell value 12c matches foreverdb.net/item/6371 (client build 1.60.1.71037). Trainer fee 10s equals Classic's; timesaver is the only Forever source."
+      }
+    },
+    {
+      "name": "Elixir of Lesser Defense",
+      "spellId": 3177,
+      "creates": {
+        "itemId": 3389,
+        "name": "Elixir of Lesser Defense",
+        "qty": 1
+      },
+      "learnSkill": 130,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer. Classic name: Elixir of Defense.",
+      "trainCost": 2000,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 130,
+        "yellow": 155,
+        "green": 175,
+        "grey": 195
+      },
+      "reagents": [
+        {
+          "itemId": 3355,
+          "name": "Wild Steelbloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3820,
+          "name": "Stranglekelp",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 40,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=3389&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 130 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 40c matches foreverdb.net/item/3389 (client build 1.60.1.71037). Trainer fee 20s equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Discolored Healing Potion",
+      "spellId": 1244646,
+      "creates": {
+        "itemId": 247240,
+        "name": "Discolored Healing Potion",
+        "qty": 1
+      },
+      "learnSkill": 135,
+      "source": "trainer",
+      "sourceDetail": "Taught only by the Discolored-potion NPCs, not by ordinary Alchemy trainers: Odd Child (barn in Moonbrook, Westfall; needs the level 10 quests My First Alchemy Set and My First Real Potion) or Apothecary Renferrel (Silverpine Forest, Horde; quest Wild Eyes). Learn skill 135 per warcraft.wiki.gg (135/135/155/175 and the Odd Child page), timesaver, wow.gg; expcarry's beta guide said 110.",
+      "trainCost": 500,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 135,
+        "yellow": 135,
+        "green": 155,
+        "grey": 175
+      },
+      "reagents": [
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        },
+        {
+          "itemId": 2453,
+          "name": "Bruiseweed",
+          "qty": 1
+        },
+        {
+          "itemId": 730,
+          "name": "Murloc Eye",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=247240&xml",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://warcraft.wiki.gg/wiki/Discolored_Healing_Potion_(Forever)",
+        "note": "sourceDetail corrected: taught by Odd Child (Westfall) / Apothecary Renferrel (Silverpine Forest), not by every Alchemy trainer. Numbers confirmed: warcraft.wiki.gg 135/135/155/175 with 1 Leaded Vial, 1 Bruiseweed, 1 Murloc Eye; seemeta 135/155/175. Vendor sell value 75c matches foreverdb.net/item/247240 (client build 1.60.1.71037). Trainer fee 5s is timesaver only. Completeness pass 2026-11-22: warcraft.wiki.gg's Forever recipe list repeats the learn skill and 'Special trainer' (https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes); metabot's lower learn skills (70 and 120, the same 70 kingboost had) are marked estimated and equal yellow minus 15, so they are not evidence."
+      }
+    },
+    {
+      "name": "Elixir of Intellect",
+      "spellId": 1250802,
+      "creates": {
+        "itemId": 250354,
+        "name": "Elixir of Intellect",
+        "qty": 1
+      },
+      "learnSkill": 135,
+      "source": "drop",
+      "sourceDetail": "Recipe: Elixir of Intellect. Drops from Galak Mauler (Thousand Needles).",
+      "trainCost": null,
+      "recipeItemId": 250389,
+      "colors": {
+        "orange": 135,
+        "yellow": 140,
+        "green": 142,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 3358,
+          "name": "Khadgar's Whisker",
+          "qty": 3
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250354&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 135 matches seemeta's recipe-item skill. Vendor sell value 75c matches foreverdb.net/item/250354 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Spellblasting Potion",
+      "spellId": 1251731,
+      "creates": {
+        "itemId": 250934,
+        "name": "Spellblasting Potion",
+        "qty": 1
+      },
+      "learnSkill": 135,
+      "source": "vendor",
+      "sourceDetail": "Recipe item sold for 45 Merchant's Favor (not gold) by Nina Surefire (Azeroth Commerce Authority camp, Redridge Mountains, Alliance) or Apothecary Durelle (Durotar Supply and Logistics camp, The Barrens, Horde). Favor is earned from Craftsman's Writs.",
+      "trainCost": null,
+      "recipeItemId": 250978,
+      "colors": {
+        "orange": 135,
+        "yellow": 140,
+        "green": 142,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 3355,
+          "name": "Wild Steelbloom",
+          "qty": 1
+        },
+        {
+          "itemId": 3369,
+          "name": "Grave Moss",
+          "qty": 1
+        },
+        {
+          "itemId": 3371,
+          "name": "Empty Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 25,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250934&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 135 matches seemeta's recipe-item skill. Recipe costs 45 Merchant's Favor (foreverchanges; foreverdb.net shows the same for the sister recipe Elixir of Lesser Spirit), not gold. Vendor sell value 25c matches foreverdb.net/item/250934 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Shadow Protection Potion",
+      "spellId": 7256,
+      "creates": {
+        "itemId": 6048,
+        "name": "Shadow Protection Potion",
+        "qty": 1
+      },
+      "learnSkill": 135,
+      "source": "vendor",
+      "sourceDetail": "Recipe: Shadow Protection Potion, limited stock, binds on pickup. Harklan Moongrove (Ashenvale, Alliance), Christoph Jeffcoat (Hillsbrad Foothills, Horde).",
+      "trainCost": 900,
+      "recipeItemId": 6054,
+      "colors": {
+        "orange": 135,
+        "yellow": 160,
+        "green": 180,
+        "grey": 200
+      },
+      "reagents": [
+        {
+          "itemId": 3369,
+          "name": "Grave Moss",
+          "qty": 1
+        },
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 100,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=6048&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 135 matches seemeta and the recipe item on foreverdb.net. Vendor sell value 1s matches foreverdb.net/item/6048 (client build 1.60.1.71037). Recipe price 9s confirmed by foreverdb.net/item/6054 (same vendors); thresholds equal Classic's. Limited stock is not stated by any Forever page (Classic behaviour)."
+      }
+    },
+    {
+      "name": "Fermenter",
+      "spellId": 1263005,
+      "creates": {
+        "itemId": 279970,
+        "name": "Fermenter",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "vendor",
+      "sourceDetail": "Blueprint: Fermenter, 15 silver from Happy Camper (timesaver: Dun Morogh; foreverdb.net: Durotar, Horde - the NPC seems to stand in several zones); also drops from Rath'mael (Ruins of Lordaeron). Camp object. Colours: timesaver 140/140/142/145 and grindnstrat 140/145; seemeta alone shows 140/140/140/140 (never gives skill).",
+      "trainCost": 1500,
+      "recipeItemId": 273085,
+      "colors": {
+        "orange": 140,
+        "yellow": 140,
+        "green": 142,
+        "grey": 145
+      },
+      "reagents": [
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        },
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 1
+        },
+        {
+          "itemId": 2452,
+          "name": "Swiftthistle",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": null,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=279970&xml",
+      "audit": {
+        "status": "corrected",
+        "second_source": "https://grindnstrat.com/?p=9777",
+        "note": "colors green 140 -> 142 and grey 140 -> 145: timesaver and grindnstrat (140/145) against seemeta's 140/140/140/140; made consistent with Mana Well, where warcraft.wiki.gg confirms the 5-point window. Two against one, so treat the 140-144 skill-ups as likely, not certain. Reagents match seemeta and grindnstrat. Blueprint price 15s confirmed by foreverdb.net/item/273085 (Happy Camper; also drops from Rath'mael). No vendor sell value listed."
+      }
+    },
+    {
+      "name": "Frenzy Potion",
+      "spellId": 1251737,
+      "creates": {
+        "itemId": 250940,
+        "name": "Frenzy Potion",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "vendor",
+      "sourceDetail": "Recipe item sold for 45 Merchant's Favor (not gold) by Nina Surefire (Azeroth Commerce Authority camp, Redridge Mountains, Alliance) or Apothecary Durelle (Durotar Supply and Logistics camp, The Barrens, Horde). Favor is earned from Craftsman's Writs.",
+      "trainCost": null,
+      "recipeItemId": 250984,
+      "colors": {
+        "orange": 140,
+        "yellow": 145,
+        "green": 147,
+        "grey": 150
+      },
+      "reagents": [
+        {
+          "itemId": 3818,
+          "name": "Fadeleaf",
+          "qty": 2
+        },
+        {
+          "itemId": 2450,
+          "name": "Briarthorn",
+          "qty": 2
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 1,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250940&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 140 matches seemeta's recipe-item skill. Recipe costs 45 Merchant's Favor (foreverchanges; foreverdb.net shows the same for the sister recipe Elixir of Lesser Spirit), not gold. Vendor sell value 1c matches foreverdb.net/item/250940 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Fire Power",
+      "spellId": 7845,
+      "creates": {
+        "itemId": 6373,
+        "name": "Elixir of Fire Power",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "trainer",
+      "sourceDetail": "Any Alchemy trainer. Classic name: Elixir of Firepower. Uses 2 Fire Oil (= one Fire Oil craft).",
+      "trainCost": 3000,
+      "recipeItemId": null,
+      "colors": {
+        "orange": 140,
+        "yellow": 165,
+        "green": 185,
+        "grey": 205
+      },
+      "reagents": [
+        {
+          "itemId": 6371,
+          "name": "Fire Oil",
+          "qty": 2
+        },
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 35,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=6373&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 140 is the Classic trainer value (warcraft.wiki.gg's Classic table agrees; the Forever client holds no trainer requirement) and the thresholds equal Classic's. Vendor sell value 35c matches foreverdb.net/item/6373 (client build 1.60.1.71037). Trainer fee 30s equals the Classic fee; timesaver is the only Forever page that lists it."
+      }
+    },
+    {
+      "name": "Elixir of Lesser Agility",
+      "spellId": 2333,
+      "creates": {
+        "itemId": 3390,
+        "name": "Elixir of Lesser Agility",
+        "qty": 1
+      },
+      "learnSkill": 140,
+      "source": "drop",
+      "sourceDetail": "Recipe: Elixir of Lesser Agility. World drop (e.g. Rok'Alim the Pounder, Thousand Needles ~0.12%; Singe, Redridge ~0.08%).",
+      "trainCost": null,
+      "recipeItemId": 3396,
+      "colors": {
+        "orange": 140,
+        "yellow": 165,
+        "green": 185,
+        "grey": 205
+      },
+      "reagents": [
+        {
+          "itemId": 3355,
+          "name": "Wild Steelbloom",
+          "qty": 1
+        },
+        {
+          "itemId": 2452,
+          "name": "Swiftthistle",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 35,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=3390&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 140 matches seemeta's recipe-item skill. Vendor sell value 35c matches foreverdb.net/item/3390 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Cleric's Elixir",
+      "spellId": 1250781,
+      "creates": {
+        "itemId": 250332,
+        "name": "Cleric's Elixir",
+        "qty": 1
+      },
+      "learnSkill": 145,
+      "source": "drop",
+      "sourceDetail": "Recipe: Cleric's Elixir. Drops from Xavian Hellcaller (Ashenvale).",
+      "trainCost": null,
+      "recipeItemId": 250368,
+      "colors": {
+        "orange": 145,
+        "yellow": 150,
+        "green": 152,
+        "grey": 155
+      },
+      "reagents": [
+        {
+          "itemId": 3819,
+          "name": "Wintersbite",
+          "qty": 2
+        },
+        {
+          "itemId": 4625,
+          "name": "Firebloom",
+          "qty": 2
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250332&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 145 matches seemeta's recipe-item skill. Vendor sell value 75c matches foreverdb.net/item/250332 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Fortitude",
+      "spellId": 1250783,
+      "creates": {
+        "itemId": 250334,
+        "name": "Elixir of Fortitude",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "drop",
+      "sourceDetail": "Recipe: Elixir of Fortitude (new Forever item 250370, not the Classic recipe 3830). Wowhead: drops from Kolkar Centaur (Desolace); timesaver: source not listed yet.",
+      "trainCost": null,
+      "recipeItemId": 250370,
+      "colors": {
+        "orange": 150,
+        "yellow": 155,
+        "green": 157,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 3821,
+          "name": "Goldthorn",
+          "qty": 4
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250334&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 150 matches seemeta's recipe-item skill. Vendor sell value 75c matches foreverdb.net/item/250334 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Strength",
+      "spellId": 1250798,
+      "creates": {
+        "itemId": 250349,
+        "name": "Elixir of Strength",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "drop",
+      "sourceDetail": "Recipe: Elixir of Strength. Source not listed yet (timesaver); no vendor or drop in the local client data.",
+      "trainCost": null,
+      "recipeItemId": 250385,
+      "colors": {
+        "orange": 150,
+        "yellow": 155,
+        "green": 157,
+        "grey": 160
+      },
+      "reagents": [
+        {
+          "itemId": 3355,
+          "name": "Wild Steelbloom",
+          "qty": 3
+        },
+        {
+          "itemId": 3821,
+          "name": "Goldthorn",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": true,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=250349&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 150 matches seemeta's recipe-item skill. Vendor sell value 75c matches foreverdb.net/item/250349 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Elixir of Ogre Strength",
+      "spellId": 3188,
+      "creates": {
+        "itemId": 3391,
+        "name": "Elixir of Ogre Strength",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "drop",
+      "sourceDetail": "Recipe: Elixir of Ogre's Strength. World drop (e.g. Splinter Fist Firemonger, Duskwood ~3.9%; Mudsnout Shaman, Hillsbrad ~3.9%).",
+      "trainCost": null,
+      "recipeItemId": 6211,
+      "colors": {
+        "orange": 150,
+        "yellow": 175,
+        "green": 195,
+        "grey": 215
+      },
+      "reagents": [
+        {
+          "itemId": 2449,
+          "name": "Earthroot",
+          "qty": 1
+        },
+        {
+          "itemId": 3356,
+          "name": "Kingsblood",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 20,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=3391&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 150 matches seemeta's recipe-item skill. Vendor sell value 20c matches foreverdb.net/item/3391 (client build 1.60.1.71037)."
+      }
+    },
+    {
+      "name": "Free Action Potion",
+      "spellId": 6624,
+      "creates": {
+        "itemId": 5634,
+        "name": "Free Action Potion",
+        "qty": 1
+      },
+      "learnSkill": 150,
+      "source": "vendor",
+      "sourceDetail": "Recipe: Free Action Potion, limited stock. Ulthir (Darnassus, Alliance), Kor'geld (Orgrimmar, Horde), Soolie Berryfizz (Ironforge, Alliance).",
+      "trainCost": 1800,
+      "recipeItemId": 5642,
+      "colors": {
+        "orange": 150,
+        "yellow": 175,
+        "green": 195,
+        "grey": 215
+      },
+      "reagents": [
+        {
+          "itemId": 6370,
+          "name": "Blackmouth Oil",
+          "qty": 2
+        },
+        {
+          "itemId": 3820,
+          "name": "Stranglekelp",
+          "qty": 1
+        },
+        {
+          "itemId": 3372,
+          "name": "Leaded Vial",
+          "qty": 1
+        }
+      ],
+      "tools": [],
+      "sellPrice": 75,
+      "newInForever": false,
+      "basis": "forever-source",
+      "evidence": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "reagentEvidence": "https://www.wowhead.com/forever/item=5634&xml",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://seemeta.com/en/wow-forever/professions/alchemy",
+        "note": "Reagents with quantities and the yellow/grey thresholds match seemeta (updated 20 Nov 2026, game 1.60.1); green is the floor midpoint (seemeta rounds up where the midpoint is not whole). Learn skill 150 matches seemeta and foreverdb.net ('Alchemy 150' on the recipe item). Vendor sell value 75c matches foreverdb.net/item/5634 (client build 1.60.1.71037). Recipe price 18s confirmed by foreverdb.net/item/5642, which also lists Vendor-Tron 1000 (Desolace) as a seller."
+      }
+    }
+  ],
+  "vendorItems": [
+    {
+      "itemId": 3371,
+      "name": "Empty Vial",
+      "price": 4,
+      "soldBy": "Alchemy / trade supply / general goods vendors (115 vendors in the local client data)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=3371&xml",
+      "note": "Wowhead Forever lists buy price 20c, which is for the vendor stack of 5 (warcrafttavern: vials are sold in stacks of five) = 4c each. Vendor sell price 1c.",
+      "stackSize": 5,
+      "stackPrice": 20,
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/3371",
+        "note": "foreverdb.net/item/3371: vendor buy price 20c (the stack of 5), sell 1c. Per-vial 4c is supported by this account's own auction scan of 21 Nov: 5,908 Empty Vials listed at 8c each, which nobody could do if a vial cost 20c at the vendor."
+      }
+    },
+    {
+      "itemId": 3372,
+      "name": "Leaded Vial",
+      "price": 40,
+      "soldBy": "Alchemy / trade supply vendors (100 vendors in the local client data)",
+      "limited": false,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=3372&xml",
+      "note": "Wowhead Forever lists buy price 2s (200c) for the vendor stack of 5 = 40c each. Vendor sell price 10c.",
+      "stackSize": 5,
+      "stackPrice": 200,
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/3372",
+        "note": "foreverdb.net/item/3372: vendor buy price 2s (the stack of 5), sell 10c. Per-vial 40c is supported by this account's own auction scan of 21 Nov: about 1,000 Leaded Vials listed at 41-42c each, just above vendor cost."
+      }
+    },
+    {
+      "itemId": 765,
+      "name": "Silverleaf",
+      "price": 40,
+      "soldBy": "Herb / alchemy supply vendors (3 vendor(s) in the local client data)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=765&xml",
+      "note": "Price is the per-herb vendor buy price on Wowhead Forever. Limited stock is assumed from Classic (herb / alchemy supply vendors restock a few at a time) - not confirmed for Forever.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/765",
+        "note": "foreverdb.net/item/765: 40c from Maria Lumere (Stormwind), Hula'mahi (The Barrens), Selina Weston (Tirisfal Glades); sells for 10c. Whether stock is limited is not stated by any Forever page (assumed from Classic)."
+      }
+    },
+    {
+      "itemId": 2447,
+      "name": "Peacebloom",
+      "price": 40,
+      "soldBy": "Herb / alchemy supply vendors (3 vendor(s) in the local client data)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=2447&xml",
+      "note": "Price is the per-herb vendor buy price on Wowhead Forever. Limited stock is assumed from Classic (herb / alchemy supply vendors restock a few at a time) - not confirmed for Forever.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/2447",
+        "note": "foreverdb.net/item/2447: 40c from Maria Lumere (Stormwind), Hula'mahi (The Barrens), Selina Weston (Tirisfal Glades); sells for 10c. Whether stock is limited is not stated by any Forever page (assumed from Classic)."
+      }
+    },
+    {
+      "itemId": 785,
+      "name": "Mageroyal",
+      "price": 80,
+      "soldBy": "Herb / alchemy supply vendors (7 vendor(s) in the local client data)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=785&xml",
+      "note": "Price is the per-herb vendor buy price on Wowhead Forever. Limited stock is assumed from Classic (herb / alchemy supply vendors restock a few at a time) - not confirmed for Forever.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/785",
+        "note": "foreverdb.net/item/785: 80c (Lhara, Kixxle, Bernard Gump, Maria Lumere, Jeeda, Hula'mahi, Montarr, Selina Weston); sells for 20c. Whether stock is limited is not stated by any Forever page (assumed from Classic)."
+      }
+    },
+    {
+      "itemId": 2449,
+      "name": "Earthroot",
+      "price": 80,
+      "soldBy": "Herb / alchemy supply vendors (6 vendor(s) in the local client data)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=2449&xml",
+      "note": "Price is the per-herb vendor buy price on Wowhead Forever. Limited stock is assumed from Classic (herb / alchemy supply vendors restock a few at a time) - not confirmed for Forever.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/2449",
+        "note": "foreverdb.net/item/2449: 80c (Lhara, Kixxle, Maria Lumere, Jeeda, Hula'mahi, Montarr, Selina Weston); sells for 20c. Whether stock is limited is not stated by any Forever page (assumed from Classic)."
+      }
+    },
+    {
+      "itemId": 2453,
+      "name": "Bruiseweed",
+      "price": 100,
+      "soldBy": "Herb / alchemy supply vendors (6 vendor(s) in the local client data)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=2453&xml",
+      "note": "Price is the per-herb vendor buy price on Wowhead Forever. Limited stock is assumed from Classic (herb / alchemy supply vendors restock a few at a time) - not confirmed for Forever.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/2453",
+        "note": "foreverdb.net/item/2453: 1s (Lhara, Kixxle, Maria Lumere, Jeeda, Hula'mahi, Montarr, Selina Weston); sells for 25c. Whether stock is limited is not stated by any Forever page (assumed from Classic)."
+      }
+    },
+    {
+      "itemId": 3355,
+      "name": "Wild Steelbloom",
+      "price": 200,
+      "soldBy": "Herb / alchemy supply vendors (4 vendor(s) in the local client data)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=3355&xml",
+      "note": "Price is the per-herb vendor buy price on Wowhead Forever. Limited stock is assumed from Classic (herb / alchemy supply vendors restock a few at a time) - not confirmed for Forever.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/3355",
+        "note": "foreverdb.net/item/3355: 2s (Lhara, Kixxle, Bernard Gump, Maria Lumere, Jeeda, Montarr); sells for 50c. Whether stock is limited is not stated by any Forever page (assumed from Classic)."
+      }
+    },
+    {
+      "itemId": 3356,
+      "name": "Kingsblood",
+      "price": 120,
+      "soldBy": "Herb / alchemy supply vendors (6 vendor(s) in the local client data)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=3356&xml",
+      "note": "Price is the per-herb vendor buy price on Wowhead Forever. Limited stock is assumed from Classic (herb / alchemy supply vendors restock a few at a time) - not confirmed for Forever.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/3356",
+        "note": "foreverdb.net/item/3356: 1s20c (Lhara, Kixxle, Maria Lumere, Jeeda, Montarr); sells for 30c. Whether stock is limited is not stated by any Forever page (assumed from Classic)."
+      }
+    },
+    {
+      "itemId": 3357,
+      "name": "Liferoot",
+      "price": 300,
+      "soldBy": "Herb / alchemy supply vendors (5 vendor(s) in the local client data)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=3357&xml",
+      "note": "Price is the per-herb vendor buy price on Wowhead Forever. Limited stock is assumed from Classic (herb / alchemy supply vendors restock a few at a time) - not confirmed for Forever.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/3357",
+        "note": "foreverdb.net/item/3357: 3s (Lhara, Kixxle, Maria Lumere, Montarr); sells for 75c. Whether stock is limited is not stated by any Forever page (assumed from Classic)."
+      }
+    },
+    {
+      "itemId": 3358,
+      "name": "Khadgar's Whisker",
+      "price": 700,
+      "soldBy": "Herb / alchemy supply vendors (1 vendor(s) in the local client data)",
+      "limited": true,
+      "basis": "forever-source",
+      "evidence": "https://www.wowhead.com/forever/item=3358&xml",
+      "note": "Price is the per-herb vendor buy price on Wowhead Forever. Limited stock is assumed from Classic (herb / alchemy supply vendors restock a few at a time) - not confirmed for Forever.",
+      "audit": {
+        "status": "confirmed",
+        "second_source": "https://foreverdb.net/item/3358",
+        "note": "foreverdb.net/item/3358: 7s from Lhara only; sells for 1s75c. Whether stock is limited is not stated by any Forever page (assumed from Classic)."
+      }
+    }
+  ],
+  "guide_paths": [
+    {
+      "source": "https://www.wowhead.com/forever/profession-leveling-guides/alchemy",
+      "steps": [
+        {
+          "from": 1,
+          "to": 12,
+          "recipe": "Elixir of Minor Force",
+          "crafts": 11
+        },
+        {
+          "from": 12,
+          "to": 55,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 43
+        },
+        {
+          "from": 55,
+          "to": 65,
+          "recipe": "Minor Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 65,
+          "to": 90,
+          "recipe": "Elixir of Minor Fortitude",
+          "crafts": 26
+        },
+        {
+          "from": 90,
+          "to": 120,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 30
+        },
+        {
+          "from": 120,
+          "to": 160,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 43
+        }
+      ]
+    },
+    {
+      "source": "https://www.method.gg/wow-forever/alchemy-in-wow-forever-leveling-guide-and-trainers",
+      "steps": [
+        {
+          "from": 1,
+          "to": 10,
+          "recipe": "Minor Arcane Elixir",
+          "crafts": 9
+        },
+        {
+          "from": 10,
+          "to": 55,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 45
+        },
+        {
+          "from": 55,
+          "to": 75,
+          "recipe": "Elixir of Minor Fortitude",
+          "crafts": 20
+        },
+        {
+          "from": 75,
+          "to": 90,
+          "recipe": "Elixir of Minor Fortitude",
+          "crafts": null
+        },
+        {
+          "from": 90,
+          "to": 120,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 30
+        },
+        {
+          "from": 120,
+          "to": 135,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 15
+        },
+        {
+          "from": 135,
+          "to": 150,
+          "recipe": "Fire Oil",
+          "crafts": 15
+        }
+      ]
+    },
+    {
+      "source": "https://conquestcapped.com/guides/wow-forever/wow-forever-alchemy/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 55,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 54
+        },
+        {
+          "from": 55,
+          "to": 65,
+          "recipe": "Minor Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 65,
+          "to": 90,
+          "recipe": "Elixir of Minor Fortitude",
+          "crafts": 27
+        },
+        {
+          "from": 90,
+          "to": 120,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 30
+        },
+        {
+          "from": 120,
+          "to": 130,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Fire Oil",
+          "crafts": 20
+        }
+      ]
+    },
+    {
+      "source": "https://rankedboost.com/world-of-warcraft/forever/professions/alchemy-leveling/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 65,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 66
+        },
+        {
+          "from": 65,
+          "to": 75,
+          "recipe": "Minor Mana Potion",
+          "crafts": 12
+        },
+        {
+          "from": 75,
+          "to": 86,
+          "recipe": "Minor Mana Potion",
+          "crafts": 18
+        },
+        {
+          "from": 86,
+          "to": 100,
+          "recipe": "Swiftness Potion",
+          "crafts": 16
+        },
+        {
+          "from": 100,
+          "to": 145,
+          "recipe": "Holy Protection Potion",
+          "crafts": 49
+        },
+        {
+          "from": 145,
+          "to": 150,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 6
+        }
+      ]
+    },
+    {
+      "source": "https://allthings.how/wow-forever-alchemy-leveling/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 65,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 70
+        },
+        {
+          "from": 65,
+          "to": 85,
+          "recipe": "Minor Mana Potion",
+          "crafts": 30
+        },
+        {
+          "from": 85,
+          "to": 100,
+          "recipe": "Minor Rejuvenation Potion",
+          "crafts": 40
+        },
+        {
+          "from": 100,
+          "to": 120,
+          "recipe": "Draught of Tongues",
+          "crafts": 30
+        },
+        {
+          "from": 120,
+          "to": 145,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 40
+        },
+        {
+          "from": 145,
+          "to": 165,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 30
+        }
+      ]
+    },
+    {
+      "source": "https://foreverchanges.pro/professions/alchemy",
+      "steps": [
+        {
+          "from": 1,
+          "to": 64,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 65
+        },
+        {
+          "from": 64,
+          "to": 75,
+          "recipe": "Minor Mana Potion",
+          "crafts": 13
+        },
+        {
+          "from": 75,
+          "to": 104,
+          "recipe": "Rage Potion",
+          "crafts": 32
+        },
+        {
+          "from": 104,
+          "to": 125,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 22
+        },
+        {
+          "from": 125,
+          "to": 130,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 5
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Fire Oil",
+          "crafts": 20
+        }
+      ]
+    },
+    {
+      "source": "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "steps": [
+        {
+          "from": 1,
+          "to": 10,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 9
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "recipe": "Elixir of Minor Force",
+          "crafts": 7
+        },
+        {
+          "from": 14,
+          "to": 73,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 65
+        },
+        {
+          "from": 73,
+          "to": 113,
+          "recipe": "Rage Potion",
+          "crafts": 51
+        },
+        {
+          "from": 113,
+          "to": 120,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 7
+        },
+        {
+          "from": 120,
+          "to": 130,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 130,
+          "to": 168,
+          "recipe": "Fire Oil",
+          "crafts": 62
+        }
+      ]
+    },
+    {
+      "source": "https://leprestore.com/guides/world-of-warcraft-forever/wow-forever-alchemy-leveling-guide-1-300/",
+      "steps": [
+        {
+          "from": 1,
+          "to": 55,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 54
+        },
+        {
+          "from": 55,
+          "to": 65,
+          "recipe": "Minor Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 65,
+          "to": 90,
+          "recipe": "Elixir of Minor Fortitude",
+          "crafts": 27
+        },
+        {
+          "from": 90,
+          "to": 120,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 30
+        },
+        {
+          "from": 120,
+          "to": 130,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Fire Oil",
+          "crafts": 20
+        }
+      ]
+    },
+    {
+      "source": "https://www.wow-professions.com/forever/alchemy-leveling-guide",
+      "steps": [
+        {
+          "from": 1,
+          "to": 10,
+          "recipe": "Elixir of Minor Force",
+          "crafts": 9
+        },
+        {
+          "from": 10,
+          "to": 55,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 45
+        },
+        {
+          "from": 55,
+          "to": 65,
+          "recipe": "Minor Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 65,
+          "to": 90,
+          "recipe": "Elixir of Minor Fortitude",
+          "crafts": 28
+        },
+        {
+          "from": 90,
+          "to": 120,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 30
+        },
+        {
+          "from": 120,
+          "to": 130,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Fire Oil",
+          "crafts": 20
+        }
+      ]
+    },
+    {
+      "source": "https://metabot.gg/en/wow-forever/professions/alchemy",
+      "note": "metabot's learn skills for trainer recipes are estimates (yellow minus 15: Mana Well at 5, Blackmouth Oil at 65, Lesser Discolored at 70, Elixir of Wisdom at 105, Swim Speed at 115, Fire Oil at 135), so this path cannot be followed as written if the file's learn skills are right. It trains Journeyman at 75 and Expert at 150.",
+      "steps": [
+        {
+          "from": 1,
+          "to": 5,
+          "recipe": "Minor Arcane Elixir",
+          "crafts": 4
+        },
+        {
+          "from": 5,
+          "to": 22,
+          "recipe": "Mana Well",
+          "crafts": 18
+        },
+        {
+          "from": 22,
+          "to": 65,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 45
+        },
+        {
+          "from": 65,
+          "to": 96,
+          "recipe": "Blackmouth Oil",
+          "crafts": 46
+        },
+        {
+          "from": 96,
+          "to": 104,
+          "recipe": "Lesser Discolored Healing Potion",
+          "crafts": 13
+        },
+        {
+          "from": 104,
+          "to": 105,
+          "recipe": "Elixir of Giant Growth",
+          "crafts": 1
+        },
+        {
+          "from": 105,
+          "to": 115,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 10
+        },
+        {
+          "from": 115,
+          "to": 135,
+          "recipe": "Swim Speed Potion",
+          "crafts": 21
+        },
+        {
+          "from": 135,
+          "to": 167,
+          "recipe": "Fire Oil",
+          "crafts": 51
+        }
+      ]
+    },
+    {
+      "source": "https://skycoach.gg/blog/wow-forever/articles/forever-alchemy-guide",
+      "note": "Updated 8 Nov 2026; no craft counts given. 1-10 is 'Elixir of Minor Force or Minor Arcane Elixir'.",
+      "steps": [
+        {
+          "from": 1,
+          "to": 10,
+          "recipe": "Elixir of Minor Force",
+          "crafts": null
+        },
+        {
+          "from": 10,
+          "to": 55,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": null
+        },
+        {
+          "from": 55,
+          "to": 65,
+          "recipe": "Minor Mana Potion",
+          "crafts": null
+        },
+        {
+          "from": 65,
+          "to": 90,
+          "recipe": "Elixir of Minor Fortitude",
+          "crafts": null
+        },
+        {
+          "from": 90,
+          "to": 100,
+          "recipe": "Elixir of Wisdom",
+          "crafts": null
+        },
+        {
+          "from": 100,
+          "to": 130,
+          "recipe": "Elixir of Wisdom",
+          "crafts": null
+        },
+        {
+          "from": 130,
+          "to": 165,
+          "recipe": "Lesser Mana Potion",
+          "crafts": null
+        }
+      ]
+    },
+    {
+      "source": "https://blazingboost.com/wow-forever-classic/wow-forever-alchemy-guide",
+      "note": "No date on the page. 1-10 is 'Minor Arcane Elixir or Elixir of Minor Force'; 130-150 is 'Fire Oil, or more Lesser Mana Potions'.",
+      "steps": [
+        {
+          "from": 1,
+          "to": 10,
+          "recipe": "Minor Arcane Elixir",
+          "crafts": 9
+        },
+        {
+          "from": 10,
+          "to": 55,
+          "recipe": "Elixir of Minor Defense",
+          "crafts": 45
+        },
+        {
+          "from": 55,
+          "to": 65,
+          "recipe": "Minor Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 65,
+          "to": 90,
+          "recipe": "Elixir of Minor Fortitude",
+          "crafts": 27
+        },
+        {
+          "from": 90,
+          "to": 120,
+          "recipe": "Elixir of Wisdom",
+          "crafts": 30
+        },
+        {
+          "from": 120,
+          "to": 130,
+          "recipe": "Lesser Mana Potion",
+          "crafts": 10
+        },
+        {
+          "from": 130,
+          "to": 150,
+          "recipe": "Fire Oil",
+          "crafts": 20
+        }
+      ]
+    },
+    {
+      "source": "https://umbralmarket.com/forever/professions/alchemy",
+      "note": "Computed route (client build 1.60.1.70959), no craft counts. It learns Elixir of Minor Strength at 15, which the file has at 40, and needs the vendor recipe for Rage Potion.",
+      "steps": [
+        {
+          "from": 1,
+          "to": 15,
+          "recipe": "Elixir of Minor Force",
+          "crafts": null
+        },
+        {
+          "from": 15,
+          "to": 73,
+          "recipe": "Elixir of Minor Strength",
+          "crafts": null
+        },
+        {
+          "from": 73,
+          "to": 80,
+          "recipe": "Rage Potion",
+          "crafts": null
+        },
+        {
+          "from": 80,
+          "to": 89,
+          "recipe": "Blackmouth Oil",
+          "crafts": null
+        },
+        {
+          "from": 89,
+          "to": 114,
+          "recipe": "Rage Potion",
+          "crafts": null
+        },
+        {
+          "from": 114,
+          "to": 130,
+          "recipe": "Draught of Water Breathing",
+          "crafts": null
+        },
+        {
+          "from": 130,
+          "to": 167,
+          "recipe": "Fire Oil",
+          "crafts": null
+        }
+      ]
+    },
+    {
+      "source": "https://expcarry.com/wow-forever-alchemy-guide",
+      "note": "Beta-era page (modified 25 Oct 2026), an outline without craft counts. 1-25 is 'Minor Arcane Elixir or Elixir of Minor Force, whichever is cheapest' (both are grey at 15 in this file, so the step cannot work as written); 50-90 names no recipe ('cheap trainer elixirs or Forever recipes you have obtained', Lesser Discolored Healing Potion at 55); 120-150 also lists the Merchant's Favor elixirs and potions as options.",
+      "steps": [
+        {
+          "from": 1,
+          "to": 25,
+          "recipe": "Minor Arcane Elixir",
+          "crafts": null
+        },
+        {
+          "from": 25,
+          "to": 50,
+          "recipe": "Minor Mana Potion",
+          "crafts": null
+        },
+        {
+          "from": 50,
+          "to": 90,
+          "recipe": null,
+          "crafts": null
+        },
+        {
+          "from": 90,
+          "to": 120,
+          "recipe": "Elixir of Wisdom",
+          "crafts": null
+        },
+        {
+          "from": 120,
+          "to": 150,
+          "recipe": "Lesser Mana Potion",
+          "crafts": null
+        }
+      ]
+    }
+  ],
+  "open_questions": [
+    "Elixir of Minor Force / Minor Arcane Elixir learn skill: skill 1 per warcraft.wiki.gg (1/10/12/15), seemeta ('learned automatically with profession rank'), foreverdb.net (client 1.60.1.71037), Umbral Market ('you know this recipe from the start'), Wowhead's guide (3 Nov), Method (15 Nov), allthings and wow-professions; skill 10 per timesaver/wow.gg ('Trainer, fee not listed') and conquestcapped's 17 Nov changelog. The 10 equals the yellow point, the fallback those data sites use when the client has no trainer skill, so the file keeps learnSkill 1. Only the spellbook of a fresh alchemist settles it; if they are missing, Elixir of Minor Defense covers 1-10 for one extra Peacebloom per craft. Completeness pass 22 Nov: five more pages put them at skill 1 (warcraft.wiki.gg's Forever recipe list '1 / Automatic', metabot 'learned automatically at skill 1', skycoach and blazingboost craft them 1-10, expcarry 'both start at 1'); wow.gg's new-recipes page still says 10. Still only settled in game, but nothing new speaks for 10.",
+    "New trainer recipes: learn skills now follow warcraft.wiki.gg (Cerulean Dye and Sulfuric Acid 40, Magenta Dye 120, Lesser Discolored 85, Discolored 135, Mana Well 20). The 40 has a second source (expcarry's beta guide); Magenta Dye 120 has only the wiki (page tagged 'potentially out-of-date') against the learn = yellow fallback 130 of timesaver/wow.gg. For the Discolored potions expcarry's beta guide said 55 and 110 and kingboost 70 for the Lesser one; if those are right the potions are orange for 25-30 points and would be a cheaper path than the file allows. Trainer fees for all six (Mana Well 1s, dye/acid 1s50c, Lesser Discolored 1s, Magenta 15s, Discolored 5s) come from timesaver only; Umbral Market says the client has no trainer prices. Completeness pass 22 Nov: Magenta Dye 120 and the dye/acid 40 now have a second, independent source (skycoach, updated 8 Nov: 'learnable at 40 / 120 Alchemy') plus warcraft.wiki.gg's Forever recipe list - resolved. For the Discolored potions the wiki list repeats 85 / 135 ('Special trainer'); the 70 (kingboost, metabot) and metabot's 120 are yellow-minus-15 estimates, which leaves only expcarry's beta-era 55 / 110 against the file - still worth a look at Odd Child / Renferrel at 55-70. Trainer fees: still timesaver only.",
+    "Elixir of Minor Strength learn skill is 15 or 40: warcraft.wiki.gg's Forever recipe list and Umbral Market (route crafts it 15-73) say 15 from a trainer; wow.gg and timesaver say 40, which equals yellow minus 15 - the estimate formula metabot openly marks as estimated - so 40 may not be real data. seemeta, foreverdb.net and grindnstrat give no learn skill. The file keeps 40 (row unconfirmed) because a plan built on 40 survives either answer. If a trainer teaches it at 15 it is a second orange recipe from 15 to 55 (1 Earthroot + 1 Silverleaf + vial) next to Elixir of Minor Defense. Trainer fee not found anywhere (Umbral Market's figure is its own estimate).",
+    "Elixir of Minor Fortitude: Wowhead guide, Method, wow.gg, seemeta, conquestcapped and leprestore treat it as a trainer recipe at 50, but timesaver and allthings say it is taught by an item called 'Deprecated Recipe: Elixir of Fortitude' with no listed source. Trainer fee not found (trainCost null, recipeItemId null). Confirm at a trainer before relying on the 65-90 step most guides use. Completeness pass 22 Nov: warcraft.wiki.gg's Forever recipe list also says trainer at 50, skycoach and blazingboost use it 65-90, and the local client item database has no recipe item for it at all - so 'trainer' is as settled as web sources can make it; only the fee is missing.",
+    "Draught of Tongues is now a row (flagged removed, learnSkill null) because allthings' route uses it at 100-120. Evidence against it being craftable: Wowhead Forever has the spell (2336, named Draught of Tongues) but 'Item not found' for the product (2460) and for the Classic recipe item (2556); neither is in the local client item database or the 21 Nov auction scan; it is absent from warcraft.wiki.gg's Forever recipe list, timesaver, wow.gg, seemeta and grindnstrat. Evidence for: foreverdb.net ('yellow from 100', New), metabot ('Recipe', learn 85 estimated) and allthings ('Trainer'). Its learn skill is unknown. If a trainer lists it between 85 and 100, it would be a 2 Earthroot + 2 Mageroyal alternative to Elixir of Wisdom for 100-120.",
+    "Mana Well and Fermenter colours: changed to 20/20/22/25 and 140/140/142/145. Mana Well has three sources (warcraft.wiki.gg, timesaver, grindnstrat) against seemeta's 20/20/20; Fermenter has two (timesaver, grindnstrat) against seemeta's 140/140/140/140. Fermenter blueprint: 15s from Happy Camper (timesaver: Dun Morogh; foreverdb.net: Durotar) and a drop from Rath'mael. Neither camp item has a vendor sell value.",
+    "Green thresholds: file uses floor((yellow+grey)/2) as timesaver and Method show (10/12/15, 130/142/155); seemeta shows the midpoint rounded up (13, 143, 23...). One-point uncertainty on those recipes.",
+    "Apprentice rank: cost set to 10 copper (timesaver; Umbral Market's Classic fee); a re-read of conquestcapped (18 Nov) found no cost or level listed for Apprentice. Character level is null: Method and expcarry say 5, wow-professions says no level requirement.",
+    "Vial unit prices are derived: Wowhead Forever and foreverdb.net show buy price 20c (Empty) and 2s (Leaded); warcrafttavern says vials are sold in stacks of five, so 4c and 40c each. No Forever page states the per-vial price outright, but this account's 21 Nov auction scan lists thousands of vials at 8c and 41-42c, which only makes sense at 4c / 40c per vial.",
+    "Herb vendor prices (Silverleaf 40c, Peacebloom 40c, Mageroyal 80c, Earthroot 80c, Bruiseweed 1s, Wild Steelbloom 2s, Kingsblood 1s20c, Liferoot 3s, Khadgar's Whisker 7s) are confirmed by foreverdb.net's vendor lists (client 1.60.1.71037). That these vendors are limited-stock is still assumed from Classic; no Forever page says either way.",
+    "Vendor recipe prices (Rage 1s, Holy Protection 8s, Shadow Protection 9s, Free Action 18s, Blueprint: Fermenter 15s) are confirmed by foreverdb.net item pages; foreverchanges renders them as '10 gold, 1 silver' etc., a display bug. Limited stock is not stated by any Forever page. Reputation discounts not applied.",
+    "Merchant's Favor recipes (Lesser Spirit/Mageblood/Intellect/Cleric's/Arcane, Mender's, Spellblasting, Frenzy) cost 45 Favor; trainCost is null because it is not gold. foreverdb.net lists Recipe: Elixir of Lesser Spirit at 45 Merchant's Favor with no gold price, so the 16s25c on Wowhead looks like the item's unused base price. The other seven recipe items were not checked one by one.",
+    "Drop-only new recipes: Elixir of Strength has no known source; Elixir of Fortitude's source is 'not listed yet' on timesaver but Wowhead shows Kolkar Centaur (Desolace). Drop rates in sourceDetail are timesaver's and tiny (0.01-0.6%). wow.gg labels Elixir of Spirit, Elixir of Intellect, Cleric's Elixir, Elixir of Fortitude and Elixir of Strength 'Trainer', which no other site does.",
+    "Fire Oil yield: Wowhead Forever (min/max 2), allthings and RankedBoost say 2 per craft; leprestore's beta-era page (28 Oct) says 3. File uses 2.",
+    "Trainer recipe fees come from timesaver's catalog only (it cites Wowhead's Forever database). For the old recipes they equal the Classic fees, which is also what Umbral Market uses ('The Forever client does not contain trainer prices'). Elixir of Minor Fortitude and Elixir of Minor Strength have no fee anywhere.",
+    "Unreadable or unusable sources: icy-veins.com and mobalytics.gg returned HTTP 403; Wowhead's alchemy overview article and spell/NPC pages returned only stubs; forever.warcraftdb.com renders client-side (no data); foreverchanges' alchemy page only exposed its Potions list (Elixirs/Oils tabs not in the HTML). gfinityesports' guide (19 Oct) still uses Minor/Lesser Healing Potions as Alchemy crafts and was ignored. Completeness pass 22 Nov: icy-veins (both URLs), mobalytics' alchemy-profession-guide, kingboost, wowvendor and overgear returned HTTP 403, so their paths are not in guide_paths; Wowhead's spell listing is a search form without data; warcrafttavern's alchemy page is an overview with no leveling path; wow.gg's route widget never loads ('Calculating the route...'); grindnstrat and seemeta have recipe tables but no path. Paths added this pass: metabot, skycoach, blazingboost, Umbral Market, expcarry.",
+    "Mana Potion (learn 160, 180/200/220, trainer 50s) and Greater Discolored Healing Potion (trainer, yellow 175) are above the 150 learn cut-off and are not in this file.",
+    "Local item database name mismatches (ids are right; the local Questie data still carries the Classic names of items Forever renamed): 3382: file 'Minor Troll's Blood Elixir' vs local 'Weak Troll's Blood Potion'; 2454: file 'Elixir of Minor Strength' vs local 'Elixir of Lion's Strength'; 4596: file 'Minor Discolored Healing Potion' vs local 'Discolored Healing Potion'; 5996: file 'Draught of Water Breathing' vs local 'Elixir of Water Breathing'; 3386: file 'Potion of Poison Cleansing' vs local 'Elixir of Poison Resistance'; 3388: file 'Lesser Troll's Blood Elixir' vs local 'Strong Troll's Blood Potion'; 3389: file 'Elixir of Lesser Defense' vs local 'Elixir of Defense'; 6373: file 'Elixir of Fire Power' vs local 'Elixir of Firepower'; 3391: file 'Elixir of Ogre Strength' vs local 'Elixir of Ogre's Strength'",
+    "Elixir of Coalesced Regret (skill 90, yellow at once, grey 110; 5 Stranglekelp + 5 Grave Moss + 1 Soul Dust + Leaded Vial) is now a row, source vendor, unconfirmed: Wowhead Forever shows Recipe: Elixir of Coalesced Regret (210709) as a 1s vendor item and warcraft.wiki.gg's Forever list says 'Vendor', but the only named sellers are the Season of Discovery ones (Kzixx, Duskwood; Zixil, Hillsbrad) and foreverdb.net says the source is not known yet. Irrelevant for leveling either way (never orange, expensive reagents).",
+    "Audit of 2026-11-21: all 56 created-item vendor sell values (Mana Well and Fermenter have none) were re-read from foreverdb.net item pages (client build 1.60.1.71037) and all match. Thresholds were checked against seemeta's table: all 58 rows match on yellow and reagents, and 56 on grey (the two camp objects, Mana Well and Fermenter, now follow the other sources). No November hotfix other than the Minor Arcane Elixir sell value (10 Nov) touches an Alchemy recipe, vial or herb up to skill 150 (Blizzard's hotfix post, read through its 20 Nov section).",
+    "Coverage (completeness pass 22 Nov): for every skill 1-149 at least one trainer/starting recipe is orange or yellow, also when the Odd Child-only Discolored potions and the two rows with open questions (Elixir of Minor Strength, Elixir of Minor Fortitude) are left out. There is no orange trainer recipe at 80-89 (only yellow ones: Minor Rejuvenation Potion, Elixir of Minor Fortitude, Blackmouth Oil, Lesser Discolored Healing Potion), and without Elixir of Minor Fortitude none at 70-89; the vendor recipe for Rage Potion (orange 60-89, 1s) is the only orange option there.",
+    "vendorItems (completeness pass 22 Nov): every reagent that the local client item database marks as vendor-sold already has a priced row (Empty Vial, Leaded Vial and nine herbs), so nothing was added. The other reagents - Briarthorn, Swiftthistle, Stranglekelp, Grave Moss, Fadeleaf, Wintersbite, Firebloom, Goldthorn, Oily Blackmouth, Firefin Snapper, Deviate Fish, Sharp Claw, Large Venom Sac, Murloc Eye, Soul Dust, Frilled Lichen, Pyrite, Rosecap - have no vendor in the client data. Both craftable reagents (Blackmouth Oil, Fire Oil) have their own recipe rows.",
+    "foreverdb.net lists 196 Alchemy recipes against seemeta's 178; only its first two pages (recipes up to skill 160) were read, so what the other 18 are is unknown - on the pages read, the surplus is Elixir of Coalesced Regret and Draught of Tongues."
+  ],
+  "audit_summary": {
+    "date": "2026-11-21",
+    "confirmed": 49,
+    "corrected": 8,
+    "unconfirmed": 1,
+    "method": "Every row compared with seemeta's recipe table (reagents, yellow, grey), learn skills with warcraft.wiki.gg / Classic values, vendor sell values and vendor prices with foreverdb.net item pages, hotfixes with Blizzard's post. Web sources only; nothing checked in game."
+  },
+  "completeness_summary": {
+    "date": "2026-11-22",
+    "recipes_added": [
+      "Elixir of Coalesced Regret",
+      "Draught of Tongues"
+    ],
+    "guide_paths_added": [
+      "https://metabot.gg/en/wow-forever/professions/alchemy",
+      "https://skycoach.gg/blog/wow-forever/articles/forever-alchemy-guide",
+      "https://blazingboost.com/wow-forever-classic/wow-forever-alchemy-guide",
+      "https://umbralmarket.com/forever/professions/alchemy",
+      "https://expcarry.com/wow-forever-alchemy-guide"
+    ],
+    "vendor_items_added": [],
+    "coverage_gaps": [],
+    "lists_diffed": [
+      "https://timesaver.gg/tools/wow-forever/professions/alchemy",
+      "https://wow.gg/guides/wow-forever-new-recipes-alchemy",
+      "https://warcraft.wiki.gg/wiki/Forever_alchemy_recipes",
+      "https://foreverdb.net/profession/alchemy",
+      "https://metabot.gg/en/wow-forever/professions/alchemy",
+      "https://grindnstrat.com/?p=9777",
+      "https://seemeta.com/en/wow-forever/professions/alchemy"
+    ]
+  }
+}
