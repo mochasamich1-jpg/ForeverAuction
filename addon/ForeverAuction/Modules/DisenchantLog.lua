@@ -190,8 +190,9 @@ function Log:Rebuild()
         if band and QUALITY_NAMES[record.quality] then
             counted = counted + 1
             local weapon = record.classId == CLASS_WEAPON
-            -- Only greens differ between weapons and armor in the table.
-            local split = record.quality == 2
+            -- Greens differ between weapons and armor in the table, and so do the
+            -- low blues that disenchant like greens (they have a dust line).
+            local split = record.quality == 2 or (record.quality == 3 and record.itemLevel <= 20)
             local key = record.quality * 10000 + band * 10 + ((split and weapon) and 1 or 0)
             local group = groups[key]
             if not group then

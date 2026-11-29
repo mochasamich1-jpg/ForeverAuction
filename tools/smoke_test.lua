@@ -498,6 +498,28 @@ check(rows[2] and rows[2].group.itemId == 20 and math.abs(rows[2].profit - 245) 
 check(rows[2] and rows[2].group.qty == 1, "the overpriced copy isn't counted")
 check(rows[1].each == 600 and math.abs(rows[2].each - 245) < 0.001 and rows[1].each > rows[2].each,
     "sorted by profit per piece, highest first")
+do
+    local function names(list)
+        local t = {}
+        for _, o in ipairs(list or {}) do t[#t + 1] = o.mat.name .. "@" .. o.chance end
+        return table.concat(t, ",")
+    end
+    check(names(de.Outcomes(2, 2, 24)) == "Strange Dust@0.2,Greater Magic Essence@0.75,Small Glimmering Shard@0.05",
+        "green weapon, item level 21-25: Greater Magic Essence, not Astral")
+    check(names(de.Outcomes(2, 2, 26)) == "Soul Dust@0.2,Greater Magic Essence@0.75,Large Glimmering Shard@0.05",
+        "green weapon, item level 26-30: Greater Magic Essence with Soul Dust")
+    check(names(de.Outcomes(2, 2, 31)) == "Soul Dust@0.2,Lesser Mystic Essence@0.75,Small Glowing Shard@0.05",
+        "green weapon, item level 31: back to the same essence as armor")
+    check(names(de.Outcomes(2, 2, 19)) == "Strange Dust@0.2,Greater Magic Essence@0.75,Small Glimmering Shard@0.05",
+        "green weapon, item level 16-20: unchanged")
+    check(names(de.Outcomes(2, 4, 26)) == "Soul Dust@0.75,Greater Astral Essence@0.2,Large Glimmering Shard@0.05",
+        "green armor, item level 26-30: still Astral")
+    check(names(de.Outcomes(3, 4, 18)) == "Strange Dust@0.75,Greater Magic Essence@0.2,Small Glimmering Shard@0.05",
+        "blue armor, item level 20 or less: disenchants like a green")
+    check(names(de.Outcomes(3, 2, 12)) == "Strange Dust@0.2,Lesser Magic Essence@0.75",
+        "blue weapon, item level 15 or less: like a green, no shard")
+    check(names(de.Outcomes(3, 4, 21)) == "Small Glimmering Shard@1", "blue gear, item level 21 and up: always a shard")
+end
 check(FA:GetAuctionCut() == nil and de.summary:find("BEFORE the cut"), "cut is not assumed: profit is labelled as before the cut")
 
 inbox = { { kind = "buyer", bid = 500, cut = 0 }, { kind = "seller", bid = 10000, cut = 500 } }
@@ -671,7 +693,7 @@ check(#ForeverAuctionDB.errors == 0, "tabs and tooltips draw without errors")
 
 print("Cooldown")
 FA.Scanner:Start()
-check(not FA.Scanner.scanning and FA.Scanner.status:find("Ready in 1[45]:"), "second scan is refused with a countdown")
+check(not FA.Scanner.scanning and FA.Scanner.status:find("Ready in 1[0-5]:"), "second scan is refused with a countdown")
 clock = clock + 16 * 60
 check(FA.Scanner:CooldownLeft() == 0, "cooldown ends after 15 minutes")
 
@@ -680,9 +702,23 @@ answers = false
 FA.Scanner:Start()
 check(FA.Scanner.scanning, "scan starts")
 runTimers()
-check(not FA.Scanner.scanning and FA.Scanner.status:find("No answer"), "gives up with a message after 30 seconds")
+check(not FA.Scanner.scanning and FA.Scanner.status:find("No answer"), "gives up with a message after 2 minutes")
 check(FA.Scanner:CooldownLeft() == 0, "a scan that got no answer doesn't start the cooldown")
 answers = true
+
+print("Late answer")
+local completedLate = false
+FA:On("SCAN_COMPLETE", function() completedLate = true end)
+replica = {}
+for i = 1, #ah do replica[i] = ah[i] end
+fire("REPLICATE_ITEM_LIST_UPDATE")
+runTimers()
+check(completedLate and #FA.Scanner.auctions == #ah, "a list that arrives after giving up is still read")
+completedLate = false
+fire("REPLICATE_ITEM_LIST_UPDATE")
+runTimers()
+check(not completedLate, "but only once")
+clock = clock + 16 * 60
 
 print("Errors are visible")
 FA:On("SCAN_COMPLETE", function() error("boom") end)

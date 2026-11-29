@@ -2,7 +2,7 @@
 ## Title: Forever Auction
 ## Notes: Scans the auction house for items below vendor price, items quests need, gear worth disenchanting, and GearQuest gear upgrades.
 ## Author: Mocha
-## Version: 0.5.1
+## Version: 0.5.3
 ## OptionalDeps: Questie, QuestieDB, GearQuestForever
 ## SavedVariables: ForeverAuctionDB
 

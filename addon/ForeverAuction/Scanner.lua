@@ -21,7 +21,11 @@ FA.Scanner = Scanner
 
 local COOLDOWN = 15 * 60
 local READ_PER_TICK = 2000
-local ANSWER_TIMEOUT = 30
+-- A busy server can take a while to send the full list. After STILL_WAITING
+-- the window says so; after ANSWER_TIMEOUT the scan gives up, but a list that
+-- still arrives while the auction house is open is read anyway.
+local STILL_WAITING = 30
+local ANSWER_TIMEOUT = 120
 
 local AH = C_AuctionHouse
 
@@ -171,6 +175,7 @@ function Scanner:Start()
 
     self.scanning = true
     self.gotAnswer = false
+    self.lateScanId = nil
     self.auctions = {}
     self.scanId = (self.scanId or 0) + 1
     local scanId = self.scanId
@@ -179,9 +184,15 @@ function Scanner:Start()
     FA:Print("Scan started.")
     AH.ReplicateItems()
 
+    FA:After(STILL_WAITING, function()
+        if Scanner.scanning and Scanner.scanId == scanId and not Scanner.gotAnswer then
+            Status("Still waiting for the auction house (a busy server can take a minute or two)...", 0)
+        end
+    end)
     FA:After(ANSWER_TIMEOUT, function()
         if Scanner.scanning and Scanner.scanId == scanId and not Scanner.gotAnswer then
-            Abort("No answer from the auction house. A full scan is only allowed every 15 minutes (the timer survives relogging), so try again a bit later.")
+            Abort("No answer from the auction house after 2 minutes. If the list still arrives while the auction house is open, it will be read. Otherwise the server may be refusing full scans for now: try again in 15 minutes.")
+            Scanner.lateScanId = scanId
         end
     end)
 end
@@ -251,11 +262,21 @@ end)
 
 FA:OnGameEvent("AUCTION_HOUSE_CLOSED", function()
     Scanner.atAuctionHouse = false
+    Scanner.lateScanId = nil
     Abort("Scan stopped because the auction house closed.")
     FA:Fire("AUCTION_HOUSE", false)
 end)
 
 FA:OnGameEvent("REPLICATE_ITEM_LIST_UPDATE", function()
+    if not Scanner.scanning and Scanner.lateScanId and Scanner.atAuctionHouse then
+        -- The answer to a scan that had already given up: read it after all.
+        Scanner.lateScanId = nil
+        Scanner.scanning = true
+        Scanner.gotAnswer = false
+        Scanner.auctions = {}
+        FA:Fire("SCAN_START")
+        FA:Print("The auction house answered late; reading the list now.")
+    end
     if not Scanner.scanning or Scanner.gotAnswer then return end
     Scanner.gotAnswer = true
     FA.db.lastFullScan = time()

@@ -4,10 +4,14 @@
 -- Where the numbers come from:
 --   * Material prices: the cheapest listing of each material in your own scan.
 --   * What an item disenchants into: the table below, taken from the
---     WoW-Professions "WoW Forever Disenchanting Guide" (read 2026-11-09) and
---     cross-checked against forevermastery.com's calculator, which uses the same
---     figures. Neither site has checked them on the live servers, so treat the
---     results as estimates until your own disenchants agree with them.
+--     WoW-Professions "WoW Forever Disenchanting Guide" (read 2026-11-09), then
+--     corrected on 2026-11-23 against real results: 320 of your own recorded
+--     disenchants, the Icy Veins WoW Forever database (which lists, for every
+--     material, the items players' addons saw it come from; 4,550 items), and
+--     bug report 351 on ClassicWoWCommunity/forever-bugs. Two things differ from
+--     the guide, see WEAPON_ESSENCE_LAG and BLUE_AS_GREEN_MAX below.
+--     The chances are the guide's; your armor results agree with them
+--     (74% dust, 21% essence, 5% shard over 292 disenchants).
 --   * Material item IDs: checked against Questie's Forever item database, and
 --     checked again in game by name every scan (see CheckMaterials).
 --   * Auction house cut: measured from your own sale mail (FA:GetAuctionCut),
@@ -74,6 +78,20 @@ local MIN_ITEM_LEVEL = 5
 -- Chances from the source. It gives the shard chance as "3-5%"; dust and essence
 -- add up to 95%, so the shard is taken as the remaining 5%.
 local GREEN_MAIN, GREEN_OTHER, GREEN_SHARD = 0.75, 0.20, 0.05
+
+-- Green weapons of item level 21-30 give Greater Magic Essence, not the Astral
+-- essence armor of the same level gives. Their dust and shard are the normal ones.
+-- Seen in 22 of your own weapon disenchants, 22 in the bug report, and 36 of 37
+-- weapons sampled from the Icy Veins lists (none gave an Astral essence). Weapons
+-- of item level 31 and up give the same essence as armor again.
+local WEAPON_ESSENCE_LAG = { low = 21, high = 30, essence = "GreaterMagic" }
+
+-- Blue gear up to this item level disenchants like green gear (dust, essence or a
+-- shard) instead of always giving a shard: all 6 blues of item level 16-20
+-- sampled from the Icy Veins lists gave Strange Dust or Greater Magic Essence,
+-- and all 16 sampled blues of item level 21 and up gave only a shard. How often each
+-- comes up isn't known, so the green chances are used.
+local BLUE_AS_GREEN_MAX = 20
 local BLUE_CRYSTAL = 0.005   -- item level 56 and up
 
 -- Gear the game won't let you disenchant. Each one is marked "Cannot be disenchanted"
@@ -106,15 +124,19 @@ local function Outcomes(quality, classId, itemLevel)
     local shard = band[8] and matById[MATS[band[8]][1]]
     local crystal = band[9] and matById[MATS.NexusCrystal[1]]
 
-    if quality == QUALITY_GREEN then
-        local weapon = classId == CLASS_WEAPON
+    local weapon = classId == CLASS_WEAPON
+    if quality == QUALITY_GREEN and weapon
+        and itemLevel >= WEAPON_ESSENCE_LAG.low and itemLevel <= WEAPON_ESSENCE_LAG.high then
+        essence.mat = matById[MATS[WEAPON_ESSENCE_LAG.essence][1]]
+    end
+
+    if quality == QUALITY_GREEN or (quality == QUALITY_BLUE and itemLevel <= BLUE_AS_GREEN_MAX) then
         dust.chance = weapon and GREEN_OTHER or GREEN_MAIN
         essence.chance = weapon and GREEN_MAIN or GREEN_OTHER
         local list = { dust, essence }
         if shard then list[#list + 1] = { mat = shard, chance = GREEN_SHARD, qty = 1 } end
         return list
     elseif quality == QUALITY_BLUE then
-        if not shard then return nil end   -- the source has no figure for blues this low
         if crystal then
             return { { mat = shard, chance = 1 - BLUE_CRYSTAL, qty = 1 },
                      { mat = crystal, chance = BLUE_CRYSTAL, qty = 1 } }
@@ -562,7 +584,7 @@ function Disenchant:OnRowTooltip(row, tooltip)
         tooltip:AddDoubleLine("Worth each, before any cut", FA:FormatMoney(group.info.each), 1, 0.82, 0)
     end
     tooltip:AddLine(string.format("%d listed below that (%d auctions), %s for all of them.", group.qty, group.lots, FA:FormatMoney(group.cost)), 1, 1, 1)
-    tooltip:AddLine("An average over many disenchants, from a table that hasn't been checked on live servers.", 0.6, 0.6, 0.6, true)
+    tooltip:AddLine("An average over many disenchants. One piece can give much less: check the Disenchant Log tab against your own results.", 0.6, 0.6, 0.6, true)
     if self.settings.buying then
         tooltip:AddLine("Click to line up its listings for the Buy next button.", 0.4, 0.8, 1)
     else
